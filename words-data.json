@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-11-28",
+  "updated_on": "2026-11-29",
   "quote": {
-    "en": "Learn steadily, adjust swiftly, and let quiet practice outlast every sudden shock.",
-    "zh": "稳步学习，快速调整，让安静的练习比每一次突发冲击都更持久。"
+    "en": "Policy shifts the price; steady learning shifts your value.",
+    "zh": "政策改变价格，持续学习改变你的价值。"
   },
   "story": {
-    "en": "Central bank cuts the subscription [threshold|threshold] for large-denomination certificates of [deposit|deposit] and removes the upper and lower limits on the loan [penalty|penalty] interest rate, a policy shift that lowers the bar for savers and borrowers alike. The move reshapes how banks price their deposit products and how they charge for overdue credit.\n\nIn the energy arena, Qatar's foreign ministry condemned in the strongest terms the Houthi attack on Saudi Arabia's Jizan [refinery|refinery], while Iran said an oil tanker struck a mine and exploded in the Strait of Hormuz. The incidents sharpen concern over crude [supply|supply] and shipping security in the Gulf, even as international oil prices edged slightly lower on the 27th.\n\nOn trade, US farmers worry that Trump's tariff measures will block [export|export] and raise costs. Separately, Nvidia has suspended deliveries of AI servers to four Southeast Asian countries, and analysts warn the global supply [shortage|shortage] could widen. Markets took the news in stride: the three major New York indices rose markedly on the 27th. Beijing said it successfully launched the Yaogan-50 04 satellite for land surveys, crop estimation and disaster relief. As officials [dispatch|dispatch] teams to brief on the Fifth Plenum's spirit, investors will watch whether easing deposit rules and Gulf tensions tilt the next round of pricing.",
-    "cn": "央行下调大额存单认购起点，并取消贷款[罚息|penalty]利率上下限，此举降低了储户与借款人的[门槛|threshold]，也重塑银行对[存款|deposit]产品的定价与逾期信贷的收费方式。\n\n能源方面，卡塔尔外交部以最强烈措辞谴责胡塞武装对沙特吉赞[炼油厂|refinery]的袭击；伊朗称一艘油轮在霍尔木兹海峡触雷爆炸。事件加剧了市场对海湾原油[供给|supply]与航运安全的担忧，尽管27日国际油价微跌。\n\n贸易领域，美国农民担忧特朗普关税措施将阻碍[出口|export]并推高成本。英伟达暂停向东南亚四国交付AI服务器，分析人士警告全球供给[短缺|shortage]或将扩大。纽约股市三大股指27日显著上涨。我国成功发射遥感五十号04星，用于国土普查、农作物估产和防灾减灾。随着各地[派遣|dispatch]宣讲团宣讲党的二十届五中全会精神，投资者将关注存款新规与海湾局势如何影响下一轮定价。"
+    "en": "US trade officials unveiled a new Section 301 tariff plan on Saturday, widening levies on Chinese goods under the banner of structural [overcapacity|overcapacity], while pressing ahead with supply-chain containment through the ART framework. Beijing has signalled that any fresh [duty|duty] expansion invites firm [retaliation|retaliation], keeping exporters' [outlook|outlook] clouded as they weigh the [prospect|prospect] of higher costs in the year ahead.\n\nElsewhere, Pakistan's prime minister held a space-to-ground call with the country's astronauts and sent greetings to Chinese counterparts, a moment that lifts the [mobility|mobility] of cross-border space cooperation. In Beijing, a new space data centre released two core results, underscoring the growing [payload|payload] capacity behind commercial missions. Markets offered a brighter [appraisal|appraisal]: all three major US indexes closed higher, storage-linked shares surged and Chinese ADRs rose broadly.\n\nAt home, the 28th China Hi-Tech Fair closed with intended deals and investment topping 175 billion yuan, while the Guangzhou auto show showed fast charging and advanced driver assistance reaching 100,000-yuan models. With Sichuan party meetings and a Jilin snow season opening also in the mix, attention now turns to whether trade tensions ease before the tariff calendar tightens.",
+    "cn": "全球贸易紧张与产业政策再度成为经济议程焦点，主要制造业领域的[产能过剩|overcapacity]问题引发各大经济体新一轮讨论。政策制定者正在权衡是否对部分进口商品加征新的[关税|duty]，此举可能招致贸易伙伴的[报复|retaliation]，并使全球商业的短期[前景|outlook]更加复杂。\n\n分析人士指出，贸易摩擦长期化的可能性促使各方对供应链韧性进行审慎[评估|appraisal]。与此同时，跨境劳动力流动仍受限制，而航空航天与无人机领域的技术竞争凸显了[有效载荷|payload]能力作为工业实力衡量标准的重要性日益上升。\n\n[前景|outlook]未来，市场参与者正密切关注局势缓和的信号。更清晰的政策框架和更好的国际协调有助于稳定预期，减少企业和投资者面临的不确定性。"
   },
   "words": [
     {
@@ -23468,10 +23468,274 @@
       "t": "英伟达暂停向东南亚四国 dispatch AI 服务器，物流与交付链条同步踩了刹车，客户只能转向其他算力来源。\n易混提醒：dispatch 强调“快速发出”，deliver 强调“送到手上”，前者重动作、后者重结果。",
       "root": "前缀 dis-(分开，拉丁，同源 divide 分开) + 词根 patch(脚镣、束缚，意大利语 impacciare 阻碍) → 解开束缚、迅速放行 → 派遣、发送、快讯",
       "d": "2026-11-28"
+    },
+    {
+      "w": "overcapacity",
+      "ph": "/ˌəʊvəkəˈpæsəti/",
+      "m": "(经济)产能过剩；生产能力过剩",
+      "c": "econ",
+      "pos": "n.",
+      "en": "a situation where an industry can produce more goods than the market can absorb, esp. in trade/manufacturing contexts",
+      "defs": [
+        {
+          "cn": "产能过剩",
+          "en": "the state of producing more than demand requires",
+          "pos": "n."
+        },
+        {
+          "cn": "(行业)供给过剩",
+          "en": "excess supply in a particular industry",
+          "pos": "n."
+        },
+        {
+          "cn": "超额承载",
+          "en": "the condition of carrying more than capacity allows",
+          "pos": "n."
+        }
+      ],
+      "col": "industrial overcapacity 工业产能过剩 · tackle overcapacity 化解产能过剩 · overcapacity in steel 钢铁产能过剩 · claim of overcapacity 产能过剩之说",
+      "ex": "Washington's new Section 301 plan cites structural overcapacity as grounds for wider duties on Chinese goods.",
+      "exZh": "美国新的301方案以结构性产能过剩为由，扩大对中国商品的征税范围。",
+      "ex2": "Analysts warn that overcapacity in the EV sector could squeeze smaller manufacturers out of the market.",
+      "ex2Zh": "分析人士警告，电动汽车行业的产能过剩可能把较小厂商挤出市场。",
+      "t": "美国贸易代表办公室公布新的301关税方案，以“结构性产能过剩”为名扩大征税，并推进 ART 机制围堵中国供应链，overcapacity 一词再度成为贸易争端的核心标签。\n职场联想：团队若人手远超任务量，也可自嘲 overcapacity——产能过剩，效率反而下滑。与 shortage（短缺）正好相对。",
+      "root": "前缀 over-(过度，古英语 ofer，同源 overdo 过度做) + 词根 capac(容纳，拉丁 capax，同源 capacity 容量) + 后缀 -ity(名词，拉丁) → 容纳能力超出所需 → 产能过剩",
+      "d": "2026-11-29"
+    },
+    {
+      "w": "duty",
+      "ph": "/ˈdjuːti/",
+      "m": "(贸易)关税；职责；义务",
+      "c": "econ",
+      "pos": "n.",
+      "en": "a tax charged on imported or exported goods; also a moral or job-related obligation",
+      "defs": [
+        {
+          "cn": "关税",
+          "en": "a tax levied on imported or exported goods",
+          "pos": "n."
+        },
+        {
+          "cn": "职责、义务",
+          "en": "a responsibility attached to a role or moral code",
+          "pos": "n."
+        },
+        {
+          "cn": "值班、当班",
+          "en": "a period of being on watch or at work",
+          "pos": "n."
+        }
+      ],
+      "col": "impose duties on 对…征收关税 · anti-dumping duties 反倾销税 · on duty 值班 · duty-free 免税的",
+      "ex": "The new 301 package would raise duties on a broad range of Chinese imports.",
+      "exZh": "新的301方案将提高对一系列中国进口商品的关税。",
+      "ex2": "She stayed on duty late to finish the quarterly compliance report.",
+      "ex2Zh": "她加班值班，把季度合规报告做完。",
+      "t": "美国USTR公布新301关税方案，以结构性产能过剩为名扩大征税并推进ART围堵中国供应链，duty（关税）成为跨境企业最敏感的成本变量。\n日常用法更温和：on duty 值班、duty-free 免税店，一个词横跨海关与职场两套语境，记住“税与责”这层共同含义即可。",
+      "root": "源自古法语 deu(应得的，拉丁 debere 欠，同源 debt 债务、debit 借方) → 应尽之物 → 义务、职责 → 应缴之费 → 关税",
+      "d": "2026-11-29"
+    },
+    {
+      "w": "retaliation",
+      "ph": "/rɪˌtæliˈeɪʃn/",
+      "m": "报复；反击(尤指贸易或政策层面)",
+      "c": "politics",
+      "pos": "n.",
+      "en": "the act of returning harm for harm, esp. in trade or policy disputes",
+      "defs": [
+        {
+          "cn": "报复、反击",
+          "en": "an act of striking back after being harmed",
+          "pos": "n."
+        },
+        {
+          "cn": "(贸易)反制",
+          "en": "countermeasures taken against another country's trade moves",
+          "pos": "n."
+        },
+        {
+          "cn": "以牙还牙",
+          "en": "the principle of answering an attack in kind",
+          "pos": "n."
+        }
+      ],
+      "col": "in retaliation for 为报复… · trade retaliation 贸易报复 · face retaliation 面临反制 · retaliatory measures 报复性措施",
+      "ex": "Beijing signalled possible retaliation if the expanded duties take effect next year.",
+      "exZh": "若扩大后的关税明年生效，北京暗示可能采取反制。",
+      "ex2": "Any cut in the team's budget risks retaliation from the regional offices.",
+      "ex2Zh": "削减团队预算可能招致各地区办公室的反制。",
+      "t": "美国USTR公布新301关税方案、扩大征税并推进ART围堵中国供应链，市场立刻讨论 retaliation——反制清单会落在哪些商品上，成为交易员当天的头号议题。\n构词记忆：re-(回) + tali(同 talion，以牙还牙) → 打回来。与 response（回应）相比，retaliation 更强调“以伤害还伤害”。",
+      "root": "前缀 re-(回、再，拉丁，同源 return 返回) + 词根 tali(以牙还牙，拉丁 talio，同源 talion 同态复仇) + 后缀 -ation(名词，拉丁) → 以同样手段回击 → 报复、反制",
+      "d": "2026-11-29"
+    },
+    {
+      "w": "outlook",
+      "ph": "/ˈaʊtlʊk/",
+      "m": "前景；展望；观点、看法",
+      "c": "econ",
+      "pos": "n.",
+      "en": "the likely future situation of something; also a person's attitude or view",
+      "defs": [
+        {
+          "cn": "前景、展望",
+          "en": "the probable future course of a market or economy",
+          "pos": "n."
+        },
+        {
+          "cn": "观点、看法",
+          "en": "a person's attitude or way of thinking",
+          "pos": "n."
+        },
+        {
+          "cn": "景色、视野",
+          "en": "a view from a particular place",
+          "pos": "n."
+        }
+      ],
+      "col": "economic outlook 经济前景 · outlook for growth 增长展望 · positive outlook 乐观看法 · shift in outlook 看法转变",
+      "ex": "Despite the trade tensions, the broader market outlook stayed firm as US indexes closed higher.",
+      "exZh": "尽管贸易摩擦升温，随着美股三大指数收涨，整体市场前景依然稳固。",
+      "ex2": "Her outlook on remote work changed after a year of hybrid schedules.",
+      "ex2Zh": "经历一年混合办公后，她对远程工作的看法变了。",
+      "t": "美股三大指数全线收涨，存储概念爆发、中概股普遍上扬，交易员对年末 market outlook（市场前景）的判断明显转暖，风险偏好回升。\n职场高频搭配：outlook 既可指“前景”，也可指“心态”——a positive outlook 既是乐观预期，也是积极心态。",
+      "root": "前缀 out-(向外，古英语 ut，同源 outside 外面) + 词根 look(看，古英语 locian，同源 lookout 瞭望) → 向外看 → 所见之景 → 引申为前景、看法",
+      "d": "2026-11-29"
+    },
+    {
+      "w": "prospect",
+      "ph": "/ˈprɒspekt/",
+      "m": "前景、可能性；(复数)职业发展前途",
+      "c": "work",
+      "pos": "n.",
+      "en": "the possibility that something will happen; (pl.) chances of future success, esp. in a career",
+      "defs": [
+        {
+          "cn": "可能性、前景",
+          "en": "a likelihood that something will happen",
+          "pos": "n."
+        },
+        {
+          "cn": "职业前途",
+          "en": "chances of advancement in a job or career",
+          "pos": "n."
+        },
+        {
+          "cn": "潜在客户",
+          "en": "a potential customer or candidate",
+          "pos": "n."
+        }
+      ],
+      "col": "job prospects 就业前景 · career prospects 职业前途 · bright prospects 光明前景 · prospect of growth 增长可能",
+      "ex": "Graduates in data and energy roles still enjoy strong job prospects despite a cooling hiring market.",
+      "exZh": "尽管招聘市场降温，数据与能源岗位的毕业生就业前景依然强劲。",
+      "ex2": "The prospect of a rate cut lifted bank shares in early trading.",
+      "ex2Zh": "降息的可能性在早盘推高了银行股。",
+      "t": "第二十八届高交会闭幕，意向成交与投融资额超1750亿元，硬科技项目的 prospect（前景）被资本重新定价；与此同时，广州车展上十万级车型也能配快充与高阶辅助驾驶，产业链就业前景随之被看好。\n注意复数 prospects 多指“职业前途”：谈薪资前先谈 career prospects，是职场谈判的常见顺序。",
+      "root": "前缀 pro-(向前，拉丁，同源 proceed 前进) + 词根 spect(看，拉丁 specere，同源 inspect 检查) → 向前看 → 预期、前景",
+      "d": "2026-11-29"
+    },
+    {
+      "w": "appraisal",
+      "ph": "/əˈpreɪzl/",
+      "m": "评估；考核；估价",
+      "c": "work",
+      "pos": "n.",
+      "en": "a formal assessment of performance, value or quality, esp. in HR or property contexts",
+      "defs": [
+        {
+          "cn": "评估、估价",
+          "en": "an expert judgement of value or quality",
+          "pos": "n."
+        },
+        {
+          "cn": "绩效考核",
+          "en": "a formal review of an employee's performance",
+          "pos": "n."
+        },
+        {
+          "cn": "鉴定、评价",
+          "en": "a critical assessment of something",
+          "pos": "n."
+        }
+      ],
+      "col": "performance appraisal 绩效考核 · annual appraisal 年度考评 · property appraisal 房产估价 · critical appraisal 批判性评价",
+      "ex": "Her annual appraisal highlighted strong delivery but flagged gaps in cross-team communication.",
+      "exZh": "她的年度考核肯定了交付能力，但指出跨团队沟通的短板。",
+      "ex2": "The bank ordered an independent appraisal of the collateral before approving the loan.",
+      "ex2Zh": "银行在批贷前要求对抵押物做独立估价。",
+      "t": "高交会意向成交与投融资额超1750亿元，资本对硬科技项目的 appraisal（估值评估）愈发谨慎，尽调周期拉长；企业内部的年度绩效考评也进入收尾季。\n与 assessment 相比，appraisal 更正式、更强调“由第三方或上级给出的价值判断”，写简历时可用 performance appraisal 一词。",
+      "root": "前缀 ap-(=ad 朝向，拉丁，同源 approach 接近) + 词根 prais(价格，拉丁 pretium，同源 price 价格、praise 称赞) → 给…定价 → 评估、考核",
+      "d": "2026-11-29"
+    },
+    {
+      "w": "mobility",
+      "ph": "/məʊˈbɪləti/",
+      "m": "流动性；人员流动；出行便利",
+      "c": "work",
+      "pos": "n.",
+      "en": "the ability to move freely; the movement of workers between jobs or places",
+      "defs": [
+        {
+          "cn": "人员流动",
+          "en": "the movement of workers between roles or regions",
+          "pos": "n."
+        },
+        {
+          "cn": "流动性、机动性",
+          "en": "the capacity to move or be moved easily",
+          "pos": "n."
+        },
+        {
+          "cn": "出行便利",
+          "en": "ease of transport and physical movement",
+          "pos": "n."
+        }
+      ],
+      "col": "labour mobility 劳动力流动 · social mobility 社会流动 · upward mobility 向上流动 · urban mobility 城市出行",
+      "ex": "Remote work has reshaped labour mobility, letting engineers move between cities without changing employers.",
+      "exZh": "远程办公重塑了劳动力流动，工程师不必换雇主也能在城市间迁移。",
+      "ex2": "Cheaper fast-charging EVs could boost urban mobility for younger buyers.",
+      "ex2Zh": "更便宜的快充电动车可能提升年轻买家的城市出行便利。",
+      "t": "广州车展上，十万级车型也能配备快充与高阶辅助驾驶，电动化正在把 mobility（出行便利）从高端配置变成大众标配，带动整条供应链的岗位需求。\n职场语境里 labour mobility 常与技能挂钩：技能越通用，mobility 越高；与 stability（稳定）形成一组对照记忆。",
+      "root": "词根 mob(移动，拉丁 movere，同源 mobile 移动的、motion 运动) + 后缀 -ility(能力，拉丁) → 可移动的性质 → 流动性、机动性",
+      "d": "2026-11-29"
+    },
+    {
+      "w": "payload",
+      "ph": "/ˈpeɪləʊd/",
+      "m": "(航天/无人机)有效载荷；搭载物",
+      "c": "tech",
+      "pos": "n.",
+      "en": "the cargo or instruments carried by a rocket, satellite or drone, esp. in aerospace contexts",
+      "defs": [
+        {
+          "cn": "有效载荷",
+          "en": "the useful cargo carried by a launch vehicle",
+          "pos": "n."
+        },
+        {
+          "cn": "(数据)负载内容",
+          "en": "the actual data carried in a transmission",
+          "pos": "n."
+        },
+        {
+          "cn": "搭载物、载重",
+          "en": "anything carried for delivery or deployment",
+          "pos": "n."
+        }
+      ],
+      "col": "satellite payload 卫星载荷 · payload capacity 载荷能力 · data payload 数据负载 · deploy a payload 释放载荷",
+      "ex": "The Beijing space data centre unveiled two core results aimed at handling heavier satellite payloads.",
+      "exZh": "北京太空数据中心发布两项核心成果，瞄准处理更重的卫星载荷。",
+      "ex2": "Engineers trimmed the drone's payload to extend its flight time over the inspection route.",
+      "ex2Zh": "工程师削减无人机载荷，以延长其在巡检航线上的飞行时间。",
+      "t": "北京太空数据中心发布两项核心成果，太空算力与卫星 payload（有效载荷）的数据处理能力成为焦点；同期高交会上航天与智能硬件项目密集签约。\n记忆法：pay(付费) + load(装载) → 真正“值钱、要运”的那部分货物，航天里就是卫星与仪器。",
+      "root": "词根 pay(支付，拉丁 pacare 使满意，同源 payment 付款) + 词根 load(装载，古英语 lād，同源 laden 满载的) → 付费运送的货物 → 有效载荷",
+      "d": "2026-11-29"
     }
   ],
   "preview": {
-    "hook": "今天的故事从央行的一纸调整讲起：大额存单的 subscription [threshold|threshold] 被下调，贷款 [penalty|penalty] 利率的上下限也被取消，储户的 [deposit|deposit] 门槛低了，银行的定价空间大了。镜头一转，美国农民正担心关税让 [export|export] 通道受阻、成本抬升；中东一座 Saudi [refinery|refinery] 遇袭，又提醒市场能源供给有多脆弱。科技线上，英伟达暂停向东南亚四国 [dispatch|dispatch] AI 服务器，[supply|supply] 缺口眼看要变成全球 [shortage|shortage]。三条线索看似分散，其实都在讲同一件事——门槛、通道与供给的重新定价，谁先读懂，谁就先站稳。",
+    "hook": "今天的故事从华盛顿开始：美国USTR公布新301关税方案，以结构性 [overcapacity|overcapacity] 为名扩大 [duty|duty] 征税，并推进ART机制围堵中国供应链，北京随即暗示可能 [retaliation|retaliation]。奇怪的是，美股三大指数全线收涨、存储概念爆发、中概股普遍上扬，年末 [outlook|outlook] 反而转暖；高交会闭幕，意向成交与投融资额超1750亿元，硬科技项目的 [prospect|prospect] 被资本重新定价。另一头，职场进入年度 [appraisal|appraisal] 收尾季，远程办公继续改写 labour [mobility|mobility]，北京太空数据中心则发布两项核心成果，瞄准更重的卫星 [payload|payload] 处理。政策摩擦抬高成本，资本却仍为真实能力买单。",
     "impact": ""
   }
 }

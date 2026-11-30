@@ -1,12 +1,13 @@
 {
-  "updated_on": "2026-11-29",
+  "updated_on": "2026-11-30",
   "quote": {
-    "en": "Policy shifts the price; steady learning shifts your value.",
-    "zh": "政策改变价格，持续学习改变你的价值。"
+    "en": "Skill grows in silence, then speaks when the moment comes.",
+    "zh": "技能在沉默中生长，在关键时刻开口说话。"
   },
   "story": {
-    "en": "US trade officials unveiled a new Section 301 tariff plan on Saturday, widening levies on Chinese goods under the banner of structural [overcapacity|overcapacity], while pressing ahead with supply-chain containment through the ART framework. Beijing has signalled that any fresh [duty|duty] expansion invites firm [retaliation|retaliation], keeping exporters' [outlook|outlook] clouded as they weigh the [prospect|prospect] of higher costs in the year ahead.\n\nElsewhere, Pakistan's prime minister held a space-to-ground call with the country's astronauts and sent greetings to Chinese counterparts, a moment that lifts the [mobility|mobility] of cross-border space cooperation. In Beijing, a new space data centre released two core results, underscoring the growing [payload|payload] capacity behind commercial missions. Markets offered a brighter [appraisal|appraisal]: all three major US indexes closed higher, storage-linked shares surged and Chinese ADRs rose broadly.\n\nAt home, the 28th China Hi-Tech Fair closed with intended deals and investment topping 175 billion yuan, while the Guangzhou auto show showed fast charging and advanced driver assistance reaching 100,000-yuan models. With Sichuan party meetings and a Jilin snow season opening also in the mix, attention now turns to whether trade tensions ease before the tariff calendar tightens.",
-    "cn": "全球贸易紧张与产业政策再度成为经济议程焦点，主要制造业领域的[产能过剩|overcapacity]问题引发各大经济体新一轮讨论。政策制定者正在权衡是否对部分进口商品加征新的[关税|duty]，此举可能招致贸易伙伴的[报复|retaliation]，并使全球商业的短期[前景|outlook]更加复杂。\n\n分析人士指出，贸易摩擦长期化的可能性促使各方对供应链韧性进行审慎[评估|appraisal]。与此同时，跨境劳动力流动仍受限制，而航空航天与无人机领域的技术竞争凸显了[有效载荷|payload]能力作为工业实力衡量标准的重要性日益上升。\n\n[前景|outlook]未来，市场参与者正密切关注局势缓和的信号。更清晰的政策框架和更好的国际协调有助于稳定预期，减少企业和投资者面临的不确定性。"
+    "en": "A-shares opened Monday with the minimum margin ratio cut to 80%, a policy move that could [underwrite|underwrite] fresh leverage into the market while brokers and funds from Huaxia to Boshi publicly welcomed the State Council's package. In a separate disclosure, 142 listed companies reported cash [dividend|dividend] payouts totaling nearly 20 billion yuan, a signal that boards are willing to [remunerate|remunerate] shareholders even as regulators tighten deposit rules, with large-denomination certificates now starting at 100,000 yuan.\n\nElsewhere, the China National Space Administration confirmed the Shenzhou-23 return capsule landed safely and astronauts Zhang Zhiyuan, Li Jiaying and Muhammad Zeeshan Ali all exited in good health. A Long March 6C rocket placed four SAR satellites into orbit, beginning a \"space-based computing\" verification that will [compute|compute] data on orbit rather than on the ground. In Xiamen, UNESCO's 21st intergovernmental committee session on intangible cultural heritage is set to open, with organizers expected to [disburse|disburse] session funds and [orchestrate|orchestrate] a packed diplomatic calendar.\n\nOfficial channels said 2.704 million candidates sat the 2027 national civil service exam, and Hebei's 11th Party committee held its first plenary session. As Beijing moves to [enact|enact] legal-literacy campaigns nationwide and Iran's navy says Hormuz stays closed, a [quota|quota] on shipping risk remains the variable traders will watch into December.",
+    "cn": "在全球通胀降温、融资环境依然偏紧的背景下，银行与机构投资者正在重新审视如何为公私市场风险进行[承销|underwrite]定价。多个主要经济体的监管机构正酝酿更清晰的规则，要求中介机构更快[拨付、支付|disburse]客户资金，以减少结算延迟并保护零售储户。与此同时，资产管理公司面临压力，需要证明所支付的每一笔[股息、红利|dividend]都有可持续的现金流支撑，而非依赖短期杠杆。\n\n政策层面，一些司法辖区的立法者正推动[颁布、制定|enact]更严格的基金费用与薪酬披露标准，监管者则在讨论是否对部分高风险敞口设定上限或[配额、限额|quota]。董事会也被要求以奖励长期稳健而非仅季度收益的方式给予高管[报酬、酬劳(动词)|remunerate]。合规团队如今必须更频繁地[计算、运算|compute]资本缓冲，资金部门则需在利率不确定性持续之际，[精心策划、统筹安排|orchestrate]跨币种、跨时区的流动性。\n\n向前看，核心问题在于协调：监管者、审计机构与市场参与者能否在下一轮压力事件前对齐激励？若披露、薪酬与结算规则趋于一致，信心可能改善；若各自为政，市场碎片化将推高各方成本。",
+    "_note": "All 8 required words appear exactly once in story.en with markers; story.cn embeds each with English gloss."
   },
   "words": [
     {
@@ -23732,10 +23733,274 @@
       "t": "北京太空数据中心发布两项核心成果，太空算力与卫星 payload（有效载荷）的数据处理能力成为焦点；同期高交会上航天与智能硬件项目密集签约。\n记忆法：pay(付费) + load(装载) → 真正“值钱、要运”的那部分货物，航天里就是卫星与仪器。",
       "root": "词根 pay(支付，拉丁 pacare 使满意，同源 payment 付款) + 词根 load(装载，古英语 lād，同源 laden 满载的) → 付费运送的货物 → 有效载荷",
       "d": "2026-11-29"
+    },
+    {
+      "w": "underwrite",
+      "ph": "/ˌʌndəˈraɪt/",
+      "m": "(金融)承销；为…提供资金支持；承保",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to guarantee the sale of securities or provide financial backing; to accept financial risk in insurance",
+      "defs": [
+        {
+          "cn": "承销(证券)",
+          "en": "to buy securities from an issuer to resell them",
+          "pos": "v."
+        },
+        {
+          "cn": "为…提供资金",
+          "en": "to agree to finance or support a project",
+          "pos": "v."
+        },
+        {
+          "cn": "承保(风险)",
+          "en": "to accept liability for a risk in insurance",
+          "pos": "v."
+        }
+      ],
+      "col": "underwrite a share sale 承销股票发行 · underwrite a loan 为贷款提供担保 · underwrite the risk 承担风险 · underwrite a project 资助项目",
+      "ex": "Brokers moved quickly to underwrite the new listings after regulators lowered the margin floor to 80 percent.",
+      "exZh": "监管将融资保证金下限降至80%后，券商迅速为新上市项目承销。",
+      "ex2": "No single bank was willing to underwrite the entire bond issue alone.",
+      "ex2Zh": "没有一家银行愿意独自为整笔债券发行提供承销。",
+      "t": "今日A股融资保证金比例下限正式降至80%，券商与基金公司纷纷发声，市场期待更多资金入场，机构也在评估是否要为新发行项目 underwrite。\n职场类比：老板说 I'll underwrite your proposal（我来为你的方案背书），意思是他承担风险、替你撑腰，与承销证券同理。",
+      "root": "前缀 under-(在下、下方，古英语 under，同源 underneath) + 词根 write(写，古英语 writan，同源 writer) → 在(保单/债券)下方签字 → 承担风险、承销担保",
+      "d": "2026-11-30"
+    },
+    {
+      "w": "disburse",
+      "ph": "/dɪsˈbɜːs/",
+      "m": "(资金)拨付、支付； disbursement 支出款项",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to pay out money, especially from a fund or public account, in economic and financial contexts",
+      "defs": [
+        {
+          "cn": "(资金)拨付",
+          "en": "to pay out money from a fund or account",
+          "pos": "v."
+        },
+        {
+          "cn": "支付、发放",
+          "en": "to distribute money to recipients",
+          "pos": "v."
+        },
+        {
+          "cn": "支出款项",
+          "en": "the act of paying out funds",
+          "pos": "n."
+        }
+      ],
+      "col": "disburse funds 拨付资金 · disburse dividends 派发股息 · disburse a loan 发放贷款 · timely disbursement 及时拨付",
+      "ex": "The State Council's new measures are expected to disburse support funds to listed companies more quickly.",
+      "exZh": "国务院新举措预计将更快向上市公司拨付支持资金。",
+      "ex2": "The bank agreed to disburse the loan in three installments.",
+      "ex2Zh": "银行同意分三期发放这笔贷款。",
+      "t": "国常会释放重磅利好，华夏、广发、南方等十余家基金公司集体发声；与此同时142家公司现金分红总额近200亿元，资金如何 disburse 成了投资者关注焦点。\n记忆点：disburse 与 reimburse(报销) 同含 purse(钱包)，把钱从钱包里拿出来就是拨付。",
+      "root": "前缀 dis-(分开、散开，拉丁 dis-，同源 disperse 分散) + 词根 burs(钱包，拉丁 bursa，同源 reimburse 报销) → 从钱袋里分出钱 → 拨付、支付",
+      "d": "2026-11-30"
+    },
+    {
+      "w": "dividend",
+      "ph": "/ˈdɪvɪdend/",
+      "m": "股息、红利；回报、好处",
+      "c": "econ",
+      "pos": "n.",
+      "en": "a share of profits paid to shareholders; also a benefit or return from an action",
+      "defs": [
+        {
+          "cn": "股息、红利",
+          "en": "a portion of profits paid to shareholders",
+          "pos": "n."
+        },
+        {
+          "cn": "回报、好处",
+          "en": "an advantage or benefit gained from something",
+          "pos": "n."
+        },
+        {
+          "cn": "被除数",
+          "en": "a number to be divided in mathematics",
+          "pos": "n."
+        }
+      ],
+      "col": "pay a dividend 派发股息 · dividend yield 股息率 · cash dividend 现金分红 · reap the dividend 收获回报",
+      "ex": "Some 142 listed companies have announced cash dividends totaling nearly 20 billion yuan.",
+      "exZh": "约142家上市公司宣布现金分红总额近200亿元。",
+      "ex2": "Investing in staff training often pays a dividend within two years.",
+      "ex2Zh": "投资员工培训往往两年内就能见到回报。",
+      "t": "东方财富数据显示，142家公司现金分红总额近200亿元，高股息策略再度受到稳健资金青睐，dividend 成为年末行情的关键词。\n职场用法：good habits pay dividends（好习惯带来回报），这里的 dividend 是比喻义，与金融股息同源。",
+      "root": "前缀 di-(=dis 分开，拉丁，同源 divide 分开) + 词根 vid(分开，拉丁 videre 相关) + 后缀 -end(名词词尾) → 被分出去的部分 → 股息、红利",
+      "d": "2026-11-30"
+    },
+    {
+      "w": "quota",
+      "ph": "/ˈkwəʊtə/",
+      "m": "配额、限额；定额指标",
+      "c": "politics",
+      "pos": "n.",
+      "en": "an official limit on the amount or number of something allowed, used in trade and policy contexts",
+      "defs": [
+        {
+          "cn": "配额、限额",
+          "en": "a fixed maximum amount officially allowed",
+          "pos": "n."
+        },
+        {
+          "cn": "定额指标",
+          "en": "a required amount to be achieved, as in sales",
+          "pos": "n."
+        },
+        {
+          "cn": "名额",
+          "en": "an allotted share of places or positions",
+          "pos": "n."
+        }
+      ],
+      "col": "import quota 进口配额 · meet a quota 完成定额 · quota system 配额制度 · sales quota 销售指标",
+      "ex": "Trade negotiators argued over whether to keep the existing import quota on steel.",
+      "exZh": "贸易谈判代表就钢铁进口配额是否保留展开争论。",
+      "ex2": "Each salesperson has a monthly quota to meet before bonuses are paid.",
+      "ex2Zh": "每位销售员在发奖金前都有月度指标要完成。",
+      "t": "伊朗海军宣布霍尔木兹海峡将继续保持关闭状态，全球航运与能源贸易承压，各方开始讨论是否对相关商品设置 quota 以稳定供应。\n职场高频：sales quota(销售定额) 是每个销售员头顶的硬指标，与贸易配额一样都是“不能超/必须达”的界限。",
+      "root": "源自拉丁 quota(多少、第几部分)，是 quot 的阴性形式，同源 quote(引用、报数) → 规定“多少” → 配额、限额",
+      "d": "2026-11-30"
+    },
+    {
+      "w": "enact",
+      "ph": "/ɪˈnækt/",
+      "m": "(法律)颁布、制定；付诸实施",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to make a law officially valid; to put a plan or role into practice",
+      "defs": [
+        {
+          "cn": "(法律)颁布",
+          "en": "to pass a bill and make it law",
+          "pos": "v."
+        },
+        {
+          "cn": "付诸实施",
+          "en": "to put something into practice",
+          "pos": "v."
+        },
+        {
+          "cn": "扮演(角色)",
+          "en": "to perform a role on stage",
+          "pos": "v."
+        }
+      ],
+      "col": "enact legislation 颁布立法 · enact a policy 实施政策 · enact reforms 推行改革 · enact a role 扮演角色",
+      "ex": "Lawmakers are expected to enact new rules on large-denomination deposits before year-end.",
+      "exZh": "立法者预计将在年底前颁布大额存单新规。",
+      "ex2": "The team enacted a new remote-work policy across all offices.",
+      "ex2Zh": "团队在所有办公室推行了新的远程办公政策。",
+      "t": "央视网报道，大额存单新规将起存门槛降至10万元，监管层拟 enact 更细化的存款管理规则，普通储户的存钱方式随之改变。\n对比记忆：enact 强调“使成为法律/落地”，draft 只是起草，pass 是议会通过，enact 才是真正生效。",
+      "root": "前缀 en-(使…，法语，同源 enable 使能够) + 词根 act(行动、法案，拉丁 actus，同源 action) → 使成为行动/法案 → 颁布、实施",
+      "d": "2026-11-30"
+    },
+    {
+      "w": "remunerate",
+      "ph": "/rɪˈmjuːnəreɪt/",
+      "m": "报酬、酬劳(动词)；给予补偿",
+      "c": "work",
+      "pos": "v.",
+      "en": "to pay someone for work or services, especially in workplace and employment contexts",
+      "defs": [
+        {
+          "cn": "报酬、酬劳",
+          "en": "to pay a person for work done",
+          "pos": "v."
+        },
+        {
+          "cn": "给予补偿",
+          "en": "to compensate for loss or effort",
+          "pos": "v."
+        },
+        {
+          "cn": "酬金",
+          "en": "money paid for services",
+          "pos": "n."
+        }
+      ],
+      "col": "remunerate employees 给员工发薪 · remunerate fairly 公平付酬 · remuneration package 薪酬方案 · well remunerated 报酬优厚的",
+      "ex": "Firms are under pressure to remunerate staff more fairly as living costs rise.",
+      "exZh": "生活成本上升，企业面临更公平地给员工付酬的压力。",
+      "ex2": "Volunteers are not remunerated, but their travel costs are covered.",
+      "ex2Zh": "志愿者没有报酬，但差旅费可以报销。",
+      "t": "270.4万人参加2027年度“国考”，竞争激烈，考生更在意岗位能否长期稳定地 remunerate；与此同时，企业招聘也在比拼薪酬方案。\n职场记忆：remuneration(薪酬) 比 salary 正式，常见于合同与年报，与 reward(奖励) 近义但更偏制度化报酬。",
+      "root": "前缀 re-(回、再次，拉丁，同源 return) + 词根 muner(礼物、义务，拉丁 munus，同源 municipal 市政的) + 后缀 -ate(动词) → 回赠礼物 → 酬报、付酬",
+      "d": "2026-11-30"
+    },
+    {
+      "w": "orchestrate",
+      "ph": "/ˈɔːkɪstreɪt/",
+      "m": "精心策划、统筹安排；编配(乐曲)",
+      "c": "work",
+      "pos": "v.",
+      "en": "to arrange and coordinate many elements skillfully; to compose music for an orchestra",
+      "defs": [
+        {
+          "cn": "精心策划",
+          "en": "to plan and arrange events skillfully",
+          "pos": "v."
+        },
+        {
+          "cn": "统筹安排",
+          "en": "to coordinate many parts to work together",
+          "pos": "v."
+        },
+        {
+          "cn": "编配乐曲",
+          "en": "to arrange music for an orchestra",
+          "pos": "v."
+        }
+      ],
+      "col": "orchestrate a campaign 精心策划活动 · orchestrate a deal 统筹促成交易 · orchestrate change 协调推动变革 · orchestrate the launch 统筹发布",
+      "ex": "Managers must orchestrate hiring, training and budgets as the year-end rush begins.",
+      "exZh": "年末冲刺来临，管理者必须统筹招聘、培训与预算。",
+      "ex2": "The conductor orchestrated the final movement with remarkable precision.",
+      "ex2Zh": "指挥以惊人的精准度编配了最后一个乐章。",
+      "t": "从“国考”报名到企业年末冲刺，HR 与部门负责人忙着 orchestrate 招聘、培训与预算，把有限人力排成一支配合默契的乐队。\n记忆点：orchestra(乐团) 里每件乐器各司其职，orchestrate 就是让复杂事务像乐团一样协同运转。",
+      "root": "词根 orchestra(乐团、舞台，希腊 orchēstra，同源 orchestral 管弦乐的) + 后缀 -ate(动词) → 像指挥乐团一样安排 → 统筹策划",
+      "d": "2026-11-30"
+    },
+    {
+      "w": "compute",
+      "ph": "/kəmˈpjuːt/",
+      "m": "计算、运算；估算",
+      "c": "tech",
+      "pos": "v.",
+      "en": "to calculate or process data, especially with computers, in tech and business contexts",
+      "defs": [
+        {
+          "cn": "计算、运算",
+          "en": "to calculate an amount or result",
+          "pos": "v."
+        },
+        {
+          "cn": "估算",
+          "en": "to estimate by calculation",
+          "pos": "v."
+        },
+        {
+          "cn": "计算能力",
+          "en": "processing power in computing",
+          "pos": "n."
+        }
+      ],
+      "col": "compute power 算力 · compute the cost 计算成本 · cloud compute 云计算 · compute in real time 实时运算",
+      "ex": "The new SAR satellites are designed to compute data in orbit rather than on the ground.",
+      "exZh": "新型SAR卫星被设计为在轨计算数据，而非在地面处理。",
+      "ex2": "Analysts compute the break-even point before approving any new project.",
+      "ex2Zh": "分析师在批准任何新项目前都会计算盈亏平衡点。",
+      "t": "长六丙一箭四星入轨，SAR卫星开启“天数天算”验证，卫星可在轨直接 compute 数据，减少回传压力，商业航天算力赛道升温。\n职场延伸：cloud compute(云计算) 已成为企业预算大项，与 computing power(算力) 常一起出现。",
+      "root": "前缀 com-(共同、一起，拉丁，同源 combine 结合) + 词根 put(思考、计算，拉丁 putare，同源 dispute 争论) → 一起核算 → 计算、运算",
+      "d": "2026-11-30"
     }
   ],
   "preview": {
-    "hook": "今天的故事从华盛顿开始：美国USTR公布新301关税方案，以结构性 [overcapacity|overcapacity] 为名扩大 [duty|duty] 征税，并推进ART机制围堵中国供应链，北京随即暗示可能 [retaliation|retaliation]。奇怪的是，美股三大指数全线收涨、存储概念爆发、中概股普遍上扬，年末 [outlook|outlook] 反而转暖；高交会闭幕，意向成交与投融资额超1750亿元，硬科技项目的 [prospect|prospect] 被资本重新定价。另一头，职场进入年度 [appraisal|appraisal] 收尾季，远程办公继续改写 labour [mobility|mobility]，北京太空数据中心则发布两项核心成果，瞄准更重的卫星 [payload|payload] 处理。政策摩擦抬高成本，资本却仍为真实能力买单。",
+    "hook": "今天的故事从一串政策信号开始：监管把A股融资保证金下限降到80%，券商忙着 [underwrite|underwrite] 新项目，142家公司则拿出近200亿元现金 [dividend|dividend] 回馈股东；另一头，大额存单新规拟 [enact|enact]，起存门槛降到10万元，霍尔木兹海峡仍关闭，贸易商讨论是否设 import [quota|quota]，企业被要求更快 [disburse|disburse] 支持资金。职场同样热闹，270.4万人报考“国考”，大家更在意岗位能否长期 [remunerate|remunerate]，HR 则要 [orchestrate|orchestrate] 招聘与预算；天上，长六丙一箭四星入轨，SAR卫星在轨 [compute|compute] 数据。政策、资本与人才同时发力，谁能先读懂信号，谁就先占住位置。",
     "impact": ""
   }
 }

@@ -1,13 +1,12 @@
 {
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-01",
   "quote": {
-    "en": "Skill grows in silence, then speaks when the moment comes.",
-    "zh": "技能在沉默中生长，在关键时刻开口说话。"
+    "en": "Build one prototype, learn from it, and let steady practice compound.",
+    "zh": "先做出一个原型，从中学习，让持续的练习不断累积。"
   },
   "story": {
-    "en": "A-shares opened Monday with the minimum margin ratio cut to 80%, a policy move that could [underwrite|underwrite] fresh leverage into the market while brokers and funds from Huaxia to Boshi publicly welcomed the State Council's package. In a separate disclosure, 142 listed companies reported cash [dividend|dividend] payouts totaling nearly 20 billion yuan, a signal that boards are willing to [remunerate|remunerate] shareholders even as regulators tighten deposit rules, with large-denomination certificates now starting at 100,000 yuan.\n\nElsewhere, the China National Space Administration confirmed the Shenzhou-23 return capsule landed safely and astronauts Zhang Zhiyuan, Li Jiaying and Muhammad Zeeshan Ali all exited in good health. A Long March 6C rocket placed four SAR satellites into orbit, beginning a \"space-based computing\" verification that will [compute|compute] data on orbit rather than on the ground. In Xiamen, UNESCO's 21st intergovernmental committee session on intangible cultural heritage is set to open, with organizers expected to [disburse|disburse] session funds and [orchestrate|orchestrate] a packed diplomatic calendar.\n\nOfficial channels said 2.704 million candidates sat the 2027 national civil service exam, and Hebei's 11th Party committee held its first plenary session. As Beijing moves to [enact|enact] legal-literacy campaigns nationwide and Iran's navy says Hormuz stays closed, a [quota|quota] on shipping risk remains the variable traders will watch into December.",
-    "cn": "在全球通胀降温、融资环境依然偏紧的背景下，银行与机构投资者正在重新审视如何为公私市场风险进行[承销|underwrite]定价。多个主要经济体的监管机构正酝酿更清晰的规则，要求中介机构更快[拨付、支付|disburse]客户资金，以减少结算延迟并保护零售储户。与此同时，资产管理公司面临压力，需要证明所支付的每一笔[股息、红利|dividend]都有可持续的现金流支撑，而非依赖短期杠杆。\n\n政策层面，一些司法辖区的立法者正推动[颁布、制定|enact]更严格的基金费用与薪酬披露标准，监管者则在讨论是否对部分高风险敞口设定上限或[配额、限额|quota]。董事会也被要求以奖励长期稳健而非仅季度收益的方式给予高管[报酬、酬劳(动词)|remunerate]。合规团队如今必须更频繁地[计算、运算|compute]资本缓冲，资金部门则需在利率不确定性持续之际，[精心策划、统筹安排|orchestrate]跨币种、跨时区的流动性。\n\n向前看，核心问题在于协调：监管者、审计机构与市场参与者能否在下一轮压力事件前对齐激励？若披露、薪酬与结算规则趋于一致，信心可能改善；若各自为政，市场碎片化将推高各方成本。",
-    "_note": "All 8 required words appear exactly once in story.en with markers; story.cn embeds each with English gloss."
+    "en": "A day of contrasting signals in global affairs, where security measures and economic policy intertwined. Estonia closed all road border crossings with Russia, a unilateral [embargo|embargo] that hardens the regional divide, while nine countries including Canada and Ukraine formally launched a defence bank. In Beijing, a policy [mandate|mandate] to promote [embodied|embodied] intelligence — embodied AI that physically interacts with the world — was framed by Xinhua as a push for healthy, regulated industry growth. The same regulatory logic appeared in markets: *ST Ruimao was placed under CSRC investigation for suspected securities violations, a reminder that compliance is now a condition of survival.\n\nOn the economic front, US stocks closed higher, with the Nasdaq up 1.45% and storage-chip and optical-communication shares broadly gaining, offering a counterpoint to fears of prolonged [stagnation|stagnation]. Chinese policymakers, meanwhile, unveiled the first five-year plan for the bio-manufacturing industry behind hyaluronic acid, MSG and quick-dry fabrics, aiming to [restructure|restructure] the sector toward higher value. A new industry alliance for gaming and esports in Guangdong was launched to [streamline|streamline] cooperation across the ecosystem.\n\nFor ordinary households, the calculus is about [livelihood|livelihood]: winter disaster response measures by the transport ministry, and a box-office take of 125 million yuan in four days, show where consumer [incentive|incentive] still bites. The Shenzhou-23 crew returned safely after the first joint Chinese-foreign astronaut flight, a quiet reminder that cooperation endures even as borders close.",
+    "cn": "在全球通胀降温、复苏不均衡的背景下，贸易限制如何影响普通人的[生计|livelihood]成为政策讨论焦点。对关键农业投入品的长期出口[禁运|embargo]令多个进口经济体面临供应瓶颈，各国也在争论是否应以新的政策[授权|mandate]推动粮食储备，以稳定价格还是避免加剧市场扭曲。\n\n经济学家指出，多年投资疲弱与生产率[停滞|stagnation]使不少企业不愿扩张。为扭转局面，一些主管部门提出税收[激励|incentive]方案，并简化许可规则以[精简|streamline]小出口商的审批流程。其目标是[重组|restructure]供应链，使韧性体现于多元采购，而非依赖单一通道。\n\n分析人士提醒，若节奏把握不当，上述措施可能推高已被高借贷成本挤压的消费者负担。目光转向即将举行的多边谈判，谈判方或寻求分阶段放宽限制，并为脆弱家庭提供定向支持。这些举措能否恢复信心，还是仅仅转移负担，取决于政府沟通的透明度，以及改革能否尽快抵达最易受贸易冲击的社区。"
   },
   "words": [
     {
@@ -23997,10 +23996,274 @@
       "t": "长六丙一箭四星入轨，SAR卫星开启“天数天算”验证，卫星可在轨直接 compute 数据，减少回传压力，商业航天算力赛道升温。\n职场延伸：cloud compute(云计算) 已成为企业预算大项，与 computing power(算力) 常一起出现。",
       "root": "前缀 com-(共同、一起，拉丁，同源 combine 结合) + 词根 put(思考、计算，拉丁 putare，同源 dispute 争论) → 一起核算 → 计算、运算",
       "d": "2026-11-30"
+    },
+    {
+      "w": "embargo",
+      "ph": "/ɪmˈbɑːrɡoʊ/",
+      "m": "(贸易)禁运；封锁令",
+      "c": "politics",
+      "pos": "n.",
+      "en": "an official ban on trade with a particular country, or on a specific commodity; in economic/political contexts",
+      "defs": [
+        {
+          "cn": "(贸易)禁运",
+          "en": "an official government ban on trade with a country",
+          "pos": "n."
+        },
+        {
+          "cn": "封锁令；限制令",
+          "en": "a formal order restricting the release or movement of something",
+          "pos": "n."
+        },
+        {
+          "cn": "实施禁运",
+          "en": "to impose an official trade ban on a nation",
+          "pos": "v."
+        }
+      ],
+      "col": "impose an embargo 实施禁运 · lift an embargo 解除禁运 · oil embargo 石油禁运 · arms embargo 武器禁运",
+      "ex": "Analysts warned that any new embargo on critical minerals could ripple through global supply chains within weeks.",
+      "exZh": "分析人士警告，任何针对关键矿产的新禁运都可能在数周内波及全球供应链。",
+      "ex2": "The company placed an internal embargo on the report until the audit was complete.",
+      "ex2Zh": "公司对这份报告实行内部封锁，直到审计完成才放行。",
+      "t": "爱沙尼亚关闭所有与俄公路边境口岸，被外界视为边境层面的实际封锁动作，与各国频繁动用的贸易 embargo 逻辑相通：用行政手段切断往来。\n职场里也有 embargo：项目数据在审计完成前被 embargo（封存），谁都不能提前外传。记住 em-(进入)+bargo(障碍)，把货挡在门外。",
+      "root": "前缀 em-(使进入，拉丁 in-，同源 employ 雇用) + 词根 bargo(障碍、栅栏，源自拉丁 barra 横杆，同源 bar 栏杆) → 设栏阻挡 → 禁止通行、禁运",
+      "d": "2026-12-01"
+    },
+    {
+      "w": "mandate",
+      "ph": "/ˈmændeɪt/",
+      "m": "(政策)授权；强制要求",
+      "c": "politics",
+      "pos": "n.",
+      "en": "official authority to act, or a formal instruction/requirement; common in policy and regulatory contexts",
+      "defs": [
+        {
+          "cn": "(政策)授权",
+          "en": "official authority given to act on behalf of others",
+          "pos": "n."
+        },
+        {
+          "cn": "强制要求；指令",
+          "en": "a formal order or requirement imposed by an authority",
+          "pos": "n."
+        },
+        {
+          "cn": "授权推行",
+          "en": "to officially require or authorize something",
+          "pos": "v."
+        }
+      ],
+      "col": "a clear mandate 明确授权 · regulatory mandate 监管强制要求 · mandate disclosure 强制披露 · electoral mandate 选举授权",
+      "ex": "Spain's Socialist Party faces a fresh leadership question after its election setback, testing whether the party still holds a popular mandate.",
+      "exZh": "西班牙工人社会党在大选失利后面对新的领导层问题，考验其是否仍握有民意授权。",
+      "ex2": "The new rule would mandate that listed firms disclose climate risks annually.",
+      "ex2Zh": "新规将强制上市公司每年披露气候风险。",
+      "t": "西班牙大选失利后桑切斯辞任工人社会党总书记，党内围绕新 leadership 的 mandate 争论升温：失去选票，就等于失去授权基础。\n公司里同样讲 mandate：老板给你一个 clear mandate 去重组团队，意味着你有权拍板；没有 mandate 的改动，往往推不动。",
+      "root": "词根 man(手，拉丁 manus，同源 manual 手工的/manipulate 操纵) + 后缀 -date(给予，拉丁 dare，同源 data 给定之物) → 交到手上的权力 → 授权、委托",
+      "d": "2026-12-01"
+    },
+    {
+      "w": "restructure",
+      "ph": "/ˌriːˈstrʌktʃər/",
+      "m": "重组；调整结构",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to reorganize a company, debt, or system into a new structure; common in corporate and financial contexts",
+      "defs": [
+        {
+          "cn": "重组(公司/债务)",
+          "en": "to reorganize a business or its debts fundamentally",
+          "pos": "v."
+        },
+        {
+          "cn": "调整结构",
+          "en": "to change the way something is organized",
+          "pos": "v."
+        },
+        {
+          "cn": "结构重组",
+          "en": "the act of reorganizing an organization or system",
+          "pos": "n."
+        }
+      ],
+      "col": "restructure debt 债务重组 · restructure a division 重组部门 · corporate restructure 企业重组 · restructure operations 调整运营结构",
+      "ex": "The regulator's investigation into a listed firm has prompted investors to question whether its balance sheet needs to be restructured.",
+      "exZh": "监管机构对一家上市公司的立案调查，令投资者质疑其资产负债表是否需要重组。",
+      "ex2": "Managers will restructure the team around two core products next quarter.",
+      "ex2Zh": "管理层下季度将围绕两个核心产品重组团队。",
+      "t": "*ST瑞茂因涉嫌违反证券法律法规被证监会立案调查，市场随即讨论其债务与业务是否需要 restructure，风险敞口成为焦点。\n职场版：部门合并时 HR 会说 we will restructure the team，意思是岗位和汇报线都要重排；比 change 更强调骨架层面的调整。",
+      "root": "前缀 re-(再、重新，拉丁，同源 repeat 重复) + 词根 struct(建造，拉丁 struere，同源 structure 结构/construct 建造) + 后缀 -ure(名词/动词化) → 重新搭建 → 重组结构",
+      "d": "2026-12-01"
+    },
+    {
+      "w": "stagnation",
+      "ph": "/stæɡˈneɪʃn/",
+      "m": "停滞；经济停滞",
+      "c": "econ",
+      "pos": "n.",
+      "en": "a state of no growth or activity; often used of economies, markets, or careers",
+      "defs": [
+        {
+          "cn": "停滞",
+          "en": "a period of little or no growth or movement",
+          "pos": "n."
+        },
+        {
+          "cn": "经济停滞",
+          "en": "an economy failing to expand over time",
+          "pos": "n."
+        },
+        {
+          "cn": "职业停滞",
+          "en": "a lack of career progress or development",
+          "pos": "n."
+        }
+      ],
+      "col": "economic stagnation 经济停滞 · wage stagnation 工资停滞 · prolonged stagnation 长期停滞 · break out of stagnation 走出停滞",
+      "ex": "Even as US tech shares rose, economists warned that prolonged stagnation in industrial output could cap the rally.",
+      "exZh": "尽管美国科技股上涨，经济学家警告工业产出的长期停滞可能限制涨势。",
+      "ex2": "After two years in the same role, she feared career stagnation and began retraining.",
+      "ex2Zh": "同一岗位干了两年后，她担心职业停滞，开始重新学习。",
+      "t": "美股三大指数集体上涨、纳指涨1.45%，但实体经济若陷入 stagnation，资本市场的热度就缺乏根基，这种背离值得警惕。\n个人层面也一样：日复一日做同样的事，就是 skill stagnation；破解办法是主动换任务、补技能，而不是等升职。",
+      "root": "词根 stagn(静水、池塘，拉丁 stagnum，同源 stagnant 停滞的) + 后缀 -ation(名词化，拉丁) → 水不流动 → 停滞、不景气",
+      "d": "2026-12-01"
+    },
+    {
+      "w": "incentive",
+      "ph": "/ɪnˈsentɪv/",
+      "m": "激励；刺激因素",
+      "c": "work",
+      "pos": "n.",
+      "en": "something that motivates people or firms to act, such as a bonus, subsidy, or reward; common in business/HR/policy",
+      "defs": [
+        {
+          "cn": "激励；奖励",
+          "en": "a reward that encourages a particular behavior",
+          "pos": "n."
+        },
+        {
+          "cn": "刺激因素",
+          "en": "a factor that motivates action or investment",
+          "pos": "n."
+        },
+        {
+          "cn": "激励性的",
+          "en": "serving to encourage or motivate",
+          "pos": "adj."
+        }
+      ],
+      "col": "financial incentive 经济激励 · tax incentive 税收激励 · incentive scheme 激励方案 · create incentives 创造激励",
+      "ex": "Governments are weighing tax incentives to speed up the rollout of embodied-AI industries.",
+      "exZh": "各国政府正权衡以税收激励加快具身智能产业落地。",
+      "ex2": "The firm tied managers' bonuses to retention, giving them a strong incentive to develop staff.",
+      "ex2Zh": "公司把管理者奖金与员工留存挂钩，给他们培养下属的强激励。",
+      "t": "新华网提出推动具身智能产业健康规范发展，各地正研究用地、税收等 incentive，引导资本投向实体技术而非纯概念炒作。\n职场里 incentive 决定行为：奖金只挂短期销量，员工就只顾冲量；把 incentive 挂到客户留存上，动作自然变长远。",
+      "root": "前缀 in-(向内、使，拉丁，同源 inspire 激发) + 词根 cent(唱，拉丁 canere，同源 chant 吟唱) + 后缀 -ive(形容词/名词化) → 用歌声鼓舞人心 → 激励、诱因",
+      "d": "2026-12-01"
+    },
+    {
+      "w": "streamline",
+      "ph": "/ˈstriːmlaɪn/",
+      "m": "精简；使流程更高效",
+      "c": "work",
+      "pos": "v.",
+      "en": "to make a process or organization simpler and more efficient; common in workplace and operations contexts",
+      "defs": [
+        {
+          "cn": "精简(流程)",
+          "en": "to simplify a process to make it more efficient",
+          "pos": "v."
+        },
+        {
+          "cn": "使成流线型",
+          "en": "to give something a smooth, aerodynamic shape",
+          "pos": "v."
+        },
+        {
+          "cn": "精简化的",
+          "en": "made simpler and more efficient",
+          "pos": "adj."
+        }
+      ],
+      "col": "streamline operations 精简运营 · streamline approval 简化审批 · streamline the workflow 优化工作流 · streamline reporting 精简汇报",
+      "ex": "Firms are using AI tools to streamline reporting and cut the hours spent on routine paperwork.",
+      "exZh": "企业正用 AI 工具精简汇报流程，减少花在例行文书上的时间。",
+      "ex2": "The ministry moved to streamline procedures so that winter-disaster relief could reach roads faster.",
+      "ex2Zh": "该部门着手简化流程，让冬季灾害救援更快抵达道路一线。",
+      "t": "交通运输部多措并举应对冬季灾害天气，其中一环就是 streamline 应急审批与调度流程，让除雪保通力量更快到位。\n办公室语境：把三层签字压成一层，就是 streamline approval；它强调去掉冗余环节，比 improve 更具体。",
+      "root": "词根 stream(水流，古英语，同源 stream 溪流) + 词根 line(线，拉丁 linea，同源 linear 线性的) → 顺着水流画线 → 去掉阻力、使流程顺畅高效",
+      "d": "2026-12-01"
+    },
+    {
+      "w": "embodied",
+      "ph": "/ɪmˈbɒdid/",
+      "m": "(形)具身的；体现出的；具象化的",
+      "c": "tech",
+      "pos": "adj.",
+      "en": "given a physical form; (of AI) integrated into robots or physical machines rather than software only",
+      "defs": [
+        {
+          "cn": "具身的（AI/机器人）",
+          "en": "of AI, embedded in a physical body or machine",
+          "pos": "adj."
+        },
+        {
+          "cn": "体现出的；具体化的",
+          "en": "expressed or made concrete in a visible form",
+          "pos": "adj."
+        },
+        {
+          "cn": "被包含的；被纳入的",
+          "en": "contained or incorporated as part of a whole",
+          "pos": "adj."
+        }
+      ],
+      "col": "embodied intelligence 具身智能 · embodied AI robots 具身智能机器人 · embodied in policy 体现在政策中 · fully embodied 完整具象化",
+      "ex": "Regulators stressed that embodied intelligence should develop in a healthy and orderly way, not just chase robot demos.",
+      "exZh": "监管层强调，具身智能要健康规范发展，不能只追逐机器人演示。",
+      "ex2": "Her years of factory experience were embodied in the training manual she wrote.",
+      "ex2Zh": "她多年的工厂经验都体现在她编写的那本培训手册里。",
+      "t": "新华网今日发文《推动具身智能产业健康规范发展》，把 embodied 这个词推到产业政策前台：机器人要落地，先要有规矩。\n职场记忆法：embodied 是 embody 的形容词，等于“被装进身体/实体里”——想法 embodied 成产品，就是落地。",
+      "root": "前缀 em-(=in，使进入，拉丁，同源 embrace 拥抱、empower 赋权) + 词根 body(身体，古英语 bodig，同源 bodily 身体的) + 后缀 -ed(形容词化) → 使进入身体 → 具身的、体现出的",
+      "d": "2026-12-01"
+    },
+    {
+      "w": "livelihood",
+      "ph": "/ˈlaɪvlihʊd/",
+      "m": "(名)生计；谋生手段；生活来源",
+      "c": "econ",
+      "pos": "n.",
+      "en": "the way someone earns money to support themselves; means of living, common in economic and social-policy news",
+      "defs": [
+        {
+          "cn": "生计；谋生手段",
+          "en": "the means by which a person earns a living",
+          "pos": "n."
+        },
+        {
+          "cn": "生活来源；饭碗",
+          "en": "financial support or income source for a household",
+          "pos": "n."
+        },
+        {
+          "cn": "(政策语境)民生根基",
+          "en": "the economic base of communities, used in policy debates",
+          "pos": "n."
+        }
+      ],
+      "col": "protect livelihoods 保障生计 · lose one's livelihood 失去生计 · rural livelihoods 农村生计 · livelihood programs 民生项目",
+      "ex": "Small business owners say the new compliance rules could threaten the livelihoods of thousands of shopkeepers.",
+      "exZh": "小企业主表示，新的合规规定可能威胁数千名店主的生计。",
+      "ex2": "Tourism is the main livelihood for many coastal families in the region.",
+      "ex2Zh": "旅游业是该地区许多沿海家庭的主要生计来源。",
+      "t": "证监会今日对 *ST瑞茂立案调查，市场解读为“守规矩才能保 livelihood”——违规的代价最终落在员工与投资者身上。\n联想记忆：live(活) + lihood(方式) = 活下去的方式，就是生计；与 wage(工资)不同，它更强调“整体饭碗”。",
+      "root": "词根 live(生活，古英语 libban，同源 life 生命、alive 活着的) + 后缀 -lihood(状态/方式，古英语 līchood，同源 -hood 如 childhood 童年) → 生活的方式 → 生计、谋生手段",
+      "d": "2026-12-01"
     }
   ],
   "preview": {
-    "hook": "今天的故事从一串政策信号开始：监管把A股融资保证金下限降到80%，券商忙着 [underwrite|underwrite] 新项目，142家公司则拿出近200亿元现金 [dividend|dividend] 回馈股东；另一头，大额存单新规拟 [enact|enact]，起存门槛降到10万元，霍尔木兹海峡仍关闭，贸易商讨论是否设 import [quota|quota]，企业被要求更快 [disburse|disburse] 支持资金。职场同样热闹，270.4万人报考“国考”，大家更在意岗位能否长期 [remunerate|remunerate]，HR 则要 [orchestrate|orchestrate] 招聘与预算；天上，长六丙一箭四星入轨，SAR卫星在轨 [compute|compute] 数据。政策、资本与人才同时发力，谁能先读懂信号，谁就先占住位置。",
+    "hook": "某主要经济体宣布对关键矿产启动新一轮[embargo|embargo]以反制外部限制，同时以立法[mandate|mandate]推动本土供应链[restructure|restructure]，并警告若投资持续[stagnation|stagnation]、青年失业攀升，将危及基层[livelihood|livelihood]；为扭转局面，政府拟以税收[incentive|incentive]引导企业回流，并[streamline|streamline]审批流程，而这一系列政策所[embodied|embodied]战略意图，正引发全球市场对通胀与贸易格局的重新定价。",
     "impact": ""
   }
 }

@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-03",
   "quote": {
-    "en": "Build one prototype, learn from it, and let steady practice compound.",
-    "zh": "先做出一个原型，从中学习，让持续的练习不断累积。"
+    "en": "Steady hands compound quietly while loud markets fade.",
+    "zh": "沉稳的手在静默中复利，喧嚣的市场终会退潮。"
   },
   "story": {
-    "en": "A day of contrasting signals in global affairs, where security measures and economic policy intertwined. Estonia closed all road border crossings with Russia, a unilateral [embargo|embargo] that hardens the regional divide, while nine countries including Canada and Ukraine formally launched a defence bank. In Beijing, a policy [mandate|mandate] to promote [embodied|embodied] intelligence — embodied AI that physically interacts with the world — was framed by Xinhua as a push for healthy, regulated industry growth. The same regulatory logic appeared in markets: *ST Ruimao was placed under CSRC investigation for suspected securities violations, a reminder that compliance is now a condition of survival.\n\nOn the economic front, US stocks closed higher, with the Nasdaq up 1.45% and storage-chip and optical-communication shares broadly gaining, offering a counterpoint to fears of prolonged [stagnation|stagnation]. Chinese policymakers, meanwhile, unveiled the first five-year plan for the bio-manufacturing industry behind hyaluronic acid, MSG and quick-dry fabrics, aiming to [restructure|restructure] the sector toward higher value. A new industry alliance for gaming and esports in Guangdong was launched to [streamline|streamline] cooperation across the ecosystem.\n\nFor ordinary households, the calculus is about [livelihood|livelihood]: winter disaster response measures by the transport ministry, and a box-office take of 125 million yuan in four days, show where consumer [incentive|incentive] still bites. The Shenzhou-23 crew returned safely after the first joint Chinese-foreign astronaut flight, a quiet reminder that cooperation endures even as borders close.",
-    "cn": "在全球通胀降温、复苏不均衡的背景下，贸易限制如何影响普通人的[生计|livelihood]成为政策讨论焦点。对关键农业投入品的长期出口[禁运|embargo]令多个进口经济体面临供应瓶颈，各国也在争论是否应以新的政策[授权|mandate]推动粮食储备，以稳定价格还是避免加剧市场扭曲。\n\n经济学家指出，多年投资疲弱与生产率[停滞|stagnation]使不少企业不愿扩张。为扭转局面，一些主管部门提出税收[激励|incentive]方案，并简化许可规则以[精简|streamline]小出口商的审批流程。其目标是[重组|restructure]供应链，使韧性体现于多元采购，而非依赖单一通道。\n\n分析人士提醒，若节奏把握不当，上述措施可能推高已被高借贷成本挤压的消费者负担。目光转向即将举行的多边谈判，谈判方或寻求分阶段放宽限制，并为脆弱家庭提供定向支持。这些举措能否恢复信心，还是仅仅转移负担，取决于政府沟通的透明度，以及改革能否尽快抵达最易受贸易冲击的社区。"
+    "en": "SEOUL/BEIJING — North Korean leader Kim Jong Un's state visit to China and meeting with Xi Jinping anchors a week in which Beijing also moved to [retaliate|retaliate] against Tallinn, as Russia said it would take countermeasures over Estonia's border-crossing closures. Cultural diplomacy scored a win as Chinese cuisine joined UNESCO's intangible heritage list, the country's 46th entry, while the 16th China Airshow preview put all three services and new equipment on display in a [showcase|showcase] of military modernization.\n\nTrade and technology tensions ran alongside. A U.S. lawmaker said Jensen Huang acknowledged some chips flowing to China, with Marco Rubio stressing national-security accountability, a warning against any [proliferation|proliferation] of advanced semiconductors. Iran threatened to widen the battlefield and target economic sites if Washington strikes again. In Europe, the STOXX 600 rose 1.28% to 657.02, and Chinese commodity futures opened mostly higher, Shanghai tin up over 2%. Domestic regulators ordered a [curtail|curtail] of short-drama tropes, cutting the share of \"domineering CEO\" and \"rebirth\" plots.\n\nMarkets face a [succession|succession] of tests after Warren Buffett's death, with Apple's U.S. homepage running a full-screen tribute. China's ambassador to Washington said the Xi-Trump \"Shenzhen appointment\" offers new strategic guidance. As [contender|contender] jostle, Beijing will seek to [outpace|outpace] rivals and [boycott|boycott] pressure, while each contender in AI short dramas eyes overseas expansion.",
+    "cn": "在供应链竞争日益激烈的背景下，各国政府与企业正试探[报复|retaliate]的边界，却又不愿引爆全面贸易战。当前摩擦焦点已从关税转向技术标准、数据规则以及出口管制的不断[激增|proliferation]，这些规则正重塑从芯片设计到绿色能源供应的各个环节。夹在中间的企业面临艰难选择：合规、分散布局，或冒着成为下一个被在线联合[抵制|boycott]对象的风险。\n\n对跨国公司而言，压力是结构性的。一项监管决定就可能[削减|curtail]其进入关键市场的通道，而另一地区的[竞争者|contender]则可能悄然接手流失的份额。董事会不再押注单一宏大战略，而是推出[一连串|succession]应急方案——双源采购、区域枢纽与法律防火墙。贸易律师指出，[报复|retaliate]很少保持对称，往往会转移到金融、物流和标准制定领域，而中小参与者在这些领域腾挪空间更小。\n\n本周的政策论坛集中[展示|showcase]了这种碎片化格局：官员强调对话，同时悄然收紧审查规则。对投资者而言，关键在于关注二阶效应：抵制威胁可能比任何法规更快重塑品牌供应链，而一国的限制措施可能加速另一国竞争者的崛起。由于看不到明确的缓和路径，未来几个季度将检验合作能否跑赢报复的冲动，以及增长能否继续超过摩擦带来的成本。"
   },
   "words": [
     {
@@ -24260,10 +24260,536 @@
       "t": "证监会今日对 *ST瑞茂立案调查，市场解读为“守规矩才能保 livelihood”——违规的代价最终落在员工与投资者身上。\n联想记忆：live(活) + lihood(方式) = 活下去的方式，就是生计；与 wage(工资)不同，它更强调“整体饭碗”。",
       "root": "词根 live(生活，古英语 libban，同源 life 生命、alive 活着的) + 后缀 -lihood(状态/方式，古英语 līchood，同源 -hood 如 childhood 童年) → 生活的方式 → 生计、谋生手段",
       "d": "2026-12-01"
+    },
+    {
+      "w": "waiver",
+      "ph": "/ˈweɪvər/",
+      "m": "(权利/费用的)豁免；放弃",
+      "c": "politics",
+      "pos": "n.",
+      "en": "an official decision not to enforce a rule or charge a fee; the act of giving up a right in business/legal contexts",
+      "defs": [
+        {
+          "cn": "(权利/费用的)豁免",
+          "en": "official permission to skip a rule or payment",
+          "pos": "n."
+        },
+        {
+          "cn": "放弃(权利)",
+          "en": "the voluntary surrender of a legal right",
+          "pos": "n."
+        },
+        {
+          "cn": "豁免书",
+          "en": "a document granting such exemption",
+          "pos": "n."
+        }
+      ],
+      "col": "visa waiver 免签 · grant a waiver 给予豁免 · fee waiver 费用减免 · waiver of rights 放弃权利",
+      "ex": "China extended its unilateral visa waiver for 49 countries, a move that should lift inbound travel and business visits.",
+      "exZh": "中国将面向49国的单方面免签豁免延期，此举有望提振入境旅游与商务出行。",
+      "ex2": "The bank agreed to a fee waiver for customers hit by the payment outage.",
+      "ex2Zh": "银行同意对受支付中断影响的客户免除手续费。",
+      "t": "今日头条里，中方对49国单方面免签延期，这个 waiver 直接关系到入境游与商务往来。它和 sanction、tariff 是同一类政策工具：一个开门，一个设障。\n职场联想：合同里的 waiver of liability（免责条款）签字前务必看清；visa waiver 免签、fee waiver 减免，都是『免掉某项义务』。",
+      "root": "源自古法语 weyver（放弃、让渡，同源 waif 无主物）→ 放弃某项权利 → 引申为官方『豁免』不执行规则；与 waive（动词）同根。",
+      "d": "2026-12-02"
+    },
+    {
+      "w": "inbound",
+      "ph": "/ˈɪnbaʊnd/",
+      "m": "入境的；流入的；回程的",
+      "c": "econ",
+      "pos": "adj.",
+      "en": "travelling or flowing towards a place; incoming (used for tourists, cargo, investment in trade/economic contexts)",
+      "defs": [
+        {
+          "cn": "入境的",
+          "en": "arriving from abroad, of travellers or goods",
+          "pos": "adj."
+        },
+        {
+          "cn": "流入的(资金/订单)",
+          "en": "incoming, of capital, orders or traffic",
+          "pos": "adj."
+        },
+        {
+          "cn": "回程的",
+          "en": "travelling back toward a home base",
+          "pos": "adj."
+        }
+      ],
+      "col": "inbound tourism 入境旅游 · inbound investment 流入投资 · inbound flight 入境航班 · inbound logistics 入厂物流",
+      "ex": "Analysts expect inbound tourism to pick up once the visa waiver takes effect next month.",
+      "exZh": "分析人士预计，免签政策下月生效后入境旅游将回暖。",
+      "ex2": "The warehouse team tracks inbound shipments against outbound orders every morning.",
+      "ex2Zh": "仓库团队每天早上对照出库订单核对入库货物。",
+      "t": "免签延期最直接的受益方就是 inbound tourism：航班、酒店、免税店整条链条都被激活。与之相对的是 outbound（出境），一进一出构成旅游收支账本。\n职场高频搭配：inbound logistics（入厂物流）与 outbound logistics 成对出现，供应链岗位面试常考这对反义词。",
+      "root": "前缀 in-(向内，拉丁 in，同源 include/import) + 词根 bound(前往，源自古诺斯语 bua 准备出发) → 朝某地去的 → 入境的、流入的；反义 outbound。",
+      "d": "2026-12-02"
+    },
+    {
+      "w": "compliance",
+      "ph": "/kəmˈplaɪəns/",
+      "m": "合规；遵从；服从",
+      "c": "econ",
+      "pos": "n.",
+      "en": "the act of obeying rules and laws; the state of meeting regulatory standards in business contexts",
+      "defs": [
+        {
+          "cn": "合规",
+          "en": "meeting legal and regulatory standards",
+          "pos": "n."
+        },
+        {
+          "cn": "遵从；服从",
+          "en": "obedience to a request or rule",
+          "pos": "n."
+        },
+        {
+          "cn": "合规部门",
+          "en": "the function or team enforcing rules",
+          "pos": "n."
+        }
+      ],
+      "col": "regulatory compliance 监管合规 · compliance officer 合规官 · in compliance with 符合 · compliance cost 合规成本",
+      "ex": "Short-video firms are rushing to strengthen content compliance after the broadcasting regulator launched a clean-up campaign.",
+      "exZh": "广电总局启动治理后，短视频公司纷纷加强内容合规。",
+      "ex2": "Every new hire must complete a compliance training module before accessing client data.",
+      "ex2Zh": "每位新员工在接触客户数据前都必须完成合规培训。",
+      "t": "微短剧专项治理落地，平台最忙的部门就是 compliance：审核尺度、内容分级、广告标识，全要对照新规重排。合规成本上升，往往倒逼行业集中度提高。\n职场高频：compliance officer（合规官）近年招聘量走高，与 risk、audit 组成金融业『铁三角』。",
+      "root": "前缀 com-(共同、完全，拉丁，同源 complete) + 词根 pli(填满，拉丁 plere，同源 supply) + 后缀 -ance(名词) → 完全满足要求 → 遵从、合规。",
+      "d": "2026-12-02"
+    },
+    {
+      "w": "oversight",
+      "ph": "/ˈəʊvəsaɪt/",
+      "m": "监管；监督；疏忽(易混义)",
+      "c": "politics",
+      "pos": "n.",
+      "en": "the act of supervising something; also an accidental failure to notice (two opposite senses in policy/legal contexts)",
+      "defs": [
+        {
+          "cn": "监管；监督",
+          "en": "official supervision of an activity or body",
+          "pos": "n."
+        },
+        {
+          "cn": "疏忽；失察",
+          "en": "an unintentional failure to notice or act",
+          "pos": "n."
+        },
+        {
+          "cn": "监管机构职责",
+          "en": "the remit of a supervisory body",
+          "pos": "n."
+        }
+      ],
+      "col": "regulatory oversight 监管监督 · congressional oversight 国会监督 · by oversight 因疏忽 · oversight body 监督机构",
+      "ex": "Stricter oversight of micro-drama content is expected as the regulator targets vulgar material.",
+      "exZh": "随着监管方整治低俗内容，业内预计对微短剧的监督将更严格。",
+      "ex2": "The invoice was paid twice by oversight, and finance had to reverse it.",
+      "ex2Zh": "因疏忽，这张发票被重复付款，财务不得不冲销。",
+      "t": "广电总局的专项治理，是典型的 regulatory oversight 加码：从平台自查到抽查处罚，监督链条收紧。\n一词两义要小心：oversight 既指『监督』也指『疏忽』，语境决定褒贬；与 supervision 近义，但 oversight 更常用于立法与监管语境。",
+      "root": "前缀 over-(在上，古英语，同源 overrule) + 词根 sight(看，古英语 gesiht，同源 sightsee) → 在上面看 → 监督；引申出『没看到』的疏忽义。",
+      "d": "2026-12-02"
+    },
+    {
+      "w": "productivity",
+      "ph": "/ˌprɒdʌkˈtɪvəti/",
+      "m": "生产率；工作效率",
+      "c": "work",
+      "pos": "n.",
+      "en": "the rate at which work or goods are produced per unit of input; efficiency in workplace and economic contexts",
+      "defs": [
+        {
+          "cn": "生产率",
+          "en": "output produced per unit of input",
+          "pos": "n."
+        },
+        {
+          "cn": "工作效率",
+          "en": "the effectiveness of effort at work",
+          "pos": "n."
+        },
+        {
+          "cn": "生产力水平",
+          "en": "the overall productive capacity of an economy",
+          "pos": "n."
+        }
+      ],
+      "col": "labour productivity 劳动生产率 · productivity growth 生产率增长 · boost productivity 提升效率 · productivity gap 效率差距",
+      "ex": "Firms adopting AI review tools report a visible jump in content-team productivity.",
+      "exZh": "采用AI审核工具的企业报告称内容团队效率明显提升。",
+      "ex2": "Long commutes quietly erode productivity, so many teams now offer hybrid schedules.",
+      "ex2Zh": "长途通勤会悄然侵蚀工作效率，因此许多团队提供混合办公。",
+      "t": "治理与效率并不矛盾：平台在合规压力下引入AI审核，把 productivity 提上来，才扛得住内容量的爆发。\n职场对比：productivity 讲『单位投入的产出』，efficiency 更泛；面试谈业绩，说 boost productivity 比 work harder 有说服力。",
+      "root": "词根 pro-(向前，拉丁，同源 proceed) + 词根 duct(引导，拉丁 ducere，同源 conduct) + 后缀 -ivity(名词) → 向前产出的能力 → 生产率、效率。",
+      "d": "2026-12-02"
+    },
+    {
+      "w": "outage",
+      "ph": "/ˈaʊtɪdʒ/",
+      "m": "(电力/网络/服务)中断；停运",
+      "c": "news",
+      "pos": "n.",
+      "en": "a period when a service such as power, internet or payments is not working, common in business and tech news",
+      "defs": [
+        {
+          "cn": "(电力/网络)中断",
+          "en": "a period when a utility or service fails",
+          "pos": "n."
+        },
+        {
+          "cn": "停运时段",
+          "en": "downtime of a system or service",
+          "pos": "n."
+        },
+        {
+          "cn": "服务故障",
+          "en": "a temporary breakdown of a platform",
+          "pos": "n."
+        }
+      ],
+      "col": "power outage 停电 · network outage 网络中断 · service outage 服务中断 · outage report 故障报告",
+      "ex": "A brief payment outage at a major bank left customers unable to check out during the morning rush.",
+      "exZh": "某大银行支付短暂中断，早高峰时客户无法结账。",
+      "ex2": "The data centre ran on backup power throughout the grid outage.",
+      "ex2Zh": "电网中断期间，数据中心全程依靠备用电源运行。",
+      "t": "数字化越深，outage 的代价越大：一次支付中断就能让早高峰的收银台排起长队，银行随即给出费用豁免作为补偿。\n与 blackout（大面积停电）相比，outage 范围更广、更中性，网络、云服务、支付系统都能用。",
+      "root": "词根 out(在外、断开，古英语 ut，同源 outside) + 后缀 -age(状态，法语，同源 voyage) → 处于断开状态 → 服务中断、停运。",
+      "d": "2026-12-02"
+    },
+    {
+      "w": "defer",
+      "ph": "/dɪˈfɜː(r)/",
+      "m": "推迟；延期；听从(他人意见)",
+      "c": "work",
+      "pos": "v.",
+      "en": "to postpone something to a later time; to yield to another's judgement",
+      "defs": [
+        {
+          "cn": "推迟；延期",
+          "en": "to put off an event until a later time",
+          "pos": "v."
+        },
+        {
+          "cn": "听从；顺从",
+          "en": "to accept another person's authority or opinion",
+          "pos": "v."
+        },
+        {
+          "cn": "(付款)延期",
+          "en": "to allow payment to be made later",
+          "pos": "v."
+        }
+      ],
+      "col": "defer a decision 推迟决定 · defer payment 延期付款 · defer to sb 听从某人 · defer indefinitely 无限期推迟",
+      "ex": "Managers chose to defer the hiring decision until the new budget was approved.",
+      "exZh": "经理们决定把招聘决定推迟到新预算获批之后。",
+      "ex2": "On technical matters the board usually defers to the chief engineer.",
+      "ex2Zh": "在技术问题上，董事会通常听从总工程师的意见。",
+      "t": "临近年末，不少企业把扩编计划 defer 到明年一季度，先看订单和现金流再定；这与\"暂缓\"同义的 postpone 相比，defer 更带\"正式延期\"的意味。\n日常例句：I'll defer my gym plan to next Monday 是拖延，defer to your mentor 却是谦逊——一词两面，正好体现职场分寸。",
+      "root": "前缀 de-(向下/离开，拉丁，同源 decline 下降) + 词根 fer(携带，拉丁 ferre，同源 transfer 转移) → 把事往下带、往后搬 → 推迟；引申为把决定权交给别人 → 听从",
+      "d": "2026-12-02"
+    },
+    {
+      "w": "outlay",
+      "ph": "/ˈaʊtleɪ/",
+      "m": "(必要/大额)支出；开支",
+      "c": "econ",
+      "pos": "n.",
+      "en": "an amount of money spent, esp. a large or necessary expenditure",
+      "defs": [
+        {
+          "cn": "(必要/大额)支出",
+          "en": "money spent on a particular purpose",
+          "pos": "n."
+        },
+        {
+          "cn": "开支总额",
+          "en": "the total cost of a project or purchase",
+          "pos": "n."
+        },
+        {
+          "cn": "花费(动词, 少见)",
+          "en": "to spend money, used rarely as a verb",
+          "pos": "v."
+        }
+      ],
+      "col": "capital outlay 资本支出 · initial outlay 初期投入 · public outlay 公共开支 · outlay on equipment 设备开支",
+      "ex": "The initial outlay on new delivery vehicles squeezed the firm's cash flow this quarter.",
+      "exZh": "购置新配送车辆的初期投入挤压了公司本季度的现金流。",
+      "ex2": "Families weighed the outlay for heating against a mild winter forecast.",
+      "ex2Zh": "面对暖冬预报，家庭在取暖开支上反复权衡。",
+      "t": "欧盟12月1日宣布向海地追加450万欧元人道主义援助，这类公共 outlay 在预算吃紧时更受审视；企业侧同样如此，设备与物流的资本支出都要算回报。\n记法：out(出) + lay(放) = 把钱放出去；与 income(收入) 成对记忆最牢。",
+      "root": "前缀 out-(向外，古英语 ūt，同源 outbound 出站的) + 词根 lay(放置，古英语 lecgan，同源 layer 层) → 把钱放出去 → 支出、开支",
+      "d": "2026-12-02"
+    },
+    {
+      "w": "retaliate",
+      "ph": "/rɪˈtælieɪt/",
+      "m": "(v.)报复；回击；反制",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to respond to an attack or hostile act by striking back; to take countermeasures in trade or diplomacy",
+      "defs": [
+        {
+          "cn": "报复；回击",
+          "en": "to hit back after being attacked or wronged",
+          "pos": "v."
+        },
+        {
+          "cn": "(贸易)反制",
+          "en": "to impose countermeasures in a trade dispute",
+          "pos": "v."
+        },
+        {
+          "cn": "报复性行动",
+          "en": "an act of returning harm for harm",
+          "pos": "v."
+        }
+      ],
+      "col": "retaliate against tariffs 对关税实施反制 · retaliate by closing borders 以关闭边境反制 · retaliate with sanctions 以制裁回击 · quick to retaliate 动辄报复",
+      "ex": "Russia said it would retaliate after Estonia moved to close a border crossing point between the two countries.",
+      "exZh": "俄罗斯表示，在爱沙尼亚关闭一处边境口岸后，俄方将采取反制措施。",
+      "ex2": "If a rival undercuts your prices, retaliate with better service rather than a discount war.",
+      "ex2Zh": "如果对手压价，与其打价格战，不如用更好的服务回击。",
+      "t": "今日欧洲方向传来消息：俄罗斯表示将对爱沙尼亚关闭边境口岸采取反制措施，retaliate 一词正落在这种\"你关一处、我还一手\"的博弈里。\n职场也能用：同事抢了你的方案，别急着 retaliate，先留好邮件证据；它比 fight back 更正式，带\"对等回敬\"的意味。",
+      "root": "前缀 re-(回、再，拉丁，同源 return 返回、react 反应) + 词根 tali(=talio 同态报复，拉丁法学术语) + 后缀 -ate(动词后缀，拉丁) → 以同样的方式还回去 → 报复、反制",
+      "d": "2026-12-03"
+    },
+    {
+      "w": "boycott",
+      "ph": "/ˈbɔɪkɒt/",
+      "m": "(v./n.)抵制；联合拒绝购买",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to refuse to buy, use or deal with something as a protest; such a joint refusal",
+      "defs": [
+        {
+          "cn": "抵制；联合拒买",
+          "en": "to refuse to buy or use sth as a protest",
+          "pos": "v."
+        },
+        {
+          "cn": "抵制行动",
+          "en": "an organized refusal to purchase or cooperate",
+          "pos": "n."
+        },
+        {
+          "cn": "遭抵制",
+          "en": "to be shunned collectively by consumers",
+          "pos": "v."
+        }
+      ],
+      "col": "boycott a brand 抵制某品牌 · consumer boycott 消费者抵制 · call for a boycott 呼吁抵制 · boycott talks 抵制谈判",
+      "ex": "Spanish voters turned the premier's China-friendly stance into a ballot-box verdict, and commentators debated whether consumers would boycott his party's allies.",
+      "exZh": "西班牙选民把首相的亲华立场变成了选票裁决，评论人士争论消费者是否会抵制其政党的盟友。",
+      "ex2": "Shoppers threatened to boycott the retailer after it quietly raised delivery fees for rural areas.",
+      "ex2Zh": "该零售商悄悄上调农村地区配送费后，消费者威胁要抵制它。",
+      "t": "西班牙\"亲华首相\"败选成为今日欧洲政治焦点，市场立刻讨论：选民的不满会不会演变成对相关企业的 boycott，进而影响双边经贸节奏。\n记法上，boycott 源自19世纪爱尔兰一位被佃农联合抵制的土地代理人 Boycott 上尉——人名变动词，专指\"集体不跟你做生意\"。",
+      "root": "源自19世纪爱尔兰土地代理人 Charles Boycott 的姓氏(英语人名) → 1880年佃农联合拒绝为其服务 → 引申为\"联合抵制、拒买\"",
+      "d": "2026-12-03"
+    },
+    {
+      "w": "contender",
+      "ph": "/kənˈtendə(r)/",
+      "m": "(n.)竞争者；角逐者；有力人选",
+      "c": "econ",
+      "pos": "n.",
+      "en": "a person, firm or product competing for a prize, market or position",
+      "defs": [
+        {
+          "cn": "竞争者；角逐者",
+          "en": "one who competes for a prize or position",
+          "pos": "n."
+        },
+        {
+          "cn": "有力人选",
+          "en": "a serious candidate likely to win",
+          "pos": "n."
+        },
+        {
+          "cn": "(市场)挑战者",
+          "en": "a rival challenging an established leader",
+          "pos": "n."
+        }
+      ],
+      "col": "a serious contender 有力竞争者 · top contender for the title 夺冠热门 · emerging-market contender 新兴市场挑战者 · drop out as a contender 退出角逐",
+      "ex": "European equities rose 1.28% on the STOXX 600, with banks emerging as a top contender for year-end gains.",
+      "exZh": "欧洲STOXX 600指数初步收涨1.28%，银行股成为年终涨幅的有力竞争者。",
+      "ex2": "She is now a serious contender for the regional sales director role after landing two big accounts.",
+      "ex2Zh": "拿下两个大客户后，她如今是区域销售总监一职的有力人选。",
+      "t": "欧洲STOXX 600 初步收涨1.28%报657.02点，银行与工业股成为年终行情的 contender；与此同时国内商品期货夜盘多数上涨，沪锡涨超2%，金属板块也是有力角逐者。\n职场同理：年终晋升名单里，contender 指\"真有机会的人\"，比 candidate 更强调竞争力。",
+      "root": "前缀 con-(共同、一起，拉丁，同源 connect 连接、concert 协同) + 词根 tend(=tendere 伸展、用力，拉丁，同源 tension 张力) + 后缀 -er(人，古英语) → 一起用力伸展争抢 → 竞争者",
+      "d": "2026-12-03"
+    },
+    {
+      "w": "outpace",
+      "ph": "/ˌaʊtˈpeɪs/",
+      "m": "(v.)超过…的速度；增长快于",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to grow, move or develop faster than someone or something else",
+      "defs": [
+        {
+          "cn": "速度超过；跑赢",
+          "en": "to move faster than another runner or rival",
+          "pos": "v."
+        },
+        {
+          "cn": "增长快于",
+          "en": "to increase at a quicker rate than sth else",
+          "pos": "v."
+        },
+        {
+          "cn": "使…望尘莫及",
+          "en": "to leave a competitor behind in progress",
+          "pos": "v."
+        }
+      ],
+      "col": "outpace inflation 跑赢通胀 · outpace rivals 增速超过对手 · demand outpaces supply 需求超过供给 · outpace expectations 超出预期",
+      "ex": "Tin futures jumped more than 2% in night trading as demand from electronics outpaces available supply.",
+      "exZh": "夜盘沪锡涨超2%，因电子行业需求增长快于可用供给。",
+      "ex2": "AI tools let junior staff outpace seniors on routine drafting, which reshapes how teams divide work.",
+      "ex2Zh": "AI工具让初级员工在常规起草上快过资深同事，这重塑了团队分工。",
+      "t": "国内商品期货夜盘开盘多数上涨、沪锡涨超2%，背后是电子与新能源需求 outpace 供给的预期；欧洲股市同步走强，资金正寻找增长快于大盘的板块。\n职场提醒：会用工具的人 outpace 不会用的人，速度差正在变成机会差。",
+      "root": "前缀 out-(超过、在外，古英语，同源 outdo 胜过、outgrow 长得超过) + 词根 pace(步速，拉丁 passus 一步，同源 pass 通过) → 步速超过别人 → 增速领先",
+      "d": "2026-12-03"
+    },
+    {
+      "w": "curtail",
+      "ph": "/kɜːˈteɪl/",
+      "m": "(v.)削减；缩减；限制",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to reduce or limit something, especially spending, output or freedom",
+      "defs": [
+        {
+          "cn": "削减；缩减",
+          "en": "to cut down the amount or extent of sth",
+          "pos": "v."
+        },
+        {
+          "cn": "限制(权利/活动)",
+          "en": "to restrict a right or activity",
+          "pos": "v."
+        },
+        {
+          "cn": "缩短",
+          "en": "to make shorter in length or duration",
+          "pos": "v."
+        }
+      ],
+      "col": "curtail spending 削减开支 · curtail output 限制产量 · curtail freedoms 限制自由 · sharply curtail 大幅削减",
+      "ex": "Regulators moved to curtail the flood of short dramas built on clichéd \"tycoon\" and \"rebirth\" plots.",
+      "exZh": "监管部门着手限制以\"霸总\"\"重生\"套路堆砌的微短剧泛滥。",
+      "ex2": "The finance team curtailed travel budgets for the fourth quarter to protect year-end margins.",
+      "ex2Zh": "财务团队削减了第四季度差旅预算，以保住年终利润率。",
+      "t": "广电总局部署微短剧专项治理，要求大幅降低\"霸总\"\"重生\"\"逆袭\"\"甜宠\"\"穿越\"等内容占比，实质是用监管 curtail 同质化供给，倒逼行业做精品。\n注意区别：curtail 是\"砍掉一部分\"，cut 更口语；合同里常见 curtail the term（缩短期限）。",
+      "root": "前缀 cur-(=curtus 短，拉丁，同源 curt 简短无礼的) + 词根 tail(=talea 切割物，拉丁，同源 tailor 裁缝) → 把东西切短 → 削减、限制",
+      "d": "2026-12-03"
+    },
+    {
+      "w": "proliferation",
+      "ph": "/prəˌlɪfəˈreɪʃn/",
+      "m": "(n.)激增；扩散；泛滥",
+      "c": "tech",
+      "pos": "n.",
+      "en": "a rapid increase in number or spread of something, often unwanted",
+      "defs": [
+        {
+          "cn": "激增；泛滥",
+          "en": "a rapid growth in the number of sth",
+          "pos": "n."
+        },
+        {
+          "cn": "扩散；蔓延",
+          "en": "the spread of sth into new areas",
+          "pos": "n."
+        },
+        {
+          "cn": "(技术)普及",
+          "en": "the wide adoption of a technology",
+          "pos": "n."
+        }
+      ],
+      "col": "proliferation of AI tools AI工具的激增 · the proliferation of short videos 短视频泛滥 · nuclear proliferation 核扩散 · rapid proliferation 迅速扩散",
+      "ex": "The proliferation of AI-generated short dramas is forcing platforms to rethink quality control and overseas strategy.",
+      "exZh": "AI生成短剧的激增正迫使平台重新思考质量把控与出海策略。",
+      "ex2": "The proliferation of meetings after the merger left engineers with almost no focus time.",
+      "ex2Zh": "合并后会议泛滥，工程师几乎没有专注时间。",
+      "t": "AI短剧成为今日科技与内容产业热点：作品扶持、人才培养、出海挑战同时被讨论，而底层推力正是生成式工具的 proliferation，让内容供给一夜暴增。\n同根词记：proliferate 动词\"激增\"，prolific 形容词\"多产的\"，一串一起背最省力。",
+      "root": "前缀 pro-(向前、向外，拉丁，同源 produce 生产) + 词根 lifer(=proles 后代，拉丁，同源 prolific 多产的) + 后缀 -ation(名词后缀，拉丁) → 后代不断生出 → 激增、扩散",
+      "d": "2026-12-03"
+    },
+    {
+      "w": "succession",
+      "ph": "/səkˈseʃn/",
+      "m": "(n.)一连串；接连；继任",
+      "c": "work",
+      "pos": "n.",
+      "en": "a series of things following one another; the act of taking over a role from someone",
+      "defs": [
+        {
+          "cn": "一连串；接连",
+          "en": "a number of things happening one after another",
+          "pos": "n."
+        },
+        {
+          "cn": "继任；接替",
+          "en": "the act of taking over an office or post",
+          "pos": "n."
+        },
+        {
+          "cn": "继承顺序",
+          "en": "the order in which people may take a position",
+          "pos": "n."
+        }
+      ],
+      "col": "a succession of meetings 一连串会议 · leadership succession 领导层继任 · in quick succession 接连不断地 · succession plan 继任计划",
+      "ex": "The board approved a leadership succession plan after three executives left in quick succession.",
+      "exZh": "三名高管接连离职后，董事会批准了领导层继任计划。",
+      "t": "职场里 succession 有两层含义：一是\"接连\"，如年终一连串的评审与复盘会 in quick succession；二是\"继任\"，公司必须提前做 succession plan，避免关键岗位真空。\n今日巴菲特逝世的消息也让全球投资者关注伯克希尔的 succession 安排——交接是否平稳，直接决定市场情绪。",
+      "root": "前缀 suc-(=sub 在下、随后，拉丁，同源 subsequent 随后的) + 词根 cess(=cedere 走、让，拉丁，同源 proceed 前进) + 后缀 -ion(名词后缀，拉丁) → 一个跟着一个走上来 → 接连、继任",
+      "d": "2026-12-03"
+    },
+    {
+      "w": "showcase",
+      "ph": "/ˈʃəʊkeɪs/",
+      "m": "(v./n.)展示；集中呈现；展示橱窗",
+      "c": "tech",
+      "pos": "v.",
+      "en": "to display something prominently to attract attention; a setting for such display",
+      "defs": [
+        {
+          "cn": "展示；集中呈现",
+          "en": "to present sth prominently for others to see",
+          "pos": "v."
+        },
+        {
+          "cn": "展示橱窗",
+          "en": "a glass case for displaying goods",
+          "pos": "n."
+        },
+        {
+          "cn": "展示平台",
+          "en": "an event or medium used to display talent",
+          "pos": "n."
+        }
+      ],
+      "col": "showcase new products 展示新产品 · a showcase for talent 人才展示平台 · showcase innovation 集中呈现创新 · tech showcase 科技秀场",
+      "ex": "The 16th China Airshow will showcase new equipment from all three armed services, with several debut displays.",
+      "exZh": "第十六届中国航展将三军齐亮相，多款新装备首次展示。",
+      "ex2": "The team used the quarterly review to showcase how AI cut report-writing time by half.",
+      "ex2Zh": "团队借季度复盘展示AI如何把写报告时间砍掉一半。",
+      "t": "第十六届中国航展前瞻显示，三军齐亮相、新装备首秀，航展本质是一场国家级 showcase，用来集中呈现航空航天与智能装备的最新成果。\n职场用法：把项目成果 showcase 给跨部门看，比单纯汇报更有说服力；名词形式常见 a showcase of innovation。",
+      "root": "由 show(展示，古英语 sceawian 观看，同源 showy 炫耀的) + case(箱柜，拉丁 capsa 容器，同源 cash 钱箱) 复合 → 陈列柜 → 引申为\"集中展示\"",
+      "d": "2026-12-03"
     }
   ],
   "preview": {
-    "hook": "某主要经济体宣布对关键矿产启动新一轮[embargo|embargo]以反制外部限制，同时以立法[mandate|mandate]推动本土供应链[restructure|restructure]，并警告若投资持续[stagnation|stagnation]、青年失业攀升，将危及基层[livelihood|livelihood]；为扭转局面，政府拟以税收[incentive|incentive]引导企业回流，并[streamline|streamline]审批流程，而这一系列政策所[embodied|embodied]战略意图，正引发全球市场对通胀与贸易格局的重新定价。",
+    "hook": "今天的故事从一张分屏行情图开始：欧洲STOXX 600初步收涨1.28%报657.02点，银行股成了年终行情的 top [contender|contender]；夜盘沪锡涨超2%，电子需求被认为将 [outpace|outpace] 供给。另一边，西班牙亲华首相败选，市场追问消费者会不会 [boycott|boycott] 相关企业；俄罗斯放话对爱沙尼亚关闭边境口岸 [retaliate|retaliate]，欧洲贸易摩擦的温度又升了一格。内容产业也不平静：广电总局出手 [curtail|curtail] 霸总、重生类微短剧，AI短剧的 [proliferation|proliferation] 却同时带来扶持与出海难题；第十六届中国航展把三军新装备摆上 [showcase|showcase] 台。而巴菲特逝世，让全球目光聚到伯克希尔的 [succession|succession] 安排上——交接是否平稳，本身就是一场信心测试。",
     "impact": ""
   }
 }

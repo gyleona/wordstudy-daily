@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-05",
   "quote": {
-    "en": "Steady hands compound quietly while loud markets fade.",
-    "zh": "沉稳的手在静默中复利，喧嚣的市场终会退潮。"
+    "en": "Keep learning quietly; steady hands outlast every loud headline.",
+    "zh": "安静地持续学习，沉稳的手总能熬过每一条喧嚣的头条。"
   },
   "story": {
-    "en": "Nvidia CEO Jensen Huang appeared at a public Senate [hearing|hearing] in Washington, where senators warned that if advanced chips are flowing to China, \"that door must be shut,\" according to Voice of America. Separately, Beijing accused Japan of infringement and [provocation|provocation] in the air and sea domains, while Tokyo said it cannot accept the charge and stressed that its Self-Defense Forces act lawfully and professionally, RFI reported. On the security front, the U.S. embassy in the Philippines briefly closed over a \"security incident,\" Shangguan News said, and Trump denied plans to replace Defense Secretary Hegseth, Cailianshe reported.\n\nIn markets, the three major New York stock indexes closed mixed on Dec. 3, Xinhua reported, while London stocks rose and international oil prices fell notably, according to CNR. The mixed session came as investors weighed [inflation|inflation] risks and awaited fresh [legislation|legislation] from Washington, with attention on a [provision|provision] that could reshape chip export rules. Legal observers say the Senate exchange could pressure firms to [suspend|suspend] certain shipments and may push them to [automate|automate] compliance checks.\n\nElsewhere, Russian strikes on Kyiv killed five people and damaged a shopping mall and the German and British embassies, prompting summonses of Russia's envoys, VOA said. Chinese outlets also reported the fifth anniversary of the China-Laos Railway and the launch of a Harbin Ice-Snow World train. As year-end policy debates intensify, firms may [recruit|recruit] more compliance staff to prepare for any new rules.",
-    "cn": "全球市场正进入一个更为谨慎的阶段，多项监管与劳动力市场动向相互交织。多个经济体的主管部门表示，可能[暂停]([暂停|suspend])部分行政程序，同时组织公开[听证会]([听证会|hearing])，以审视新规在实际执行中的适用情况。这一讨论正值各地[通胀]([通货膨胀|inflation])降温步调不一的背景下，政策制定者对过快收紧保持警惕。\n\n与此同时，正在讨论的[立法]([立法|legislation])草案中包含一项[条款]([条款|provision])，要求规模较大的雇主更公开地披露用工规划。面临预算收紧的企业正转向更有选择性地[招聘]([招聘|recruit])人员，并[自动化]([使自动化|automate])重复性的后台工作；工会警告，若缺乏沟通，这一转变可能加剧紧张关系。\n\n分析人士强调，监管机构与行业之间任何被视为[挑衅]([挑衅|provocation])的举动，都可能扰动市场情绪，尤其是在合规成本已然上升的领域。未来数周将检验磋商能否跟上技术变革的步伐，以及企业是否把透明度视为竞争优势而非负担。"
+    "en": "Global markets ended the week on a [buoyant|buoyant] note, with London stocks rising on December 4 and international oil prices falling the same day, according to Xinhua reports. Investors now [recalibrate|recalibrate] expectations after a week of mixed geopolitical signals, including the crash of a US F-16 near the Strait of Hormuz and a ballistic missile attack on Kyiv that killed one and injured twelve.\n\nIn the technology sector, Elon Musk backed Nvidia's Jensen Huang, saying congressional [testimony|testimony] is political theater aimed at attracting attention, IT Home reported. The remark came as Chinese equipment manufacturing was highlighted as a bright calling card, supporting global growth in computing power and electricity demand. Firms continue to [consolidate|consolidate] operations while managing staff [attrition|attrition], and many seek to [retain|retain] talent by offering programs to [reskill|reskill] workers for new roles.\n\nRegulatory and legal themes also featured. University students delivered legal-education presentations under a national rule-of-law campaign, and the He Liang He Li Foundation's 2026 awards spotlighted scientific innovation. Any cooperation deal carries a [stipulation|stipulation] on compliance and disclosure, analysts noted. With snow forecast for Beijing this weekend and heavy snow expected in Luoyang from December 7 to 8, attention turns to transport safety and energy demand as markets prepare for the week ahead.",
+    "cn": "全球市场以[活跃的|buoyant]姿态结束本周：据新华网报道，伦敦股市4日上涨，国际油价同日下跌。在一系列地缘信号之后，投资者重新调整预期，包括一架美军F-16战机在霍尔木兹海峡附近坠毁，以及乌克兰首都基辅遭弹道导弹袭击致1死12伤。\n\n科技领域，据IT之家报道，马斯克声援英伟达黄仁勋，称听证会就是政客为了博眼球作秀。与此同时，中国装备制造成为亮眼名片，为应对全球算力、电力需求增长提供支撑。企业继续合并业务、应对[人员自然流失|attrition]，并通过[对……进行技能再培训|reskill]项目留住人才。\n\n法治与科技议题同样受到关注：全国大学生法治宣讲精品成果巡讲展示举办，2026年度何梁何利基金奖凸显科技创新新气象。分析人士指出，任何合作协议都包含合规与披露的[规定条款|stipulation]。北京双休日先后有两次雨雪天气，河南洛阳7日至8日有中到大雪、局部暴雪，交通出行安全与能源需求成为关注焦点。 听证会上，那位证词[证词|testimony]反复强调，公司必须重新调整[重新调整|recalibrate]战略、巩固[巩固|consolidate]现有市场，才能留住[留住|retain]核心客户。"
   },
   "words": [
     {
@@ -25050,10 +25050,281 @@
       "t": "围绕海空摩擦，双方各执一词：北京把日方举动定性为 provocation，东京则坚称无法接受这一说法，强调自卫队依法专业。\n记法：provocation 是“点火”，retaliate 是“回火”；先有挑衅，才有反制，两个词常成对出现。",
       "root": "前缀 pro-(向前、向外，拉丁，同源 proceed 前进、promote 促进) + 词根 voc(叫喊、声音，拉丁 vocare，同源 vocal 声音的、vocation 使命) + 后缀 -ation(名词化，拉丁) → 向前叫喊、激人 → 挑衅",
       "d": "2026-12-04"
+    },
+    {
+      "w": "recalibrate",
+      "ph": "/ˌriːˈkælɪbreɪt/",
+      "m": "(v.) 重新校准；重新调整(预期/政策)",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to adjust something again carefully, esp. expectations or policy, in economic contexts",
+      "defs": [
+        {
+          "cn": "重新校准",
+          "en": "to calibrate an instrument or measure again",
+          "pos": "v."
+        },
+        {
+          "cn": "重新调整(预期)",
+          "en": "to revise expectations or plans to fit new facts",
+          "pos": "v."
+        },
+        {
+          "cn": "重新定位(政策)",
+          "en": "to reset a policy stance after new data",
+          "pos": "v."
+        }
+      ],
+      "col": "recalibrate expectations 重新调整预期 · recalibrate policy 重新校准政策 · recalibrate the model 重新校准模型 · sharply recalibrate 大幅调整",
+      "ex": "With oil prices slipping on December 4, traders had to recalibrate their year-end positioning.",
+      "exZh": "随着12月4日国际油价下跌，交易员不得不重新调整年末仓位。",
+      "ex2": "Managers recalibrate targets whenever the quarterly numbers come in below plan.",
+      "ex2Zh": "每当季度数据低于计划，管理者就会重新校准目标。",
+      "t": "12月4日国际油价下跌、伦敦股市同日上涨，两股力量方向相反，资金被迫 recalibrate 年末仓位与风险敞口。\n职场里也一样：预算一变就 recalibrate your plan（把计划重新标定），比 change 更有依据、更有分寸感。",
+      "root": "前缀 re-(再、重新，拉丁，同源 revise/return) + 词根 calibr-(口径、量规，阿拉伯语 qālib 经法语，同源 caliber 口径) + 后缀 -ate(动词，拉丁) → 再量一次口径 → 重新校准、重新调整",
+      "story": "",
+      "d": "2026-12-05"
+    },
+    {
+      "w": "consolidate",
+      "ph": "/kənˈsɒlɪdeɪt/",
+      "m": "(v.) 巩固；合并(业务/仓位)",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to make stronger or combine into one; common in business and market contexts",
+      "defs": [
+        {
+          "cn": "巩固(地位/优势)",
+          "en": "to strengthen a position or advantage",
+          "pos": "v."
+        },
+        {
+          "cn": "合并(业务/债务)",
+          "en": "to combine companies, units or debts into one",
+          "pos": "v."
+        },
+        {
+          "cn": "(股价)盘整走稳",
+          "en": "of prices, to firm up after movement",
+          "pos": "v."
+        }
+      ],
+      "col": "consolidate gains 巩固涨幅 · consolidate debt 合并债务 · consolidate market share 巩固市场份额 · consolidate operations 整合业务",
+      "ex": "London stocks rose on December 4 as investors moved to consolidate gains before year-end.",
+      "exZh": "12月4日伦敦股市上涨，投资者赶在年末前巩固收益。",
+      "ex2": "The firm plans to consolidate three regional offices into one headquarters.",
+      "ex2Zh": "该公司计划把三个地区办事处合并为一个总部。",
+      "t": "伦敦股市4日上涨，资金趁机 consolidate 年内收益；与此同时油价走低，能源板块的涨幅并不牢固。\n记忆点：consolidate 强调“把分散的收拢成一块”，与 expand 扩张正好相反，企业整合期最常用。",
+      "root": "前缀 con-(共同、一起，拉丁，同源 connect/combine) + 词根 solid(坚实，拉丁 solidus，同源 solid/solidity) + 后缀 -ate(动词) → 使一起变坚实 → 巩固、合并",
+      "story": "",
+      "d": "2026-12-05"
+    },
+    {
+      "w": "buoyant",
+      "ph": "/ˈbɔɪənt/",
+      "m": "(adj.) 活跃的；看涨的；有浮力的",
+      "c": "econ",
+      "pos": "adj.",
+      "en": "cheerful and confident; of markets, firm and rising; able to float",
+      "defs": [
+        {
+          "cn": "(市场)活跃看涨",
+          "en": "of markets, lively and trending upward",
+          "pos": "adj."
+        },
+        {
+          "cn": "乐观自信的",
+          "en": "cheerful and full of confidence",
+          "pos": "adj."
+        },
+        {
+          "cn": "有浮力的",
+          "en": "able to float on water or air",
+          "pos": "adj."
+        }
+      ],
+      "col": "buoyant market 活跃的市场 · buoyant demand 旺盛需求 · buoyant mood 乐观情绪 · remain buoyant 保持坚挺",
+      "ex": "London equities stayed buoyant on December 4 even as crude oil prices fell.",
+      "exZh": "尽管原油价格下跌，12月4日伦敦股市仍保持活跃。",
+      "ex2": "Consumer demand for home appliances has been buoyant this quarter.",
+      "ex2Zh": "本季度家电消费需求一直很旺盛。",
+      "t": "12月4日伦敦股市上涨、国际油价同日下跌，一涨一跌之间，英股整体情绪仍显 buoyant，能源股却拖了后腿。\n联想记法：buoy 是浮标，市场 buoyant 就是“浮得起来、沉不下去”，反义是 sluggish 疲软。",
+      "root": "词根 buoy(浮标，中古英语/荷兰语 boei，同源 buoyancy 浮力) + 后缀 -ant(形容词，拉丁/法语) → 像浮标一样托得住 → 有浮力的、情绪高涨的、市场坚挺",
+      "story": "",
+      "d": "2026-12-05"
+    },
+    {
+      "w": "testimony",
+      "ph": "/ˈtestɪməni/",
+      "m": "(n.) 证词；听证会上的陈述；证明",
+      "c": "politics",
+      "pos": "n.",
+      "en": "a formal statement given in court or at a hearing; also evidence of something",
+      "defs": [
+        {
+          "cn": "证词、陈述",
+          "en": "a formal statement made under oath or at a hearing",
+          "pos": "n."
+        },
+        {
+          "cn": "证明、明证",
+          "en": "clear evidence that something is true",
+          "pos": "n."
+        },
+        {
+          "cn": "(听证会)作证",
+          "en": "the act of giving evidence before a panel",
+          "pos": "n."
+        }
+      ],
+      "col": "give testimony 作证 · sworn testimony 宣誓证词 · congressional testimony 国会听证陈述 · testimony to 是……的明证",
+      "ex": "The executive's testimony before the panel drew far more attention than the data itself.",
+      "exZh": "这位高管在小组委员会上的陈述，比数据本身更受关注。",
+      "ex2": "Her rapid promotion is testimony to years of quiet, steady work.",
+      "ex2Zh": "她的快速晋升是多年默默踏实工作的明证。",
+      "t": "围绕英伟达与黄仁勋的听证会争议，马斯克直言政客只为博眼球，testimony 现场成了舆论秀场。\n词根 testis 在拉丁语里是“见证人”，同源的 testify 作证、testament 遗嘱，都离不开“见证”这层意思。",
+      "root": "词根 test-(见证、证明，拉丁 testis 见证人，同源 testify 作证) + 后缀 -mony(名词，拉丁 -monium，同源 matrimony) → 见证人所说的话 → 证词、明证",
+      "story": "",
+      "d": "2026-12-05"
+    },
+    {
+      "w": "attrition",
+      "ph": "/əˈtrɪʃn/",
+      "m": "(n.) 人员自然流失；消耗、磨损",
+      "c": "work",
+      "pos": "n.",
+      "en": "gradual loss of staff who are not replaced; slow wearing down, in HR and business contexts",
+      "defs": [
+        {
+          "cn": "人员自然流失",
+          "en": "gradual staff loss without replacement",
+          "pos": "n."
+        },
+        {
+          "cn": "消耗、磨损",
+          "en": "slow reduction through continuous pressure",
+          "pos": "n."
+        },
+        {
+          "cn": "(竞争中的)消耗战",
+          "en": "a war of attrition, wearing the other side down",
+          "pos": "n."
+        }
+      ],
+      "col": "staff attrition 员工流失 · high attrition rate 高流失率 · war of attrition 消耗战 · reduce attrition 降低流失",
+      "ex": "The company slowed hiring and relied on natural attrition to shrink headcount.",
+      "exZh": "公司放缓招聘，靠自然流失来缩减员工规模。",
+      "ex2": "Years of price competition caused steady attrition among smaller suppliers.",
+      "ex2Zh": "多年价格竞争让小供应商不断被消耗出局。",
+      "t": "中国装备制造被称作亮眼名片，为全球算力与电力需求增长提供支撑，而扩张背后的人才 attrition 正成为企业隐忧。\n区分：attrition 是“慢慢磨掉”，layoff 是“一次性裁掉”，前者更隐蔽、更省钱。",
+      "root": "前缀 at-(=ad-，朝向，拉丁，同源 attend) + 词根 trit(摩擦，拉丁 terere 的过去分词 tritus，同源 trite 陈腐的) + 后缀 -ion(名词) → 朝一个方向不断摩擦 → 磨损、消耗、自然流失",
+      "story": "",
+      "d": "2026-12-05"
+    },
+    {
+      "w": "retain",
+      "ph": "/rɪˈteɪn/",
+      "m": "(v.) 留住(人才/客户)；保留；保持",
+      "c": "work",
+      "pos": "v.",
+      "en": "to keep someone or something; to hold on to staff, clients or value",
+      "defs": [
+        {
+          "cn": "留住(人才/客户)",
+          "en": "to keep employees or customers from leaving",
+          "pos": "v."
+        },
+        {
+          "cn": "保留、保存",
+          "en": "to keep something rather than lose it",
+          "pos": "v."
+        },
+        {
+          "cn": "保持(控制/优势)",
+          "en": "to continue to hold a position or quality",
+          "pos": "v."
+        }
+      ],
+      "col": "retain talent 留住人才 · retain customers 留住客户 · retain control 保持控制权 · retain earnings 留存收益",
+      "ex": "Firms facing high attrition are raising pay and flexibility to retain engineers.",
+      "exZh": "面对高流失率，企业正提高薪酬与弹性来留住工程师。",
+      "ex2": "The group will retain its manufacturing base despite the restructuring.",
+      "ex2Zh": "尽管进行重组，该集团仍将保留其制造基地。",
+      "t": "在算力与电力需求带动下，中国装备制造业加速扩张，如何 retain 核心技师成为企业比拼的关键。\n搭配记：retain talent 留人、retain earnings 留存收益，与 release 释放、shed 裁减相对。",
+      "root": "前缀 re-(向后、往回，拉丁，同源 return) + 词根 tain(握住，拉丁 tenere，同源 contain/maintain) → 往回握住不放 → 保留、留住",
+      "story": "",
+      "d": "2026-12-05"
+    },
+    {
+      "w": "reskill",
+      "ph": "/ˌriːˈskɪl/",
+      "m": "(v.) 对……进行技能再培训",
+      "c": "work",
+      "pos": "v.",
+      "en": "to teach workers new skills, esp. so they can move to new roles",
+      "defs": [
+        {
+          "cn": "技能再培训",
+          "en": "to train staff in new skills for new roles",
+          "pos": "v."
+        },
+        {
+          "cn": "(个人)转换技能",
+          "en": "for a worker, to learn a different skill set",
+          "pos": "v."
+        },
+        {
+          "cn": "再培训计划",
+          "en": "a program that retrains a workforce",
+          "pos": "v."
+        }
+      ],
+      "col": "reskill the workforce 对员工再培训 · reskill for AI 为AI转型再培训 · mass reskill 大规模再培训 · reskill programs 再培训项目",
+      "ex": "Manufacturers are rushing to reskill technicians as demand for computing and power equipment grows.",
+      "exZh": "随着算力与电力设备需求增长，制造商正加紧对技师进行再培训。",
+      "ex2": "She decided to reskill in data analysis after a decade in customer service.",
+      "ex2Zh": "在客服岗位干了十年后，她决定转学数据分析。",
+      "t": "算力与电力需求增长推着中国装备制造业升级，工厂一边扩产一边 reskill 一线技师，以应对新设备与新流程。\n对比记：reskill 是学新技能，upskill 是把原有技能学得更深，前者转向、后者加高。",
+      "root": "前缀 re-(再、重新，拉丁，同源 redo) + 词根 skill(技能，古诺尔斯语 skil 辨别、判断，同源 skilled) → 重新学会一门本事 → 技能再培训",
+      "story": "",
+      "d": "2026-12-05"
+    },
+    {
+      "w": "stipulation",
+      "ph": "/ˌstɪpjʊˈleɪʃn/",
+      "m": "(合同/协议的)规定条款；约定条件",
+      "c": "politics",
+      "pos": "n.",
+      "en": "a condition or requirement stated clearly in an agreement, contract, or policy",
+      "defs": [
+        {
+          "cn": "(合同)规定条款",
+          "en": "a condition set out in an agreement or contract",
+          "pos": "n."
+        },
+        {
+          "cn": "明确约定；规定",
+          "en": "the act of specifying something as a requirement",
+          "pos": "n."
+        },
+        {
+          "cn": "(法律)条件",
+          "en": "a legal condition attached to a deal or ruling",
+          "pos": "n."
+        }
+      ],
+      "col": "contractual stipulation 合同规定 · meet the stipulations 满足条款 · stipulation of the deal 交易条件 · under the stipulation that 以…为条件",
+      "ex": "Trade negotiators said any easing of duties would come with a stipulation that partners open their farm markets.",
+      "exZh": "贸易谈判代表表示，任何关税放松都将附带伙伴开放农产品市场的条件。",
+      "ex2": "The board approved the merger, but with a stipulation that no factories close for two years.",
+      "ex2Zh": "董事会批准了合并，但附带条件是两年内不得关闭工厂。",
+      "t": "今日财经语境里，英法驻俄大使否认网传通话记录真实性，提醒市场：任何外交或贸易安排都离不开白纸黑字的 stipulation（明文条款），口头承诺随时可能被推翻。\n职场用法：签 offer 时看清 stipulation（附加条件），比如竞业限制和试用期条款，比事后争论省心得多；名词 stipulate 是它的动词形式。",
+      "root": "词根 stipul-(约定、订约，拉丁 stipulari，同源 stipulate 规定) + 后缀 -tion(名词化，拉丁，同源 action) → 订约时讲定的内容 → 合同中的明文规定、附加条件",
+      "d": "2026-12-05"
     }
   ],
   "preview": {
-    "hook": "美联储今日宣布[suspend|suspend]原定下周的利率决策[hearing|hearing]，因最新数据显示通胀黏性远超预期，而国会正在审议的一项金融监管[legislation|legislation]中新增[provision|provision]要求央行在人事变动期冻结政策沟通，与此同时财政部计划招募更多数据科学家以自动化经济指标监测流程，但分析人士警告此举若被视为对央行独立性的[provocation|provocation]，可能引发市场剧烈震荡。 面对[通货膨胀|inflation]带来的成本压力，这家工厂一边[招聘|recruit]更多技术工人，一边加快[自动化|automate]生产线的改造。",
+    "hook": "美联储主席在国会听证会提交[testimony|testimony]，承认劳动力市场出现自然流失加快的迹象，并暗示将[recalibrate|recalibrate]政策路径以应对通胀反复；同日，多家大型银行宣布合并旗下财富管理业务，并附加严苛的约定条款，要求被整合团队在一年内完成[reskill|reskill]并留住核心客户经理，否则将面临奖金追回；与此同时，科技股在[buoyant|buoyant]财报季预期中走高，市场情绪明显回暖。 面对行业整合[整合|consolidate]与人才自然流失[流失|attrition]的双重压力，公司在新合同中加入留住[留住|retain]核心员工的条款[条款|stipulation]，以稳定团队。",
     "impact": ""
   }
 }

@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-05",
+  "updated_on": "2026-12-06",
   "quote": {
-    "en": "Keep learning quietly; steady hands outlast every loud headline.",
-    "zh": "安静地持续学习，沉稳的手总能熬过每一条喧嚣的头条。"
+    "en": "Speak plainly under pressure, and your record will speak for you.",
+    "zh": "压力之下仍直言不讳，你的记录自会为你作证。"
   },
   "story": {
-    "en": "Global markets ended the week on a [buoyant|buoyant] note, with London stocks rising on December 4 and international oil prices falling the same day, according to Xinhua reports. Investors now [recalibrate|recalibrate] expectations after a week of mixed geopolitical signals, including the crash of a US F-16 near the Strait of Hormuz and a ballistic missile attack on Kyiv that killed one and injured twelve.\n\nIn the technology sector, Elon Musk backed Nvidia's Jensen Huang, saying congressional [testimony|testimony] is political theater aimed at attracting attention, IT Home reported. The remark came as Chinese equipment manufacturing was highlighted as a bright calling card, supporting global growth in computing power and electricity demand. Firms continue to [consolidate|consolidate] operations while managing staff [attrition|attrition], and many seek to [retain|retain] talent by offering programs to [reskill|reskill] workers for new roles.\n\nRegulatory and legal themes also featured. University students delivered legal-education presentations under a national rule-of-law campaign, and the He Liang He Li Foundation's 2026 awards spotlighted scientific innovation. Any cooperation deal carries a [stipulation|stipulation] on compliance and disclosure, analysts noted. With snow forecast for Beijing this weekend and heavy snow expected in Luoyang from December 7 to 8, attention turns to transport safety and energy demand as markets prepare for the week ahead.",
-    "cn": "全球市场以[活跃的|buoyant]姿态结束本周：据新华网报道，伦敦股市4日上涨，国际油价同日下跌。在一系列地缘信号之后，投资者重新调整预期，包括一架美军F-16战机在霍尔木兹海峡附近坠毁，以及乌克兰首都基辅遭弹道导弹袭击致1死12伤。\n\n科技领域，据IT之家报道，马斯克声援英伟达黄仁勋，称听证会就是政客为了博眼球作秀。与此同时，中国装备制造成为亮眼名片，为应对全球算力、电力需求增长提供支撑。企业继续合并业务、应对[人员自然流失|attrition]，并通过[对……进行技能再培训|reskill]项目留住人才。\n\n法治与科技议题同样受到关注：全国大学生法治宣讲精品成果巡讲展示举办，2026年度何梁何利基金奖凸显科技创新新气象。分析人士指出，任何合作协议都包含合规与披露的[规定条款|stipulation]。北京双休日先后有两次雨雪天气，河南洛阳7日至8日有中到大雪、局部暴雪，交通出行安全与能源需求成为关注焦点。 听证会上，那位证词[证词|testimony]反复强调，公司必须重新调整[重新调整|recalibrate]战略、巩固[巩固|consolidate]现有市场，才能留住[留住|retain]核心客户。"
+    "en": "The week's news is a [cluster|cluster] of legal, corporate and cultural flashpoints. In Washington, Nvidia CEO Jensen Huang appeared before Congress, where he was said to have [testify|testify] more than 260 times that he \"did not remember\" or \"did not know\" in response to lawmakers' questions. The appearance drew attention to the limits of executive memory under oath, and to the possibility of a future [subpoena|subpoena] if committees escalate their inquiries.\n\nIn Paris, a VOGUE editor left the magazine after an email to a job applicant, captioned \"poverty alleviation in progress,\" was widely seen as [discriminatory|discriminatory]. The case has renewed debate over hiring practices in media. Meanwhile, Hunan's advanced manufacturing cluster—including a rare-metals new-materials cluster in central-south Hunan—was selected for the national team, underscoring how industrial policy can be [lucrative|lucrative] for regions that secure state backing.\n\nIn market news, the Nasdaq's extended-hours session has implications for A-shares and Hong Kong stocks, while a planned bond or share sale was reported as [oversubscribed|oversubscribed], signaling strong demand. A truck driver's escape from a Fujian tunnel fire that killed 26 bus passengers has prompted calls for safety reviews. Separately, Iran said five oil tankers exploded and caught fire east of the Strait of Hormuz, and Houthi forces claimed attacks on Riyadh and Farasan Island—developments that could [strike|strike] shipping confidence. Companies must [disclose|disclose] material risks promptly, and labor tensions remain a wild card as unions weigh whether to strike over pay and safety.",
+    "cn": "在全球通胀降温的背景下，投资者正权衡政策不确定性。近期主权债与公司债发行获得超额认购，显示市场对收益率的强劲需求。与此同时，多国劳资关系紧张，工会领袖准备就自动化对就业的影响在议会[作证|testify]，部分行业因薪资纠纷面临[罢工|strike]威胁。\n\n监管机构正推动更高透明度。新规将要求金融机构[披露、公开(信息)|disclose]其高风险资产敞口，并审查算法信贷实践是否具有歧视性。在科技领域，[赚钱的、利润丰厚的|lucrative]人工智能芯片市场持续吸引巨额投资，围绕研究枢纽正形成越来越多的初创企业[集群、产业群|cluster]。法律专家警告，若企业不配合反垄断调查，可能面临[传票|subpoena]。\n\n展望未来，市场参与者将密切关注即将举行的听证会与监管决定，创新与监管之间的平衡正在塑造投资格局。"
   },
   "words": [
     {
@@ -25321,10 +25321,274 @@
       "t": "今日财经语境里，英法驻俄大使否认网传通话记录真实性，提醒市场：任何外交或贸易安排都离不开白纸黑字的 stipulation（明文条款），口头承诺随时可能被推翻。\n职场用法：签 offer 时看清 stipulation（附加条件），比如竞业限制和试用期条款，比事后争论省心得多；名词 stipulate 是它的动词形式。",
       "root": "词根 stipul-(约定、订约，拉丁 stipulari，同源 stipulate 规定) + 后缀 -tion(名词化，拉丁，同源 action) → 订约时讲定的内容 → 合同中的明文规定、附加条件",
       "d": "2026-12-05"
+    },
+    {
+      "w": "oversubscribed",
+      "ph": "/ˌəʊvəsəbˈskraɪbd/",
+      "m": "(股票/债券)超额认购的；认购需求远超发行量",
+      "c": "econ",
+      "pos": "adj.",
+      "en": "(of a share or bond sale) attracting far more demand than the amount offered",
+      "defs": [
+        {
+          "cn": "超额认购的",
+          "en": "receiving more applications than shares available",
+          "pos": "adj."
+        },
+        {
+          "cn": "供不应求的",
+          "en": "having demand that exceeds available capacity",
+          "pos": "adj."
+        },
+        {
+          "cn": "过度预订的",
+          "en": "booked beyond the available places or seats",
+          "pos": "adj."
+        }
+      ],
+      "col": "heavily oversubscribed 严重超额认购 · an oversubscribed IPO 超额认购的新股 · oversubscribed order book 超额认购的订单簿 · 3x oversubscribed 认购达三倍",
+      "ex": "The Nasdaq's new extended-hours session drew an oversubscribed book of orders, and analysts asked how it would ripple into A-share and Hong Kong trading.",
+      "exZh": "纳斯达克新推出的加时交易时段订单簿超额认购，分析师追问这将如何波及A股与港股。",
+      "ex2": "The graduate scheme was oversubscribed within hours, leaving hundreds of applicants on a waiting list.",
+      "ex2Zh": "该管培生项目几小时内就超额报名，数百名申请者被列入候补名单。",
+      "t": "纳斯达克交易所开启“加时赛”，新交易时段一开就吸引大量资金排队，订单簿迅速 oversubscribed，市场随即讨论它对A股、港股流动性的外溢效应。\n职场同理：一个岗位放出两小时就收到三百份简历，HR会说这个职位 oversubscribed；它和 undersubscribed（认购不足）正好成对记。",
+      "root": "前缀 over-(超过，古英语 ofer，同源 overdo 过度) + 词根 sub-(在下，拉丁 sub，同源 submarine 潜艇) + 词根 scrib(写，拉丁 scribere，同源 scribble 涂写) + 后缀 -ed(形容词) → 在下面写满了、写得超出名额 → 超额认购",
+      "d": "2026-12-06"
+    },
+    {
+      "w": "testify",
+      "ph": "/ˈtestɪfaɪ/",
+      "m": "(在法庭/听证会)作证；证明、表明",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to give evidence in court or at a hearing; to serve as proof of something",
+      "defs": [
+        {
+          "cn": "作证",
+          "en": "to give formal evidence under oath",
+          "pos": "v."
+        },
+        {
+          "cn": "证明/表明",
+          "en": "to be evidence that something is true",
+          "pos": "v."
+        },
+        {
+          "cn": "见证",
+          "en": "to bear witness to a fact or event",
+          "pos": "v."
+        }
+      ],
+      "col": "testify before Congress 在国会作证 · testify under oath 宣誓作证 · testify to sth 证明某事 · refuse to testify 拒绝作证",
+      "ex": "The executive was called to testify under oath about the firm's export controls and its dealings abroad.",
+      "exZh": "这位高管被要求就公司的出口管制与海外业务宣誓作证。",
+      "ex2": "Soaring orders for the new listing testify to strong investor demand.",
+      "ex2Zh": "新股认购订单激增，证明了投资者的强劲需求。",
+      "t": "同一场国会听证中，黄仁勋被要求 testify，反复以“不记得”回应，议员则追问芯片出口与合规细节，市场紧盯每一句证词。\ntestify 的名词是 testimony（证词）；日常也可说 the numbers testify to recovery（数据证明在复苏），比 show 更有“作证”的庄重感。",
+      "root": "词根 test(见证，拉丁 testis 证人，同源 testimony 证词、attest 证实) + 后缀 -ify(使……，拉丁 facere 做) → 使成为证人 → 出庭作证、证明",
+      "d": "2026-12-06"
+    },
+    {
+      "w": "strike",
+      "ph": "/straɪk/",
+      "m": "罢工；打击；袭击；达成(交易)",
+      "c": "work",
+      "pos": "n./v.",
+      "en": "a work stoppage by employees; to attack; also to reach a deal or agreement",
+      "defs": [
+        {
+          "cn": "罢工",
+          "en": "a collective refusal to work as a protest",
+          "pos": "n."
+        },
+        {
+          "cn": "打击/袭击",
+          "en": "a sudden attack, often military or militant",
+          "pos": "n."
+        },
+        {
+          "cn": "达成(协议)",
+          "en": "to conclude a deal or agreement",
+          "pos": "v."
+        }
+      ],
+      "col": "go on strike 举行罢工 · strike a deal 达成交易 · strike action 罢工行动 · call a strike 号召罢工",
+      "ex": "Talks over pay stalled, and unions warned that warehouse staff could strike before the holiday peak.",
+      "exZh": "薪资谈判陷入僵局，工会警告仓储员工可能在节前高峰前罢工。",
+      "ex2": "The two firms finally struck a deal on the joint venture after months of negotiation.",
+      "ex2Zh": "经过数月谈判，两家公司终于就合资事宜达成协议。",
+      "t": "就业市场里，strike 是劳资博弈的硬牌：薪资谈不拢，工会就可能号召罢工，直接冲击节前物流与零售排班。\n一词多义要分清：go on strike 罢工、strike a deal 达成交易、military strike 军事打击；同根词 striker 既指“罢工者”，也指“前锋”。",
+      "root": "源自古英语 strican(击打、划过，同源 stroke 一击、striker 罢工者/前锋) → 用手击打 → 罢工（停止工作以示抗议）、袭击、达成交易",
+      "d": "2026-12-06"
+    },
+    {
+      "w": "disclose",
+      "ph": "/dɪsˈkləʊz/",
+      "m": "披露、公开(信息)；使显露",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to make information public, esp. in official or financial contexts",
+      "defs": [
+        {
+          "cn": "披露",
+          "en": "to reveal information formally to the public",
+          "pos": "v."
+        },
+        {
+          "cn": "公开(财务)",
+          "en": "to publish financial or regulatory details",
+          "pos": "v."
+        },
+        {
+          "cn": "使显露",
+          "en": "to allow something hidden to be seen",
+          "pos": "v."
+        }
+      ],
+      "col": "disclose information 披露信息 · fully disclose 充分披露 · disclose details 公布细节 · failure to disclose 未披露",
+      "ex": "Listed firms must disclose any material change in earnings before the extended-hours session opens.",
+      "exZh": "上市公司须在加时交易时段开盘前披露业绩的任何重大变化。",
+      "ex2": "The editor refused to disclose the identity of the job applicant who was mocked online.",
+      "ex2Zh": "该编辑拒绝公开那位在网上被嘲讽的求职者的身份。",
+      "t": "纳斯达克加时交易拉长了信息窗口，上市公司须及时 disclose 重大业绩变化，否则容易在盘后被资金“抢先交易”。\n名词是 disclosure（披露）；与 reveal 相比，disclose 更常用于财报、监管与合同语境，强调“有义务地公开”。",
+      "root": "前缀 dis-(相反、去除，拉丁 dis，同源 dismiss 解散) + 词根 clos(关闭，拉丁 claudere，同源 closure 关闭、enclose 围住) → 把关闭的东西打开 → 披露、公开",
+      "d": "2026-12-06"
+    },
+    {
+      "w": "discriminatory",
+      "ph": "/dɪˈskrɪmɪnətəri/",
+      "m": "歧视性的；区别对待的",
+      "c": "work",
+      "pos": "adj.",
+      "en": "showing unfair treatment of a group, esp. in hiring or pay; also setting different rates",
+      "defs": [
+        {
+          "cn": "歧视性的",
+          "en": "unfairly treating people because of their identity",
+          "pos": "adj."
+        },
+        {
+          "cn": "区别对待的",
+          "en": "applying different rules or prices to different groups",
+          "pos": "adj."
+        },
+        {
+          "cn": "差别性的",
+          "en": "imposing unequal terms, esp. in trade or pricing",
+          "pos": "adj."
+        }
+      ],
+      "col": "discriminatory practice 歧视性做法 · discriminatory hiring 歧视性招聘 · discriminatory pricing 差别定价 · non-discriminatory 非歧视的",
+      "ex": "A Vogue editor publicly mocked a job applicant's email, and critics called the post discriminatory and unprofessional.",
+      "exZh": "Vogue一名编辑公开嘲讽求职者邮件，批评者称该帖带有歧视性且极不专业。",
+      "ex2": "Regulators warned that discriminatory pricing against overseas buyers could breach trade rules.",
+      "ex2Zh": "监管机构警告，对海外买家实行差别定价可能违反贸易规则。",
+      "t": "VOGUE 旗下编辑把求职者邮件“挂”出来，配文“扶贫中”，被指涉嫌职场歧视，涉事员工随后离职——discriminatory 一词冲上讨论热榜。\n动词 discriminate 本义是“区分”，加 -ory 变成“带歧视的”；招聘、定价、信贷里都常见 non-discriminatory（非歧视性）这一合规表述。",
+      "root": "前缀 dis-(分开，拉丁 dis) + 词根 crimin(区分、判断，拉丁 discernere 分辨，同源 discern 辨别) + 后缀 -atory(形容词) → 加以区分的 → 区别对待的 → 歧视性的",
+      "d": "2026-12-06"
+    },
+    {
+      "w": "lucrative",
+      "ph": "/ˈluːkrətɪv/",
+      "m": "赚钱的、利润丰厚的",
+      "c": "econ",
+      "pos": "adj.",
+      "en": "producing a lot of profit; financially rewarding",
+      "defs": [
+        {
+          "cn": "利润丰厚的",
+          "en": "generating large profits or income",
+          "pos": "adj."
+        },
+        {
+          "cn": "赚钱的",
+          "en": "financially rewarding for the people involved",
+          "pos": "adj."
+        },
+        {
+          "cn": "有利可图的",
+          "en": "worth doing because it pays well",
+          "pos": "adj."
+        }
+      ],
+      "col": "lucrative market 利润丰厚的市场 · lucrative contract 高利润合同 · highly lucrative 极为赚钱的 · lucrative career 高薪职业",
+      "ex": "Extended-hours trading is a lucrative market for exchanges, which earn fees on every extra session.",
+      "exZh": "加时交易对交易所而言是利润丰厚的市场，每个额外时段都能收费。",
+      "ex2": "Rare-metal materials have become a lucrative niche for Hunan's advanced manufacturing clusters.",
+      "ex2Zh": "稀有金属新材料已成为湖南先进制造业集群的利润丰厚细分领域。",
+      "t": "纳斯达克开启“加时赛”，本质是抢一块 lucrative 的市场：交易时段越长，撮合与数据费越多，交易所与做市商都想分一杯羹。\n名词 lucre（钱财）带点贬义，但 lucrative 是中性偏褒；同义 profitable，反义 unprofitable，常与 contract、market、niche 搭配。",
+      "root": "词根 lucr(收益、钱财，拉丁 lucrum 利润，同源 lucre 钱财) + 后缀 -ative(有……性质的，拉丁 -ativus) → 能带来收益的 → 利润丰厚的",
+      "d": "2026-12-06"
+    },
+    {
+      "w": "cluster",
+      "ph": "/ˈklʌstə(r)/",
+      "m": "集群、产业群；(人或物)聚集",
+      "c": "econ",
+      "pos": "n./v.",
+      "en": "a group of similar firms or things located together; to gather in a group",
+      "defs": [
+        {
+          "cn": "产业集群",
+          "en": "a concentration of related firms in one region",
+          "pos": "n."
+        },
+        {
+          "cn": "(一)群/簇",
+          "en": "a small group of people or things together",
+          "pos": "n."
+        },
+        {
+          "cn": "聚集",
+          "en": "to come together in a group",
+          "pos": "v."
+        }
+      ],
+      "col": "industrial cluster 产业集群 · rare-metal cluster 稀有金属集群 · cluster around 聚集在……周围 · cluster of firms 企业群",
+      "ex": "Hunan's rare-metal new-materials cluster has been admitted to the national team, leading central and western China's advanced manufacturing.",
+      "exZh": "湖南稀有金属新材料集群入选“国家队”，领跑中西部先进制造业。",
+      "ex2": "Job seekers clustered around the booth of the fastest-growing logistics firm.",
+      "ex2Zh": "求职者聚集在增长最快的物流公司展台周围。",
+      "t": "湖南先进制造业集群领跑中西部，湘中南稀有金属新材料集群入选“国家队”，cluster 由此成为产业政策报道的高频词。\n它既可指地理上的产业集聚（industrial cluster），也可作动词表示“聚集”；和 group 比，cluster 更强调“同类事物扎堆成片”。",
+      "root": "源自古英语 clyster(一簇、一串，与 clot 凝块同源) → 成串聚在一起的东西 → 产业集群、人群聚集",
+      "d": "2026-12-06"
+    },
+    {
+      "w": "subpoena",
+      "ph": "/səˈpiːnə/",
+      "m": "(法律)传票；传唤出庭",
+      "c": "politics",
+      "pos": "n./v.",
+      "en": "an official legal order requiring someone to appear in court or produce documents; to issue such an order",
+      "defs": [
+        {
+          "cn": "(法律)传票",
+          "en": "a formal written order requiring attendance or evidence",
+          "pos": "n."
+        },
+        {
+          "cn": "传唤；发出传票",
+          "en": "to summon someone officially to testify or submit records",
+          "pos": "v."
+        },
+        {
+          "cn": "(监管)强制调取",
+          "en": "figuratively, a regulator's compulsory demand for information",
+          "pos": "n."
+        }
+      ],
+      "col": "issue a subpoena 发出传票 · subpoena documents 调取文件 · ignore a subpoena 无视传票 · congressional subpoena 国会传票",
+      "ex": "Nvidia's Jensen Huang faced repeated questioning under oath at a congressional hearing, where lawmakers pressed him on records that a subpoena could one day force into the open.",
+      "exZh": "英伟达的黄仁勋在国会听证会上宣誓后遭到反复追问，议员们就一些文件施压，而这些文件有朝一日可能因传票被强制公开。",
+      "ex2": "A regulator's subpoena landed on the desk of the compliance team, forcing the firm to freeze its filing schedule for a week.",
+      "ex2Zh": "监管机构的一纸传票落到合规团队桌上，公司不得不把申报日程冻结一周。",
+      "t": "黄仁勋在国会宣誓作证，面对逾260次“不记得”“不知道”的回应，议员们的耐心正在耗尽——下一步很可能就是 subpoena（传票），强制调取文件。\n\n职场联想：subpoena 不是“请”，而是“必须”，和 request 的区别就在于强制力；记成“一纸文书，不来不行”。",
+      "root": "前缀 sub-(在下、随后，拉丁，同源 submit 提交、subordinate 下级的) + 词根 poena(惩罚、罚金，拉丁，同源 penal 刑罚的、penalty 处罚) → 以惩罚为后盾的命令 → 传票、传唤",
+      "d": "2026-12-06"
     }
   ],
   "preview": {
-    "hook": "美联储主席在国会听证会提交[testimony|testimony]，承认劳动力市场出现自然流失加快的迹象，并暗示将[recalibrate|recalibrate]政策路径以应对通胀反复；同日，多家大型银行宣布合并旗下财富管理业务，并附加严苛的约定条款，要求被整合团队在一年内完成[reskill|reskill]并留住核心客户经理，否则将面临奖金追回；与此同时，科技股在[buoyant|buoyant]财报季预期中走高，市场情绪明显回暖。 面对行业整合[整合|consolidate]与人才自然流失[流失|attrition]的双重压力，公司在新合同中加入留住[留住|retain]核心员工的条款[条款|stipulation]，以稳定团队。",
+    "hook": "今日，美国国会就某科技巨头涉嫌歧视性招聘行为举行听证会，多名前员工将[testify|testify]，而该公司此前[disclose|disclose]的内部数据正被调取；与此同时，欧洲汽车业因[cluster|cluster]式裁员引发多国[strike|strike]潮，工会已向涉事企业发出[subpoena|subpoena]要求其高管出席说明，而该公司一笔本被市场视为[oversubscribed|oversubscribed]债券发行却因劳工争议面临重新定价。 这项[歧视性的|discriminatory]招聘政策把大量求职者拒之门外，最终让公司错失了真正能带来[丰厚利润的|lucrative]业务机会。",
     "impact": ""
   }
 }

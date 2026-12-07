@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-07",
   "quote": {
-    "en": "Speak plainly under pressure, and your record will speak for you.",
-    "zh": "压力之下仍直言不讳，你的记录自会为你作证。"
+    "en": "Steady hands learn slowly, then move with quiet precision.",
+    "zh": "稳健者学得慢，出手时却安静而精准。"
   },
   "story": {
-    "en": "The week's news is a [cluster|cluster] of legal, corporate and cultural flashpoints. In Washington, Nvidia CEO Jensen Huang appeared before Congress, where he was said to have [testify|testify] more than 260 times that he \"did not remember\" or \"did not know\" in response to lawmakers' questions. The appearance drew attention to the limits of executive memory under oath, and to the possibility of a future [subpoena|subpoena] if committees escalate their inquiries.\n\nIn Paris, a VOGUE editor left the magazine after an email to a job applicant, captioned \"poverty alleviation in progress,\" was widely seen as [discriminatory|discriminatory]. The case has renewed debate over hiring practices in media. Meanwhile, Hunan's advanced manufacturing cluster—including a rare-metals new-materials cluster in central-south Hunan—was selected for the national team, underscoring how industrial policy can be [lucrative|lucrative] for regions that secure state backing.\n\nIn market news, the Nasdaq's extended-hours session has implications for A-shares and Hong Kong stocks, while a planned bond or share sale was reported as [oversubscribed|oversubscribed], signaling strong demand. A truck driver's escape from a Fujian tunnel fire that killed 26 bus passengers has prompted calls for safety reviews. Separately, Iran said five oil tankers exploded and caught fire east of the Strait of Hormuz, and Houthi forces claimed attacks on Riyadh and Farasan Island—developments that could [strike|strike] shipping confidence. Companies must [disclose|disclose] material risks promptly, and labor tensions remain a wild card as unions weigh whether to strike over pay and safety.",
-    "cn": "在全球通胀降温的背景下，投资者正权衡政策不确定性。近期主权债与公司债发行获得超额认购，显示市场对收益率的强劲需求。与此同时，多国劳资关系紧张，工会领袖准备就自动化对就业的影响在议会[作证|testify]，部分行业因薪资纠纷面临[罢工|strike]威胁。\n\n监管机构正推动更高透明度。新规将要求金融机构[披露、公开(信息)|disclose]其高风险资产敞口，并审查算法信贷实践是否具有歧视性。在科技领域，[赚钱的、利润丰厚的|lucrative]人工智能芯片市场持续吸引巨额投资，围绕研究枢纽正形成越来越多的初创企业[集群、产业群|cluster]。法律专家警告，若企业不配合反垄断调查，可能面临[传票|subpoena]。\n\n展望未来，市场参与者将密切关注即将举行的听证会与监管决定，创新与监管之间的平衡正在塑造投资格局。"
+    "en": "U.S. exchanges are adding an [overnight|overnight] trading [session|session], extending daily trading to 23 hours as listed markets adjust to global demand. The shift comes under close [scrutiny|scrutiny], since longer hours test liquidity and platform [capacity|capacity] while raising concerns about thin volumes and possible [congestion|congestion] in clearing systems during off-peak windows.\n\nIn a parallel technology move, U.S. AI companies said they will accelerate efforts to [migrate|migrate] toward post-quantum cryptography, a transition expected to [stagger|stagger] rollout across vendors and draw regulatory [probe|probe] into security readiness. Meanwhile, China's offshore wind installed capacity has topped 50 million kilowatts, according to People's Daily, underscoring rapid buildout in coastal provinces.\n\nOn the ground, Beijing's education commission and schools in Wuhan said Monday arrival times can be flexible, with staggered entry to ease weather-related disruption; the same stagger approach may pause outdoor group activities. Separately, the first interprovincial metro between Beijing and Hebei, Line 22, began trial runs, linking Yanjiao to Hongmiao in about 37 minutes. Market watchers will now weigh whether extended hours and new infrastructure can absorb demand without adding strain.",
+    "cn": "美国证券交易所新增隔夜[交易时段|session]，每日交易时间延长至23小时，以回应全球投资者的需求。此举受到严密审查：更长的交易时间将考验平台[容量|capacity]，也可能在非高峰时段引发清算[拥堵|congestion]。\n\n在技术领域，美国人工智能企业表示将加快向后量子密码[迁移|migrate]，这一转变预计会使各厂商的部署进度错开，并可能招致监管[调查、探究|probe]。与此同时，据人民日报报道，我国海上风电[容量|capacity]已超过5000万千瓦，沿海省份建设提速。\n\n在北京，市教委及武汉多所学校通知，周一各校可弹性掌握到校时间、错峰入校，视天气情况或暂停户外集体活动。京冀首条跨省地铁22号线也开始跑图试运行，燕郊至红庙约37分钟。市场将关注延长交易时段与新增基础设施能否承接需求而不增加压力。 在监管机构对这家银行的财务状况进行[详细审查|scrutiny]后，人们震惊地发现其巨额亏损足以[使人大吃一惊|stagger]整个市场，而危机并非[一夜之间|overnight]形成的。"
   },
   "words": [
     {
@@ -25585,10 +25585,274 @@
       "t": "黄仁勋在国会宣誓作证，面对逾260次“不记得”“不知道”的回应，议员们的耐心正在耗尽——下一步很可能就是 subpoena（传票），强制调取文件。\n\n职场联想：subpoena 不是“请”，而是“必须”，和 request 的区别就在于强制力；记成“一纸文书，不来不行”。",
       "root": "前缀 sub-(在下、随后，拉丁，同源 submit 提交、subordinate 下级的) + 词根 poena(惩罚、罚金，拉丁，同源 penal 刑罚的、penalty 处罚) → 以惩罚为后盾的命令 → 传票、传唤",
       "d": "2026-12-06"
+    },
+    {
+      "w": "scrutiny",
+      "ph": "/ˈskruːtəni/",
+      "m": "(n.) 仔细审查；严密监督",
+      "c": "politics",
+      "pos": "n.",
+      "en": "careful and detailed examination, esp. by regulators or the public",
+      "defs": [
+        {
+          "cn": "仔细审查",
+          "en": "close and critical examination of something",
+          "pos": "n."
+        },
+        {
+          "cn": "公众监督",
+          "en": "intense public or media attention and checking",
+          "pos": "n."
+        },
+        {
+          "cn": "监管审视",
+          "en": "regulatory inspection of a firm or practice",
+          "pos": "n."
+        }
+      ],
+      "col": "under scrutiny 受到审查 · come under scrutiny 遭到审视 · regulatory scrutiny 监管审查 · public scrutiny 公众监督",
+      "ex": "US tech firms are reportedly setting up war rooms to rehearse answers ahead of regulatory scrutiny.",
+      "exZh": "据报道，美国多家科技公司设立“作战室”，预演如何应对监管审查。",
+      "ex2": "Her expense claims came under close scrutiny after the audit.",
+      "ex2Zh": "审计之后，她的报销单受到严密审查。",
+      "t": "美国多家科技公司据报成立“作战室”，模拟应对质询，黄仁勋或许只是开始——AI 巨头正集体进入监管 scrutiny 的高压区。\n职场联想：提交预算前先自查一遍，等于给自己来一次 scrutiny，比事后被查体面得多；近义词 inspection 偏程序，scrutiny 更强调“盯得紧”。",
+      "root": "词根 scrut-(翻查、检查，拉丁 scrutari，同源 inscrutable 难以捉摸的) + 后缀 -iny(名词化，拉丁 -inium) → 翻来覆去地查 → 严密审查、监督",
+      "d": "2026-12-07"
+    },
+    {
+      "w": "probe",
+      "ph": "/prəʊb/",
+      "m": "(v.) 调查、探究；(n.) 调查",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to investigate something thoroughly; a formal investigation",
+      "defs": [
+        {
+          "cn": "调查",
+          "en": "to examine or investigate something closely",
+          "pos": "v."
+        },
+        {
+          "cn": "探究、试探",
+          "en": "to explore or test something cautiously",
+          "pos": "v."
+        },
+        {
+          "cn": "正式调查",
+          "en": "an official inquiry into a matter",
+          "pos": "n."
+        }
+      ],
+      "col": "launch a probe 启动调查 · probe into 对…展开调查 · regulatory probe 监管调查 · probe deeper 深入探究",
+      "ex": "Regulators may probe how AI firms handle user data before any new rules arrive.",
+      "exZh": "在新规出台前，监管机构可能调查 AI 企业如何处理用户数据。",
+      "ex2": "Analysts probe every line of the earnings report for hidden risks.",
+      "ex2Zh": "分析师逐行探究财报，寻找隐藏风险。",
+      "t": "面对质询压力，美国科技公司忙着组建“作战室”，而监管者的 probe 往往从数据合规与市场支配地位两处切入。\n记忆画面：医生用探针 probe 探查伤口，监管者用调查 probe 探查企业，动作都是“伸进去看清楚”。",
+      "root": "源自拉丁 probare(检验、证明，同源 probation 试用期、probable 很可能的) → 检验真伪 → 探查、调查",
+      "d": "2026-12-07"
+    },
+    {
+      "w": "migrate",
+      "ph": "/maɪˈɡreɪt/",
+      "m": "(v.) 迁移；(系统)迁移、转用",
+      "c": "tech",
+      "pos": "v.",
+      "en": "to move from one place or system to another, esp. data or technology",
+      "defs": [
+        {
+          "cn": "迁移",
+          "en": "to move from one region or place to another",
+          "pos": "v."
+        },
+        {
+          "cn": "(系统)迁移",
+          "en": "to shift data or systems to a new platform",
+          "pos": "v."
+        },
+        {
+          "cn": "转用",
+          "en": "to change over to a different technology or standard",
+          "pos": "v."
+        }
+      ],
+      "col": "migrate to 迁移至 · migrate data 迁移数据 · migrate systems 系统迁移 · mass migrate 大规模迁移",
+      "ex": "A US AI company said it will speed up migrating to post-quantum cryptography.",
+      "exZh": "美国一家人工智能企业表示将加快向后量子密码迁移。",
+      "ex2": "Many firms migrate their payroll systems to the cloud each winter.",
+      "ex2Zh": "许多公司每年冬天把薪酬系统迁移到云端。",
+      "t": "美人工智能企业表示将加快向后量子密码 migrate，安全升级不再是远景，而是摆在 IT 部门案头的排期任务。\n职场高频：migrate 强调“整体搬过去”，比 move 更技术化；名词 migration 常与 data、system 连用，写方案时用它显得专业。",
+      "root": "词根 migr-(迁移，拉丁 migrare，同源 immigrant 移民、emigrate 移居国外) + 后缀 -ate(动词化，拉丁 -atus) → 迁往他处 → 迁移、转用",
+      "d": "2026-12-07"
+    },
+    {
+      "w": "stagger",
+      "ph": "/ˈstæɡə(r)/",
+      "m": "(v.) 错开安排；使震惊",
+      "c": "work",
+      "pos": "v.",
+      "en": "to arrange events at different times; to shock someone greatly",
+      "defs": [
+        {
+          "cn": "错开安排",
+          "en": "to spread events over different times to avoid overlap",
+          "pos": "v."
+        },
+        {
+          "cn": "使震惊",
+          "en": "to astonish or deeply shock someone",
+          "pos": "v."
+        },
+        {
+          "cn": " staggered 错峰的",
+          "en": "arranged in alternating time slots",
+          "pos": "adj."
+        }
+      ],
+      "col": "stagger shifts 错开班次 · stagger hours 错峰工时 · staggered schedule 错峰安排 · be staggered by 被…震惊",
+      "ex": "Beijing's education authority and schools in Wuhan said campuses may stagger arrival times on Monday.",
+      "exZh": "北京市教委与武汉多所学校表示，周一各校可错峰安排到校时间。",
+      "ex2": "The scale of the overnight trading session staggered veteran dealers.",
+      "ex2Zh": "隔夜交易时段的规模让资深交易员大为震惊。",
+      "t": "寒潮黄色预警下，北京市教委与武汉多所学校通知周一可弹性掌握到校时间、错峰入校，stagger 成了校园与通勤管理的关键动作。\n职场同理：公司把上下班时间 stagger 开，既缓解拥堵也降低风险；形容词 staggered 与动词“震惊”同形，靠语境区分。",
+      "root": "源自古英语 stacan(踉跄、摇晃，同源 stagger 本义“站不稳”) → 走路摇摇晃晃、前后错落 → 错开安排；引申为“被震得站不稳” → 使震惊",
+      "d": "2026-12-07"
+    },
+    {
+      "w": "congestion",
+      "ph": "/kənˈdʒestʃən/",
+      "m": "(n.) 拥堵；堵塞",
+      "c": "work",
+      "pos": "n.",
+      "en": "overcrowding, esp. of traffic or a system; blockage",
+      "defs": [
+        {
+          "cn": "交通拥堵",
+          "en": "heavy traffic that blocks movement",
+          "pos": "n."
+        },
+        {
+          "cn": "堵塞",
+          "en": "a blockage in a body passage or system",
+          "pos": "n."
+        },
+        {
+          "cn": "(系统)过载",
+          "en": "overload in a network or process",
+          "pos": "n."
+        }
+      ],
+      "col": "traffic congestion 交通拥堵 · ease congestion 缓解拥堵 · congestion charge 拥堵费 · network congestion 网络拥塞",
+      "ex": "The new cross-province metro line is expected to ease congestion for commuters in Yanjiao.",
+      "exZh": "这条新的跨省地铁线有望缓解燕郊通勤者的拥堵。",
+      "ex2": "Network congestion slowed trades during the extended overnight session.",
+      "ex2Zh": "网络拥塞拖慢了延长后的隔夜交易时段。",
+      "t": "京冀首条跨省地铁 22 号线跑图试运行，燕郊至红庙约 37 分钟，被视为缓解跨城通勤 congestion 的实招。\n写作搭配 ease congestion 最常用；同族形容词 congested 形容道路“堵得水泄不通”，比 crowded 更强调“堵”。",
+      "root": "前缀 con-(共同、一起，拉丁 com-，同源 connect 连接) + 词根 gest(搬运、堆积，拉丁 gerere，同源 digest 消化) + 后缀 -ion(名词化) → 堆到一起 → 拥堵、堵塞",
+      "d": "2026-12-07"
+    },
+    {
+      "w": "capacity",
+      "ph": "/kəˈpæsəti/",
+      "m": "(n.) 容量；产能；能力",
+      "c": "econ",
+      "pos": "n.",
+      "en": "the maximum amount something can hold or produce; ability",
+      "defs": [
+        {
+          "cn": "产能、容量",
+          "en": "the maximum output or holding amount",
+          "pos": "n."
+        },
+        {
+          "cn": "能力",
+          "en": "the ability or power to do something",
+          "pos": "n."
+        },
+        {
+          "cn": "装机容量",
+          "en": "installed generating capacity in energy",
+          "pos": "n."
+        }
+      ],
+      "col": "installed capacity 装机容量 · spare capacity 闲置产能 · at full capacity 满负荷 · capacity building 能力建设",
+      "ex": "China's offshore wind installed capacity has topped 50 million kilowatts, according to People's Daily.",
+      "exZh": "据人民日报报道，我国海上风电装机容量已超 5000 万千瓦。",
+      "ex2": "The plant is running at full capacity to meet winter demand.",
+      "ex2Zh": "工厂满负荷运转以满足冬季需求。",
+      "t": "人民日报报道我国海上风电装机 capacity 超 5000 万千瓦，绿色能源的规模优势正从数字变成产业链订单。\n财经语境中 capacity 常指产能，与 utilization(利用率)搭配；日常里说 at full capacity 就是“满负荷”，比 busy 更精确。",
+      "root": "词根 cap(拿、容纳，拉丁 capere，同源 capture 捕获、capable 有能力的) + 后缀 -acity(名词化，拉丁 -acitas) → 能装下的量 → 容量、产能、能力",
+      "d": "2026-12-07"
+    },
+    {
+      "w": "session",
+      "ph": "/ˈseʃn/",
+      "m": "(n.) 交易时段；会议、会期",
+      "c": "econ",
+      "pos": "n.",
+      "en": "a period of trading or a formal meeting; a sitting of a body",
+      "defs": [
+        {
+          "cn": "交易时段",
+          "en": "a fixed period during which a market trades",
+          "pos": "n."
+        },
+        {
+          "cn": "会议、会期",
+          "en": "a formal meeting or sitting of a group",
+          "pos": "n."
+        },
+        {
+          "cn": "疗程、课时",
+          "en": "a single period of an activity or class",
+          "pos": "n."
+        }
+      ],
+      "col": "overnight session 隔夜时段 · trading session 交易时段 · in session 开会中 · training session 培训课",
+      "ex": "A US exchange added an overnight session, stretching daily trading to 23 hours.",
+      "exZh": "美国一家交易所新增隔夜交易时段，把每日交易时间延长至 23 小时。",
+      "ex2": "The board held a closed session to review the merger plan.",
+      "ex2Zh": "董事会召开闭门会议审议并购方案。",
+      "t": "美国证券交易所新增隔夜交易时段，每日交易时间延至 23 小时，session 的延长意味着流动性管理、人力排班都要重排。\n职场里 session 也指培训课或会议：a training session 一场培训，比 meeting 更强调“有固定时长的一段”。",
+      "root": "词根 sess(坐，拉丁 sedere，同源 sediment 沉淀、preside 主持) + 后缀 -ion(名词化) → 坐下来的一段时间 → 会期、交易时段",
+      "d": "2026-12-07"
+    },
+    {
+      "w": "overnight",
+      "ph": "/ˌəʊvəˈnaɪt/",
+      "m": "(交易)隔夜的；一夜之间的",
+      "c": "econ",
+      "pos": "adj./adv.",
+      "en": "happening during the night; in finance, trading outside regular daytime hours",
+      "defs": [
+        {
+          "cn": "隔夜的(交易)",
+          "en": "trading that takes place outside regular daytime hours",
+          "pos": "adj."
+        },
+        {
+          "cn": "一夜之间的；突然的",
+          "en": "happening suddenly in a very short time",
+          "pos": "adj."
+        },
+        {
+          "cn": "整夜地",
+          "en": "during or through the whole night",
+          "pos": "adv."
+        }
+      ],
+      "col": "overnight trading 隔夜交易 · overnight session 隔夜时段 · overnight success 一夜成名 · stay overnight 过夜",
+      "ex": "The US exchange added an overnight session, stretching the trading day to 23 hours and reshaping how global funds manage risk.",
+      "exZh": "美国交易所新增隔夜时段，将交易日拉长至23小时，重塑全球基金的风险管理方式。",
+      "ex2": "No company becomes a market leader overnight; it takes years of quiet execution.",
+      "ex2Zh": "没有公司能一夜之间成为市场领军者，需要多年默默耕耘。",
+      "t": "美国证券交易所新增隔夜交易时段，每日交易时间延至23小时，'overnight session' 从债券市场蔓延到股票市场，全球资金被迫重新排班。\n记忆点：overnight 字面是'跨过夜晚'，金融语境专指正常交易时段之外的夜间盘，与 day session 相对。",
+      "root": "前缀 over-(越过，古英语 ofer，同源 overpass 天桥) + 词根 night(夜，古英语 niht，同源 nightly 每夜的) → 越过整夜 → 一夜之间、隔夜的",
+      "d": "2026-12-07"
     }
   ],
   "preview": {
-    "hook": "今日，美国国会就某科技巨头涉嫌歧视性招聘行为举行听证会，多名前员工将[testify|testify]，而该公司此前[disclose|disclose]的内部数据正被调取；与此同时，欧洲汽车业因[cluster|cluster]式裁员引发多国[strike|strike]潮，工会已向涉事企业发出[subpoena|subpoena]要求其高管出席说明，而该公司一笔本被市场视为[oversubscribed|oversubscribed]债券发行却因劳工争议面临重新定价。 这项[歧视性的|discriminatory]招聘政策把大量求职者拒之门外，最终让公司错失了真正能带来[丰厚利润的|lucrative]业务机会。",
+    "hook": "监管机构对隔夜[overnight|overnight]资金市场异常波动的审查今日升级为正式[probe|probe]，重点核查部分机构是否在收盘[session|session]后违规转移头寸；与此同时，多家银行正加速将清算系统[migrate|migrate]至云端，并错开高峰时段的批量处理任务，以缓解长期存在的结算[congestion|congestion]，但业内警告，若云资源[capacity|capacity]规划不足，反而可能放大风险。 在公众的[仔细审查|scrutiny]下，这项政策带来的财政负担令许多家庭感到[难以置信|stagger]。",
     "impact": ""
   }
 }

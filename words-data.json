@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-08",
   "quote": {
-    "en": "Steady hands learn slowly, then move with quiet precision.",
-    "zh": "稳健者学得慢，出手时却安静而精准。"
+    "en": "Delegate the routine, guard the thinking, and let steady practice compound.",
+    "zh": "把例行事务交出去，守住思考的时间，让稳定练习不断累积。"
   },
   "story": {
-    "en": "U.S. exchanges are adding an [overnight|overnight] trading [session|session], extending daily trading to 23 hours as listed markets adjust to global demand. The shift comes under close [scrutiny|scrutiny], since longer hours test liquidity and platform [capacity|capacity] while raising concerns about thin volumes and possible [congestion|congestion] in clearing systems during off-peak windows.\n\nIn a parallel technology move, U.S. AI companies said they will accelerate efforts to [migrate|migrate] toward post-quantum cryptography, a transition expected to [stagger|stagger] rollout across vendors and draw regulatory [probe|probe] into security readiness. Meanwhile, China's offshore wind installed capacity has topped 50 million kilowatts, according to People's Daily, underscoring rapid buildout in coastal provinces.\n\nOn the ground, Beijing's education commission and schools in Wuhan said Monday arrival times can be flexible, with staggered entry to ease weather-related disruption; the same stagger approach may pause outdoor group activities. Separately, the first interprovincial metro between Beijing and Hebei, Line 22, began trial runs, linking Yanjiao to Hongmiao in about 37 minutes. Market watchers will now weigh whether extended hours and new infrastructure can absorb demand without adding strain.",
-    "cn": "美国证券交易所新增隔夜[交易时段|session]，每日交易时间延长至23小时，以回应全球投资者的需求。此举受到严密审查：更长的交易时间将考验平台[容量|capacity]，也可能在非高峰时段引发清算[拥堵|congestion]。\n\n在技术领域，美国人工智能企业表示将加快向后量子密码[迁移|migrate]，这一转变预计会使各厂商的部署进度错开，并可能招致监管[调查、探究|probe]。与此同时，据人民日报报道，我国海上风电[容量|capacity]已超过5000万千瓦，沿海省份建设提速。\n\n在北京，市教委及武汉多所学校通知，周一各校可弹性掌握到校时间、错峰入校，视天气情况或暂停户外集体活动。京冀首条跨省地铁22号线也开始跑图试运行，燕郊至红庙约37分钟。市场将关注延长交易时段与新增基础设施能否承接需求而不增加压力。 在监管机构对这家银行的财务状况进行[详细审查|scrutiny]后，人们震惊地发现其巨额亏损足以[使人大吃一惊|stagger]整个市场，而危机并非[一夜之间|overnight]形成的。"
+    "en": "Global markets face a [protracted|protracted] period of uncertainty as U.S. stocks fell sharply on December 7 and gold slipped below $3,800 ahead of the Federal Reserve's decision and U.S. CPI data. The downbeat mood was evident in New York, where all three major indexes closed significantly lower. Chinese policymakers moved to [reassure|reassure] investors, with the Politburo meeting emphasizing a \"market stabilization mechanism\" for public funds, a policy shift toward normalization and institutionalization.\n\nDespite the [downturn|downturn] concerns, some signals remain [upbeat|upbeat]. The Chinese-German Chamber of Commerce reported that more German companies plan to increase investment in China, even as the two countries held their ninth round of diplomatic and security strategy dialogue. However, analysts remain [sceptical|sceptical] about China's arms export prospects, noting limited future growth at the Zhuhai Airshow. Meanwhile, a tanker fire in the Strait of Hormuz after hitting a mine added to geopolitical tensions.\n\nIn a move to [stabilize|stabilize] regional security, China, Russia, and Mongolia will hold high-level security representative talks. Ukrainian President Zelensky said he cannot judge whether Trump is a \"friend,\" highlighting diplomatic uncertainty. As capital [outflow|outflow] pressures persist, authorities may [delegate|delegate] more responsibilities to local governments to implement targeted support measures. The coming weeks will test whether policy coordination can offset global headwinds.",
+    "cn": "本周，全球市场进入一个[旷日持久的|protracted]不确定阶段，投资者在通胀降温数据与多个主要经济体[低迷期|downturn]加深的迹象之间权衡。政策制定者试图[安抚|reassure]公众，强调金融体系仍具韧性，但分析师对形势改善的速度持[怀疑的|sceptical]态度。信号混杂令许多参与者保持谨慎，交易量趋薄，风险偏好低迷。\n\n在亚洲，多国央行和财政部门出手稳住本币与债券市场，以应对持续的外资[外流|outflow]。一些政府表示将把监管权限[授权|delegate]给专门机构，以加快危机应对，官员称此举务实。尽管承压，部分区域官员仍释放[乐观的|upbeat]基调，指出家庭储蓄较强、出口订单改善，构成谨慎乐观的理由。\n\n展望未来，经济学家警告复苏之路可能并不平坦，政策协调与投资者信心将决定当前动荡是消退还是加剧。市场将密切关注即将公布的通胀数据和央行指引，任何失误都可能加深焦虑并延长调整期。"
   },
   "words": [
     {
@@ -25849,10 +25849,274 @@
       "t": "美国证券交易所新增隔夜交易时段，每日交易时间延至23小时，'overnight session' 从债券市场蔓延到股票市场，全球资金被迫重新排班。\n记忆点：overnight 字面是'跨过夜晚'，金融语境专指正常交易时段之外的夜间盘，与 day session 相对。",
       "root": "前缀 over-(越过，古英语 ofer，同源 overpass 天桥) + 词根 night(夜，古英语 niht，同源 nightly 每夜的) → 越过整夜 → 一夜之间、隔夜的",
       "d": "2026-12-07"
+    },
+    {
+      "w": "protracted",
+      "ph": "/prəˈtræktɪd/",
+      "m": "(adj.) 旷日持久的；拖延的",
+      "c": "politics",
+      "pos": "adj.",
+      "en": "lasting for a long time or longer than expected; used of negotiations, disputes, or downturns",
+      "defs": [
+        {
+          "cn": "旷日持久的",
+          "en": "lasting much longer than expected or planned",
+          "pos": "adj."
+        },
+        {
+          "cn": "拖延的；拉长的",
+          "en": "drawn out in time; prolonged deliberately",
+          "pos": "adj."
+        },
+        {
+          "cn": "延长的(过程)",
+          "en": "extended in duration, as of talks or recovery",
+          "pos": "adj."
+        }
+      ],
+      "col": "protracted negotiations 旷日持久的谈判 · protracted downturn 长期低迷 · a protracted dispute 久拖不决的争端 · protracted talks 拉长的会谈",
+      "ex": "Analysts warned that a protracted rate standoff could keep gold volatile as the Fed decision and US CPI data approach.",
+      "exZh": "分析师警告，旷日持久的利率僵局可能让金价在美联储决议与美国CPI数据临近时持续震荡。",
+      "ex2": "The two sides finally reached a trade understanding after months of protracted bargaining.",
+      "ex2Zh": "经过数月旷日持久的讨价还价，双方终于达成贸易共识。",
+      "t": "中德第九轮外交与安全战略对话在柏林举行，双方谈供应链与市场准入，这类磋商一旦拖成 protracted 拉锯，企业排产与投资节奏都得跟着放慢。\n职场联想：protracted 强调“拖长”，与 prolonged 近义；记 pro-(向前)+tract(拉)，像把时间往前拉长。",
+      "root": "前缀 pro-(向前，拉丁 pro，同源 proceed 前进) + 词根 tract(拉、拖，拉丁 trahere，同源 tractor 拖拉机) + 后缀 -ed(形容词化) → 向前拉长 → 旷日持久的、拖延的",
+      "d": "2026-12-08"
+    },
+    {
+      "w": "reassure",
+      "ph": "/ˌriːəˈʃʊə(r)/",
+      "m": "(v.) 安抚；使安心；再保证",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to make someone feel less worried; to restore confidence, esp. in markets or policy communication",
+      "defs": [
+        {
+          "cn": "安抚；使安心",
+          "en": "to make a person feel calmer and less anxious",
+          "pos": "v."
+        },
+        {
+          "cn": "(政策)再保证",
+          "en": "to reaffirm a commitment so as to calm markets",
+          "pos": "v."
+        },
+        {
+          "cn": "打消疑虑",
+          "en": "to remove doubts about safety or stability",
+          "pos": "v."
+        }
+      ],
+      "col": "reassure investors 安抚投资者 · reassure the market 稳定市场情绪 · reassure customers 让客户安心 · a reassuring signal 令人安心的信号",
+      "ex": "Policymakers tried to reassure fund managers after the Politburo meeting put the market-stabilizing mechanism into the annual economic plan.",
+      "exZh": "政治局会议将稳市机制写入年度经济部署后，决策层试图安抚基金经理。",
+      "ex2": "The bank's statement failed to reassure depositors worried about the new fee rules.",
+      "ex2Zh": "该银行的声明未能安抚担忧新收费规则的储户。",
+      "t": "政治局会议首次把“稳市机制”写入年度经济部署，公募基金解读为常态化、制度化安排，意在 reassure 市场对流动性与估值的担忧。\n与 assure 区别：reassure 侧重“消除已有焦虑”，assure 侧重“郑重承诺”，搭配 reassure sb about sth。",
+      "root": "前缀 re-(再、回，拉丁 re，同源 return 返回) + 词根 assure(使确信，拉丁 ad+securus 安全，同源 secure 安全的) → 再次让人确信安全 → 安抚、使安心",
+      "d": "2026-12-08"
+    },
+    {
+      "w": "outflow",
+      "ph": "/ˈaʊtfləʊ/",
+      "m": "(n.) 外流；流出量(资金、人才)",
+      "c": "econ",
+      "pos": "n.",
+      "en": "a movement of money or people out of a place or system; the amount that leaves",
+      "defs": [
+        {
+          "cn": "资金外流",
+          "en": "money leaving a market, fund, or country",
+          "pos": "n."
+        },
+        {
+          "cn": "流出量",
+          "en": "the amount that flows out of something",
+          "pos": "n."
+        },
+        {
+          "cn": "人才外流",
+          "en": "the departure of skilled workers from a sector",
+          "pos": "n."
+        }
+      ],
+      "col": "capital outflow 资本外流 · net outflow 净流出 · fund outflow 基金赎回流出 · stem the outflow 遏制外流",
+      "ex": "New York's three main indexes fell sharply, and traders tracked the fund outflow as gold slipped below the 3,800-dollar mark.",
+      "exZh": "纽约三大股指显著下跌，交易员追踪基金流出，金价跌破3800美元关口。",
+      "ex2": "The company blamed a steady outflow of engineers for delays in its product roadmap.",
+      "ex2Zh": "公司把产品路线图延误归咎于工程师持续外流。",
+      "t": "纽约股市三大股指7日显著下跌，金价失守3,800美元关口，避险与风险资产同步承压，资金 outflow 成为交易员盯盘的关键指标。\n反义联想：outflow 外流 ↔ inflow 流入；职场里 talent outflow 人才外流同样让人头疼。",
+      "root": "前缀 out-(向外，古英语 ūt，同源 outward 向外的) + 词根 flow(流动，古英语 flōwan，同源 fluent 流利的) → 向外流动 → 外流、流出量",
+      "d": "2026-12-08"
+    },
+    {
+      "w": "upbeat",
+      "ph": "/ˌʌpˈbiːt/",
+      "m": "(adj.) 乐观的；基调积极的",
+      "c": "econ",
+      "pos": "adj.",
+      "en": "positive and hopeful in tone; describing confident forecasts or market sentiment",
+      "defs": [
+        {
+          "cn": "乐观的",
+          "en": "cheerful and confident about the future",
+          "pos": "adj."
+        },
+        {
+          "cn": "(基调)积极的",
+          "en": "positive in tone, as of reports or remarks",
+          "pos": "adj."
+        },
+        {
+          "cn": "(节奏)欢快的",
+          "en": "lively in rhythm, esp. of music",
+          "pos": "adj."
+        }
+      ],
+      "col": "upbeat forecast 乐观预测 · upbeat tone 积极基调 · remain upbeat 保持乐观 · an upbeat mood 乐观情绪",
+      "ex": "The Chinese-German Chamber of Commerce stayed upbeat, saying more German firms plan to raise investment in China.",
+      "exZh": "中国德国商会保持乐观，称更多德企计划加大在华投资。",
+      "ex2": "Despite the snow warning, retailers kept an upbeat mood as winter sports events drew crowds.",
+      "ex2Zh": "尽管发布了暴雪预警，冰雪赛事带来人流，零售商情绪依然乐观。",
+      "t": "中国德国商会表示更多德企计划加大在华投资，与中德第九轮外交与安全战略对话同期释放 upbeat 信号，给跨境投资添了底气。\n记忆法：up(向上)+beat(节拍)，节拍往上走就是“情绪高涨、乐观”，反义 downbeat 悲观的。",
+      "root": "前缀 up-(向上，古英语 up，同源 upward 向上的) + 词根 beat(节拍，古英语 beatan 敲打，同源 beaten) → 节拍上扬 → 基调积极、乐观的",
+      "d": "2026-12-08"
+    },
+    {
+      "w": "sceptical",
+      "ph": "/ˈskeptɪkl/",
+      "m": "(adj.) 怀疑的；持保留态度的",
+      "c": "politics",
+      "pos": "adj.",
+      "en": "doubting that something is true or will work; unwilling to accept claims without evidence",
+      "defs": [
+        {
+          "cn": "怀疑的",
+          "en": "doubting the truth or value of something",
+          "pos": "adj."
+        },
+        {
+          "cn": "持保留态度的",
+          "en": "not fully convinced; keeping reservations",
+          "pos": "adj."
+        },
+        {
+          "cn": "(对预测)不轻信的",
+          "en": "unlikely to trust forecasts without proof",
+          "pos": "adj."
+        }
+      ],
+      "col": "sceptical investors 持怀疑态度的投资者 · remain sceptical 保持怀疑 · sceptical about claims 对说法存疑 · a sceptical view 保留看法",
+      "ex": "Experts remain sceptical that China's arms exports will climb much further, despite the products shown at the Zhuhai airshow.",
+      "exZh": "尽管珠海航展展出多款产品，专家仍对中国军火出口未来大幅攀升持怀疑态度。",
+      "ex2": "Many employees are sceptical about the new appraisal system announced this quarter.",
+      "ex2Zh": "许多员工对本季度公布的新考核制度持怀疑态度。",
+      "t": "珠海航展上北京展出军火出口产品，但专家分析中国军火出口未来攀升有限，对订单前景保持 sceptical，反映市场对宣传口径的审慎。\n拼写提示：英式 sceptical、美式 skeptical，词根同希腊 skeptikos“善于观察的”，观察多了自然起疑。",
+      "root": "词根 scept(观察、审视，希腊 skeptikos，同源 skeptic 怀疑者) + 后缀 -ical(形容词化，拉丁 -icus) → 善于审视 → 怀疑的、持保留态度的",
+      "d": "2026-12-08"
+    },
+    {
+      "w": "delegate",
+      "ph": "/ˈdelɪɡeɪt/",
+      "m": "(v.) 授权；委派 (n.) 代表",
+      "c": "work",
+      "pos": "v./n.",
+      "en": "to give a task or authority to someone else; a person sent to represent a group",
+      "defs": [
+        {
+          "cn": "授权；下放",
+          "en": "to give duties or power to a junior person",
+          "pos": "v."
+        },
+        {
+          "cn": "委派(某人)",
+          "en": "to send someone to act on your behalf",
+          "pos": "v."
+        },
+        {
+          "cn": "代表",
+          "en": "a person chosen to represent others",
+          "pos": "n."
+        }
+      ],
+      "col": "delegate tasks 分派任务 · delegate authority 下放权限 · a trade delegate 贸易代表 · delegate to the team 交给团队处理",
+      "ex": "Managers under heavy workload are being urged to delegate routine tasks and focus on decisions only they can make.",
+      "exZh": "工作量沉重的管理者被要求分派例行任务，专注只有自己能做的决策。",
+      "ex2": "A trade delegate joined the ninth round of China-Germany strategic talks on security and diplomacy.",
+      "ex2Zh": "一位贸易代表参加了第九轮中德外交与安全战略对话。",
+      "t": "中俄蒙将举行三国安全事务高级代表会晤，各方 delegate 围绕边境合作与经贸通道展开磋商，代表层级安排本身就是信号。\n职场高频：delegate 不是“甩锅”，而是把任务连同权限一起下放；与 assign 相比更强调授权。",
+      "root": "前缀 de-(向下、离开，拉丁 de，同源 descend 下降) + 词根 leg(派遣，拉丁 legare，同源 legacy 遗留) + 后缀 -ate(动词/名词化) → 派出去 → 委派、授权；被派出者即代表",
+      "d": "2026-12-08"
+    },
+    {
+      "w": "downturn",
+      "ph": "/ˈdaʊntɜːn/",
+      "m": "(n.) 低迷期；经济下行",
+      "c": "econ",
+      "pos": "n.",
+      "en": "a period of reduced economic or business activity; a decline in sales or markets",
+      "defs": [
+        {
+          "cn": "经济低迷",
+          "en": "a period when economic activity falls",
+          "pos": "n."
+        },
+        {
+          "cn": "(行业)下行",
+          "en": "a decline in a sector's sales or demand",
+          "pos": "n."
+        },
+        {
+          "cn": "(市场)回落",
+          "en": "a downward turn in prices or sentiment",
+          "pos": "n."
+        }
+      ],
+      "col": "economic downturn 经济下行 · a sharp downturn 急剧下滑 · weather the downturn 挺过低迷 · downturn in demand 需求下滑",
+      "ex": "With New York's three main indexes falling sharply and gold below 3,800 dollars, talk of a market downturn returned.",
+      "exZh": "随着纽约三大股指显著下跌、金价跌破3800美元，市场低迷的议论重燃。",
+      "ex2": "Hiring freezes are common when a company expects a downturn in orders.",
+      "ex2Zh": "当企业预期订单下滑时，冻结招聘十分常见。",
+      "t": "纽约股市三大股指7日显著下跌、金价失守3,800美元关口，叠加美联储决议与CPI数据临近，市场对 downturn 的担忧重新升温。\n构词联想：down(向下)+turn(转向)，与 upturn 复苏相对；经济周期里 downturn 常与 recession 连用但程度更轻。",
+      "root": "前缀 down-(向下，古英语 dūne，同源 downward 向下的) + 词根 turn(转动，古英语 turnian，同源 return 返回) → 转向下行 → 低迷期、经济下行",
+      "d": "2026-12-08"
+    },
+    {
+      "w": "stabilize",
+      "ph": "/ˈsteɪbəlaɪz/",
+      "m": "(使)稳定；稳住市场或局势",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to make something steady and unlikely to change, esp. markets, prices or policy in economic contexts",
+      "defs": [
+        {
+          "cn": "(使)稳定",
+          "en": "to become or make steady and firm",
+          "pos": "v."
+        },
+        {
+          "cn": "稳住(市场/价格)",
+          "en": "to keep markets or prices from falling sharply",
+          "pos": "v."
+        },
+        {
+          "cn": "使局势平稳",
+          "en": "to bring a situation under control",
+          "pos": "v."
+        }
+      ],
+      "col": "stabilize the market 稳住市场 · stabilize prices 稳定物价 · stabilize the economy 稳住经济 · a stabilizing mechanism 稳市机制",
+      "ex": "Policymakers pledged to stabilize the market after the three main New York indexes fell sharply on December 7.",
+      "exZh": "纽约三大股指12月7日显著下跌后，决策者承诺稳住市场。",
+      "ex2": "The fund was designed to stabilize prices during sudden sell-offs rather than to chase returns.",
+      "ex2Zh": "该基金旨在突发抛售中稳定价格，而非追逐收益。",
+      "t": "12月7日纽约股市三大股指显著下跌，而政治局会议深读提到公募基金的「稳市机制」首次写入年度经济部署，政策转向常态化、制度化——这正是 stabilize 的典型语境：用制度去稳住预期。\n职场同理：项目出状况时，leader 第一句常是 stabilize the situation（先稳住局面），再谈追责；它比 fix 更强调「止跌」，与 destabilize 相对。",
+      "root": "词根 sta-(站、立，拉丁 stare，同源 stable 稳定的、station 站点) + 后缀 -bilis(能…的，拉丁) + 动词后缀 -ize(使…，希腊/拉丁 -izein) → 使能站住 → 使稳定、稳住",
+      "d": "2026-12-08"
     }
   ],
   "preview": {
-    "hook": "监管机构对隔夜[overnight|overnight]资金市场异常波动的审查今日升级为正式[probe|probe]，重点核查部分机构是否在收盘[session|session]后违规转移头寸；与此同时，多家银行正加速将清算系统[migrate|migrate]至云端，并错开高峰时段的批量处理任务，以缓解长期存在的结算[congestion|congestion]，但业内警告，若云资源[capacity|capacity]规划不足，反而可能放大风险。 在公众的[仔细审查|scrutiny]下，这项政策带来的财政负担令许多家庭感到[难以置信|stagger]。",
+    "hook": "面对[protracted|protracted]资本[outflow|outflow]压力与市场对经济[downturn|downturn]的担忧，某国央行在紧急记者会上试图[reassure|reassure]投资者，强调将[delegate|delegate]地方分行灵活运用工具以稳住流动性，并释放[upbeat|upbeat]政策信号，但多位分析师仍持[sceptical|sceptical]态度，认为单靠口头表态难以扭转信心。 央行连续出手后，市场情绪逐渐[稳定|stabilize]，投资者信心也慢慢恢复。",
     "impact": ""
   }
 }

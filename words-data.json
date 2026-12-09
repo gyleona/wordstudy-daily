@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-09",
   "quote": {
-    "en": "Delegate the routine, guard the thinking, and let steady practice compound.",
-    "zh": "把例行事务交出去，守住思考的时间，让稳定练习不断累积。"
+    "en": "Steady learners turn volatile days into quiet, compounding practice.",
+    "zh": "稳健的学习者把动荡的日子，变成安静而不断积累的练习。"
   },
   "story": {
-    "en": "Global markets face a [protracted|protracted] period of uncertainty as U.S. stocks fell sharply on December 7 and gold slipped below $3,800 ahead of the Federal Reserve's decision and U.S. CPI data. The downbeat mood was evident in New York, where all three major indexes closed significantly lower. Chinese policymakers moved to [reassure|reassure] investors, with the Politburo meeting emphasizing a \"market stabilization mechanism\" for public funds, a policy shift toward normalization and institutionalization.\n\nDespite the [downturn|downturn] concerns, some signals remain [upbeat|upbeat]. The Chinese-German Chamber of Commerce reported that more German companies plan to increase investment in China, even as the two countries held their ninth round of diplomatic and security strategy dialogue. However, analysts remain [sceptical|sceptical] about China's arms export prospects, noting limited future growth at the Zhuhai Airshow. Meanwhile, a tanker fire in the Strait of Hormuz after hitting a mine added to geopolitical tensions.\n\nIn a move to [stabilize|stabilize] regional security, China, Russia, and Mongolia will hold high-level security representative talks. Ukrainian President Zelensky said he cannot judge whether Trump is a \"friend,\" highlighting diplomatic uncertainty. As capital [outflow|outflow] pressures persist, authorities may [delegate|delegate] more responsibilities to local governments to implement targeted support measures. The coming weeks will test whether policy coordination can offset global headwinds.",
-    "cn": "本周，全球市场进入一个[旷日持久的|protracted]不确定阶段，投资者在通胀降温数据与多个主要经济体[低迷期|downturn]加深的迹象之间权衡。政策制定者试图[安抚|reassure]公众，强调金融体系仍具韧性，但分析师对形势改善的速度持[怀疑的|sceptical]态度。信号混杂令许多参与者保持谨慎，交易量趋薄，风险偏好低迷。\n\n在亚洲，多国央行和财政部门出手稳住本币与债券市场，以应对持续的外资[外流|outflow]。一些政府表示将把监管权限[授权|delegate]给专门机构，以加快危机应对，官员称此举务实。尽管承压，部分区域官员仍释放[乐观的|upbeat]基调，指出家庭储蓄较强、出口订单改善，构成谨慎乐观的理由。\n\n展望未来，经济学家警告复苏之路可能并不平坦，政策协调与投资者信心将决定当前动荡是消退还是加剧。市场将密切关注即将公布的通胀数据和央行指引，任何失误都可能加深焦虑并延长调整期。"
+    "en": "Oil markets turned [volatile|volatile] on Tuesday as Iran said three tankers struck mines and caught fire in the Strait of Hormuz, while Washington announced fresh sanctions. Treasury Secretary Bessent said Iran would lose all oil revenue by month's end, vowing to ensure it cannot sell \"a single drop\" and calling military action, blockade and economic pressure a success. The twin shocks threaten to [precipitate|precipitate] a broader energy crunch and add a [headwind|headwind] to global trade already strained by shipping risks.\n\nThe disruption comes as China's first 11 months of foreign trade showed resilience and vitality, though exporters face a volatile external environment. A single disrupted [shipment|shipment] can ripple through supply chains, and Beijing has yet to [deploy|deploy] emergency measures to secure alternative routes. In Europe, Poland's Prime Minister Tusk visited China, with Xi Jinping calling China-Europe differences \"temporary,\" signaling a possible [resurgence|resurgence] of dialogue amid trade tensions.\n\nOn the monetary side, investors watched the Fed's 2027 rate path as gold fell below $3,800, and all three major US indexes turned lower. Analysts [stipulate|stipulate] that any policy shift must be gradual to avoid panic. Labor markets remain fragile, with talk of [redundancy|redundancy] in exposed sectors growing. Markets will watch whether diplomacy can deploy de-escalation before the next shipment window closes.",
+    "cn": "霍尔木兹海峡局势骤然紧张：伊朗称三艘油轮触雷起火，美国随即宣布对伊新制裁。财长贝森特称伊朗本月底将失去所有石油收入，扬言确保其“一滴石油都卖不出去”，并称军事行动、封锁与经济施压是成功的。双重冲击令油市剧烈[波动]([波动剧烈的|volatile])，可能[骤然引发]([骤然引发|precipitate])更广泛的能源紧张，并给本已承压的全球贸易增添[逆风]([逆风|headwind])；任何一批[货物]([装运|shipment])受阻都可能波及供应链。\n\n中国前11个月外贸成绩单显示韧性强、活力足，但外部环境依然[易变](volatile)。分析人士[规定]([明确规定|stipulate])，稳外贸政策须循序渐进，避免市场恐慌；目前北京尚未[部署]([部署|deploy])应急措施以保障替代航线。欧洲方面，波兰总理图斯克访华，习近平称中欧分歧“是暂时的”，被视为对话[复兴]([复兴|resurgence])的信号，但贸易紧张仍存。\n\n货币政策方面，市场关注美联储2027年利率路径，金价跌破3800美元，美股三大指数集体转跌。就业市场依旧脆弱，受冲击行业关于[裁员]([裁员|redundancy])的讨论升温。投资者将关注外交能否在下一个[装运](shipment)窗口关闭前[有效运用](deploy)降级手段。"
   },
   "words": [
     {
@@ -26113,10 +26113,264 @@
       "t": "12月7日纽约股市三大股指显著下跌，而政治局会议深读提到公募基金的「稳市机制」首次写入年度经济部署，政策转向常态化、制度化——这正是 stabilize 的典型语境：用制度去稳住预期。\n职场同理：项目出状况时，leader 第一句常是 stabilize the situation（先稳住局面），再谈追责；它比 fix 更强调「止跌」，与 destabilize 相对。",
       "root": "词根 sta-(站、立，拉丁 stare，同源 stable 稳定的、station 站点) + 后缀 -bilis(能…的，拉丁) + 动词后缀 -ize(使…，希腊/拉丁 -izein) → 使能站住 → 使稳定、稳住",
       "d": "2026-12-08"
+    },
+    {
+      "w": "shipment",
+      "ph": "/ˈʃɪpmənt/",
+      "m": "(货物)装运；一批货物",
+      "c": "econ",
+      "pos": "n.",
+      "en": "the act of sending goods by sea, air or land; a batch of goods transported together",
+      "defs": [
+        {
+          "cn": "装运，发运",
+          "en": "the process of sending goods to a destination",
+          "pos": "n."
+        },
+        {
+          "cn": "一批货物",
+          "en": "a quantity of goods shipped together",
+          "pos": "n."
+        }
+      ],
+      "col": "delay a shipment 延误发货 · shipment tracking 货物追踪 · bulk shipment 散货装运 · receive a shipment 收到一批货",
+      "ex": "Oil shipments through the Strait of Hormuz caught fire after mines struck three tankers, Iran said.",
+      "exZh": "伊朗称三艘油轮在霍尔木兹海峡触雷起火，相关石油货运受影响。",
+      "ex2": "The warehouse confirmed the shipment would arrive before the weekend.",
+      "ex2Zh": "仓库确认这批货将在周末前到达。",
+      "t": "伊朗称三艘油轮在霍尔木兹海峡触雷起火，能源 shipment 的安全溢价立刻被市场重新定价，油价与运费同步承压。\n职场常用：chase a shipment（催货）、track a shipment（追踪货物），物流岗位几乎天天挂在嘴边。",
+      "root": "词根 ship(船、运送，古英语 scip，同源 skipper 船长) + 后缀 -ment(名词，拉丁 -mentum) → 装船运送 → 一批货运",
+      "d": "2026-12-09"
+    },
+    {
+      "w": "deploy",
+      "ph": "/dɪˈplɔɪ/",
+      "m": "部署，调配；有效运用",
+      "c": "work",
+      "pos": "v.",
+      "en": "to put resources, people or technology into position for use; to bring into effective action",
+      "defs": [
+        {
+          "cn": "部署，调配",
+          "en": "to position people or resources for action",
+          "pos": "v."
+        },
+        {
+          "cn": "有效运用",
+          "en": "to bring a skill or tool into effective use",
+          "pos": "v."
+        }
+      ],
+      "col": "deploy resources 调配资源 · deploy AI tools 部署AI工具 · deploy staff 部署人员 · deploy capital 配置资本",
+      "ex": "Firms are racing to deploy AI tools to lift output without adding headcount.",
+      "exZh": "企业竞相部署AI工具，在不增加人手的情况下提升产出。",
+      "ex2": "The manager deployed two analysts to the weekend shift.",
+      "ex2Zh": "经理调配了两名分析师到周末班次。",
+      "t": "在青年就业焦虑被“扶贫中”言论引爆舆论的当下，企业一边 deploy AI 工具压缩流程，一边面对新就业形态劳动者的权益诉求，职场天平正在移动。\n记法：deploy 比 use 更有“排兵布阵”的画面感，资源、人员、技术皆可 deploy。",
+      "root": "前缀 de-(解开、向外，拉丁 dis-，同源 detach 分离) + 词根 ploy(折叠，拉丁 plicare，同源 employ 雇用) → 把折叠的展开 → 展开部署",
+      "d": "2026-12-09"
+    },
+    {
+      "w": "volatile",
+      "ph": "/ˈvɒlətaɪl/",
+      "m": "(市场)波动剧烈的；易变的，不稳定的",
+      "c": "econ",
+      "pos": "adj.",
+      "en": "likely to change suddenly and unpredictably, especially in prices or markets; easily evaporating",
+      "defs": [
+        {
+          "cn": "(市场)波动剧烈的",
+          "en": "changing sharply and unpredictably in value",
+          "pos": "adj."
+        },
+        {
+          "cn": "易变的，不稳定的",
+          "en": "liable to sudden change in mood or state",
+          "pos": "adj."
+        },
+        {
+          "cn": "易挥发的",
+          "en": "evaporating easily, in chemistry",
+          "pos": "adj."
+        }
+      ],
+      "col": "volatile markets 动荡的市场 · volatile prices 剧烈波动的价格 · highly volatile 高度不稳定 · volatile mood 反复无常的情绪",
+      "ex": "US stocks turned lower across all three major indexes, capping a volatile trading session.",
+      "exZh": "美股三大指数集体转跌，为动荡的交易时段画上句号。",
+      "ex2": "He has a volatile temper that worries his colleagues.",
+      "ex2Zh": "他脾气反复无常，令同事担忧。",
+      "t": "美股三大指数集体转跌，叠加金价跌破3800美元，volatile 成为今日盘面最贴切的形容词，避险与逐险资金来回拉锯。\n化学语境里 volatile 指“易挥发”，财经语境则指“波动大”，同一词根 volare（飞）——价格像挥发物一样飘忽。",
+      "root": "词根 vol(飞，拉丁 volare，同源 volley 齐射、volatile 本义飞散) + 后缀 -atile(易于…的) → 易飞散的 → 易挥发 → 波动剧烈",
+      "d": "2026-12-09"
+    },
+    {
+      "w": "precipitate",
+      "ph": "/prɪˈsɪpɪteɪt/",
+      "m": "(使)骤然引发；加速恶化",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to cause something to happen suddenly or sooner; in markets, to trigger a sharp decline or crisis",
+      "defs": [
+        {
+          "cn": "(使)骤然引发",
+          "en": "to make something happen suddenly or unexpectedly",
+          "pos": "v."
+        },
+        {
+          "cn": "使加速恶化",
+          "en": "to make a bad situation develop faster",
+          "pos": "v."
+        },
+        {
+          "cn": "沉淀物",
+          "en": "a solid substance that settles out of a liquid",
+          "pos": "n."
+        }
+      ],
+      "col": "precipitate a crisis 引发危机 · precipitate a sell-off 触发抛售 · precipitate action 仓促行动 · precipitate a decline 加速下滑",
+      "ex": "Gold slid below $3,800 as traders feared a hawkish Fed path could precipitate a fresh sell-off across risk assets.",
+      "exZh": "交易员担心美联储的鹰派路径会引发风险资产的新一轮抛售，金价跌破3800美元。",
+      "ex2": "A single weak export report can precipitate a currency slide if confidence is already thin.",
+      "ex2Zh": "若信心本就脆弱，一份疲弱的出口报告就可能引发货币下滑。",
+      "t": "今日金价跌破3,800美元，市场紧盯美联储2027年利率路径；若政策信号偏鹰，可能 precipitate 新一轮抛售。\n职场里说 don't precipitate a decision（别仓促拍板），提醒你：先看数据再动手，比事后补救便宜得多。",
+      "root": "前缀 pre-(在前，拉丁 prae，同源 predict 预测) + 词根 cipit(=cap 头，拉丁 caput，同源 capital 资本) + 后缀 -ate(动词，拉丁) → 把头朝前栽下去 → 骤然引发、加速坠落",
+      "d": "2026-12-09"
+    },
+    {
+      "w": "headwind",
+      "ph": "/ˈhedwɪnd/",
+      "m": "(经济)逆风；不利因素",
+      "c": "econ",
+      "pos": "n.",
+      "en": "a factor that slows progress; in business and markets, an obstacle that makes growth harder",
+      "defs": [
+        {
+          "cn": "(经济)逆风",
+          "en": "an economic factor that slows growth or momentum",
+          "pos": "n."
+        },
+        {
+          "cn": "不利因素",
+          "en": "any condition that makes progress more difficult",
+          "pos": "n."
+        },
+        {
+          "cn": "顶风",
+          "en": "a wind blowing directly against a moving object",
+          "pos": "n."
+        }
+      ],
+      "col": "face headwinds 遭遇逆风 · economic headwinds 经济逆风 · strong headwinds 强劲阻力 · headwinds for growth 增长阻力",
+      "ex": "Exporters face fresh headwinds as overseas demand cools and shipping costs climb.",
+      "exZh": "随着海外需求降温和运费攀升，出口商面临新的逆风。",
+      "ex2": "The company's profit warning pointed to regulatory headwinds in its largest market.",
+      "ex2Zh": "该公司的盈利预警指向其最大市场面临的监管逆风。",
+      "t": "前11个月中国外贸成绩单被概括为“韧性强、活力足”，但企业普遍承认外需与运费仍是 headwind。\n和 tailwind（顺风）成对记：顺风时人人都是好船长，逆风才见真功夫。",
+      "root": "head(头、前端，古英语 heafod，同源 header 报头) + wind(风，古英语 wind，同源 windy 多风的) → 迎面吹来的风 → 阻碍前进的逆风、不利因素",
+      "d": "2026-12-09"
+    },
+    {
+      "w": "stipulate",
+      "ph": "/ˈstɪpjuleɪt/",
+      "m": "(合同/政策)明确规定",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to state clearly and firmly as a requirement, especially in a contract, law or agreement",
+      "defs": [
+        {
+          "cn": "明确规定",
+          "en": "to specify something as a firm condition or requirement",
+          "pos": "v."
+        },
+        {
+          "cn": "(合同)约定",
+          "en": "to set terms in a formal agreement",
+          "pos": "v."
+        },
+        {
+          "cn": "作为条件提出",
+          "en": "to demand something as part of a deal",
+          "pos": "v."
+        }
+      ],
+      "col": "stipulate that 规定…… · as stipulated 按规定 · stipulate terms 约定条款 · clearly stipulate 明确规定",
+      "ex": "The trade deal stipulates that tariff cuts begin only after inspections are completed.",
+      "exZh": "该贸易协议规定，只有在检查完成后才开始削减关税。",
+      "ex2": "Her contract stipulates a three-month notice period before resignation.",
+      "ex2Zh": "她的合同规定辞职前需提前三个月通知。",
+      "t": "波兰总理图斯克访华，习近平称中欧分歧“是暂时的”；若后续协议 stipulate 具体市场准入条件，企业才好排产。\n职场用法：offer 里 stipulate 薪资与试用期，签字前务必逐条核对。",
+      "root": "词根 stip(压紧、订约，拉丁 stipulari，同源 stipulation 条款) + 后缀 -ate(动词，拉丁) → 把条件钉死 → 明确规定、约定",
+      "d": "2026-12-09"
+    },
+    {
+      "w": "redundancy",
+      "ph": "/rɪˈdʌndənsi/",
+      "m": "裁员；冗余；多余之物",
+      "c": "work",
+      "pos": "n.",
+      "en": "the state of losing a job because it is no longer needed; also, something extra and unnecessary",
+      "defs": [
+        {
+          "cn": "裁员",
+          "en": "job loss because a role is no longer required",
+          "pos": "n."
+        },
+        {
+          "cn": "冗余",
+          "en": "the quality of being more than needed",
+          "pos": "n."
+        },
+        {
+          "cn": "多余之物",
+          "en": "something kept as a spare or extra copy",
+          "pos": "n."
+        }
+      ],
+      "col": "voluntary redundancy 自愿离职 · redundancy pay 遣散费 · avoid redundancy 避免重复冗余 · redundancy round 裁员轮次",
+      "ex": "The bank confirmed a redundancy round affecting back-office staff as it merges two divisions.",
+      "exZh": "该银行确认将进行一轮裁员，影响后台员工，同时合并两个部门。",
+      "ex2": "Editors cut redundancy from the report so every sentence carried weight.",
+      "ex2Zh": "编辑删去报告中的冗余，让每句话都有分量。",
+      "t": "新就业形态劳动者歌手大赛刚落幕，“扶贫中”失言事件又引爆青年就业焦虑；企业一边谈 efficiency，一边推进 redundancy。\n英式英语里 be made redundant 就是“被裁”，比 fired 更中性，也更常见于正式文件。",
+      "root": "前缀 red-(=re 回、再，拉丁 re，同源 return 返回) + 词根 und(=und 波浪涌来，拉丁 unda，同源 inundate 淹没) + 后缀 -ancy(名词，拉丁) → 多得溢出 → 冗余、人员过剩→裁员",
+      "d": "2026-12-09"
+    },
+    {
+      "w": "resurgence",
+      "ph": "/rɪˈsɜːdʒəns/",
+      "m": "复兴；再度兴起",
+      "c": "econ",
+      "pos": "n.",
+      "en": "the return of something that had declined, such as demand, growth or popularity",
+      "defs": [
+        {
+          "cn": "复兴",
+          "en": "the return of strength, activity or popularity after a decline",
+          "pos": "n."
+        },
+        {
+          "cn": "再度兴起",
+          "en": "a new rise of something previously fading",
+          "pos": "n."
+        },
+        {
+          "cn": "(疫病)复燃",
+          "en": "the renewed spread of a disease after a lull",
+          "pos": "n."
+        }
+      ],
+      "col": "economic resurgence 经济复兴 · a resurgence of demand 需求回升 · market resurgence 市场回暖 · resurgence in exports 出口复苏",
+      "ex": "Analysts pointed to a resurgence in exports as the brightest line in the first eleven months.",
+      "exZh": "分析师指出，出口回升是前11个月数据中最亮眼的一笔。",
+      "ex2": "The city's winter sports calendar has sparked a resurgence in hotel bookings.",
+      "ex2Zh": "该市冬季赛事日程带动酒店预订量回升。",
+      "t": "前11个月外贸“韧性强、活力足”，被解读为出口的 resurgence；与此同时哈尔滨180多项赛事排到明年3月，冰雪经济同样回暖。\n和 recovery 比，resurgence 更强调“重新涌起”的势头感，常配 demand、exports、interest。",
+      "root": "前缀 re-(再、回，拉丁 re，同源 return 返回) + 词根 surg(升起，拉丁 surgere，同源 surge 激增) + 后缀 -ence(名词，拉丁) → 再次升起 → 复兴、再度兴起",
+      "d": "2026-12-09"
     }
   ],
   "preview": {
-    "hook": "面对[protracted|protracted]资本[outflow|outflow]压力与市场对经济[downturn|downturn]的担忧，某国央行在紧急记者会上试图[reassure|reassure]投资者，强调将[delegate|delegate]地方分行灵活运用工具以稳住流动性，并释放[upbeat|upbeat]政策信号，但多位分析师仍持[sceptical|sceptical]态度，认为单靠口头表态难以扭转信心。 央行连续出手后，市场情绪逐渐[稳定|stabilize]，投资者信心也慢慢恢复。",
+    "hook": "全球航运与科技产业链同时拉响警报：最新一期[shipment|shipment]数据显示，主要港口集装箱吞吐量环比骤降，多家跨国企业被迫重新[deploy|deploy]其供应链网络，而本就[volatile|volatile]能源与运费市场再度承压，市场担忧这一连锁反应将[precipitate|precipitate]新一轮成本冲击；与此同时，欧美制造业PMI持续走弱，叠加融资成本高企这一[headwind|headwind]，多家行业巨头在最新财报中[stipulate|stipulate]了更为保守的资本开支上限，并宣布启动涉及数千人的[redundancy|redundancy]计划以压缩[redundancy|redundancy]开支，但人工智能与绿色能源板块的[resurgence|resurgence]又为疲软的投资情绪注入一丝暖意，令投资者在衰退阴影与新增长极之间反复权衡。",
     "impact": ""
   }
 }

@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-10",
   "quote": {
-    "en": "Steady learners turn volatile days into quiet, compounding practice.",
-    "zh": "稳健的学习者把动荡的日子，变成安静而不断积累的练习。"
+    "en": "Steady learners turn noisy headlines into quiet, compounding practice.",
+    "zh": "稳健的学习者把喧嚣的头条，化为安静而持续累积的练习。"
   },
   "story": {
-    "en": "Oil markets turned [volatile|volatile] on Tuesday as Iran said three tankers struck mines and caught fire in the Strait of Hormuz, while Washington announced fresh sanctions. Treasury Secretary Bessent said Iran would lose all oil revenue by month's end, vowing to ensure it cannot sell \"a single drop\" and calling military action, blockade and economic pressure a success. The twin shocks threaten to [precipitate|precipitate] a broader energy crunch and add a [headwind|headwind] to global trade already strained by shipping risks.\n\nThe disruption comes as China's first 11 months of foreign trade showed resilience and vitality, though exporters face a volatile external environment. A single disrupted [shipment|shipment] can ripple through supply chains, and Beijing has yet to [deploy|deploy] emergency measures to secure alternative routes. In Europe, Poland's Prime Minister Tusk visited China, with Xi Jinping calling China-Europe differences \"temporary,\" signaling a possible [resurgence|resurgence] of dialogue amid trade tensions.\n\nOn the monetary side, investors watched the Fed's 2027 rate path as gold fell below $3,800, and all three major US indexes turned lower. Analysts [stipulate|stipulate] that any policy shift must be gradual to avoid panic. Labor markets remain fragile, with talk of [redundancy|redundancy] in exposed sectors growing. Markets will watch whether diplomacy can deploy de-escalation before the next shipment window closes.",
-    "cn": "霍尔木兹海峡局势骤然紧张：伊朗称三艘油轮触雷起火，美国随即宣布对伊新制裁。财长贝森特称伊朗本月底将失去所有石油收入，扬言确保其“一滴石油都卖不出去”，并称军事行动、封锁与经济施压是成功的。双重冲击令油市剧烈[波动]([波动剧烈的|volatile])，可能[骤然引发]([骤然引发|precipitate])更广泛的能源紧张，并给本已承压的全球贸易增添[逆风]([逆风|headwind])；任何一批[货物]([装运|shipment])受阻都可能波及供应链。\n\n中国前11个月外贸成绩单显示韧性强、活力足，但外部环境依然[易变](volatile)。分析人士[规定]([明确规定|stipulate])，稳外贸政策须循序渐进，避免市场恐慌；目前北京尚未[部署]([部署|deploy])应急措施以保障替代航线。欧洲方面，波兰总理图斯克访华，习近平称中欧分歧“是暂时的”，被视为对话[复兴]([复兴|resurgence])的信号，但贸易紧张仍存。\n\n货币政策方面，市场关注美联储2027年利率路径，金价跌破3800美元，美股三大指数集体转跌。就业市场依旧脆弱，受冲击行业关于[裁员]([裁员|redundancy])的讨论升温。投资者将关注外交能否在下一个[装运](shipment)窗口关闭前[有效运用](deploy)降级手段。"
+    "en": "The Federal Reserve delivered a quarter-point rate [hike|hike] on Wednesday, a move that drew immediate [dissent|dissent] from President Trump, who lashed out at the central bank's policy and called for lower rates, according to Sohu and Eastmoney dispatches. Fed Chair Kevin Warsh said US inflation is too high but the economy remains strong, SWI swissinfo.ch reported.\n\nOn the fiscal side, economist Li Xunlei proposed allocating 600 billion yuan in fiscal funds for consumer [voucher|voucher] distribution to benefit more low- and middle-income households, First Financial reported. The proposal points to fresh [stimulus|stimulus] aimed at household demand. Separately, the Israeli Integrity Party and a Jewish religious party signed a coalition agreement, Xinhua said, while a Japanese reporter's detention in a spying case was extended to next March, Sohu reported.\n\nDiplomatically, President Xi Jinping sent a congratulatory message to Neves on his re-election as Cape Verde's president, People's Daily reported, underscoring China's [multilateral|multilateral] outreach. Corporate [headcount|headcount] decisions and market [turbulence|turbulence] remain in focus as investors weigh the Fed's path. On Thursday, a senior official is set to [preside|preside] over a briefing on the policy outlook, with consumer-voucher details and rate guidance likely to dominate questions.",
+    "cn": "本周全球市场再度陷入[动荡|turbulence]，投资者一边评估主要央行可能再次[加息|hike]的前景，一边消化增长动能走弱的迹象。多国利率决策者释放谨慎信号，政策委员会内部就借贷成本上升速度出现明显[异议|dissent]。\n\n关于应保留多少刺激措施的争论正在升温。各国财长在多边论坛上预计将讨论协调支持家庭，包括以定向消费券提振消费。[主持|preside]会谈的官员面临平衡财政纪律与帮扶脆弱群体的压力，而企业[员工人数|headcount]计划也因招聘收缩而受到关注。\n\n展望未来，市场焦点转向即将公布的通胀与就业数据。决策者需判断下一步是暂停还是继续加息，以及支持措施能否在不扰乱需求的情况下逐步退出。在情绪脆弱之际，主持相关进程者的清晰沟通对稳定市场至关重要。"
   },
   "words": [
     {
@@ -26367,10 +26367,274 @@
       "t": "前11个月外贸“韧性强、活力足”，被解读为出口的 resurgence；与此同时哈尔滨180多项赛事排到明年3月，冰雪经济同样回暖。\n和 recovery 比，resurgence 更强调“重新涌起”的势头感，常配 demand、exports、interest。",
       "root": "前缀 re-(再、回，拉丁 re，同源 return 返回) + 词根 surg(升起，拉丁 surgere，同源 surge 激增) + 后缀 -ence(名词，拉丁) → 再次升起 → 复兴、再度兴起",
       "d": "2026-12-09"
+    },
+    {
+      "w": "hike",
+      "ph": "/haɪk/",
+      "m": "(央行)加息；上调(利率)",
+      "c": "econ",
+      "pos": "v./n.",
+      "en": "to raise interest rates, esp. by a central bank; a sharp increase in prices or rates",
+      "defs": [
+        {
+          "cn": "(央行)加息",
+          "en": "to raise official interest rates",
+          "pos": "v."
+        },
+        {
+          "cn": "(价格)大幅上调",
+          "en": "a sharp increase in prices or rates",
+          "pos": "n."
+        },
+        {
+          "cn": "徒步远足",
+          "en": "a long walk in the countryside",
+          "pos": "n."
+        }
+      ],
+      "col": "rate hike 加息 · hike rates by 25 basis points 加息25个基点 · price hike 涨价 · wage hike 加薪",
+      "ex": "The Federal Reserve decided to hike rates by a quarter point despite political pressure.",
+      "exZh": "尽管面临政治压力，美联储仍决定加息25个基点。",
+      "ex2": "A sudden hike in fuel prices squeezed delivery firms' margins.",
+      "ex2Zh": "燃油价格突然大幅上涨挤压了快递公司的利润。",
+      "t": "今日头条：联准会宣布升息1码（即加息25个基点），理事华许称美国通膨过高但经济强劲；特朗普随即公开抨击该决定、呼吁降息。一个 hike 就把货币政策与政治博弈绑在了一起。\n职场对照：公司宣布加薪是 wage hike，房东涨租是 rent hike，记住 hike 的核心是『向上抬一档』，与 cut 相对。",
+      "root": "源自古英语 hician(意为『猛地拉起、抬高』)，与 hitch 同源，本义是『用力向上拽』→ 引申为价格、利率被『猛地抬上去』→ 加息、涨价；徒步义则来自『抬腿前行』的画面。",
+      "d": "2026-12-10"
+    },
+    {
+      "w": "dissent",
+      "ph": "/dɪˈsent/",
+      "m": "(公开)异议；持不同意见",
+      "c": "politics",
+      "pos": "n./v.",
+      "en": "strong disagreement with an official decision or opinion, often expressed publicly",
+      "defs": [
+        {
+          "cn": "(公开)异议",
+          "en": "public disagreement with an official decision",
+          "pos": "n."
+        },
+        {
+          "cn": "持不同意见",
+          "en": "to disagree with a prevailing opinion",
+          "pos": "v."
+        },
+        {
+          "cn": "异议声",
+          "en": "voices of protest within a group",
+          "pos": "n."
+        }
+      ],
+      "col": "voice dissent 表达异议 · internal dissent 内部异议 · dissent from the decision 对决定持异议 · a chorus of dissent 一片反对声",
+      "ex": "The rate hike drew rare public dissent from a top official who wanted to wait.",
+      "exZh": "这次加息招致一位希望观望的高层官员罕见的公开异议。",
+      "ex2": "Dissent within the board delayed the restructuring plan for weeks.",
+      "ex2Zh": "董事会的内部异议使重组计划拖延了数周。",
+      "t": "美联储加息25个基点后，特朗普公开表达极为不满并抨击其政策、呼吁降息，这类来自政治高层的 dissent 让央行独立性再成焦点。\n职场记忆：会上没人说话不等于没有 dissent，真正健康的团队允许有人 dissent from the consensus（对共识提出异议），比事后抱怨有用得多。",
+      "root": "前缀 dis-(分开、相反，拉丁，同源 disagree/dispute) + 词根 sent(=sentire 感觉、认为，拉丁，同源 sense/sentiment) → 感觉不同 → 意见相左、公开异议。",
+      "d": "2026-12-10"
+    },
+    {
+      "w": "stimulus",
+      "ph": "/ˈstɪmjələs/",
+      "m": "刺激(措施)；促进因素",
+      "c": "econ",
+      "pos": "n.",
+      "en": "government action or spending designed to boost economic activity; something that prompts a response",
+      "defs": [
+        {
+          "cn": "刺激(措施)",
+          "en": "policy or spending meant to boost the economy",
+          "pos": "n."
+        },
+        {
+          "cn": "促进因素",
+          "en": "something that encourages activity or growth",
+          "pos": "n."
+        },
+        {
+          "cn": "(生理)刺激物",
+          "en": "something that causes a physical response",
+          "pos": "n."
+        }
+      ],
+      "col": "fiscal stimulus 财政刺激 · stimulus package 刺激方案 · consumer stimulus 消费刺激 · provide stimulus 提供刺激",
+      "ex": "Economists proposed a 600 billion yuan stimulus funded by consumer vouchers.",
+      "exZh": "经济学家建议安排6000亿元财政资金，以消费券形式发放刺激。",
+      "ex2": "Lower borrowing costs acted as a stimulus for small manufacturers.",
+      "ex2Zh": "更低的借贷成本对小型制造商起到了刺激作用。",
+      "t": "第一财经报道，李迅雷建议安排6000亿元财政资金发放消费券，惠及更多中低收入者——这正是典型的 consumer stimulus 思路，用财政资金撬动消费。\n记忆点：stimulus 是『推一把』，stimulate 是动词；财政刺激叫 fiscal stimulus，与货币宽松互为搭档。",
+      "root": "拉丁词根 stimul(刺、扎，同源 stimulate/stimulant) + 名词后缀 -us → 用尖物去戳 → 激起反应 → 刺激措施、促进因素。",
+      "d": "2026-12-10"
+    },
+    {
+      "w": "voucher",
+      "ph": "/ˈvaʊtʃə(r)/",
+      "m": "代金券；消费券；凭证",
+      "c": "econ",
+      "pos": "n.",
+      "en": "a printed or digital coupon that can be exchanged for goods or a discount; a document proving payment",
+      "defs": [
+        {
+          "cn": "代金券；消费券",
+          "en": "a coupon exchangeable for goods or a discount",
+          "pos": "n."
+        },
+        {
+          "cn": "凭证；收据",
+          "en": "a document proving a payment or entitlement",
+          "pos": "n."
+        },
+        {
+          "cn": "(为某人)担保",
+          "en": "to vouch for someone in writing",
+          "pos": "v."
+        }
+      ],
+      "col": "consumer voucher 消费券 · gift voucher 礼品券 · voucher scheme 消费券计划 · redeem a voucher 核销消费券",
+      "ex": "The proposal would hand consumer vouchers to low- and middle-income households.",
+      "exZh": "该建议将向中低收入家庭发放消费券。",
+      "ex2": "Hotels issued vouchers to guests whose bookings were cancelled.",
+      "ex2Zh": "酒店向预订被取消的客人发放了代金券。",
+      "t": "李迅雷建议用6000亿元财政资金发放消费券，惠及更多中低收入者，voucher 由此成为今日财经高频词——它比直接发现金更易定向拉动消费。\n生活联想：voucher 和 coupon 近义，但 voucher 更像『有面值的凭证』，公司发的餐补券、机票抵用券都可叫 voucher。",
+      "root": "源自古法语 vocher(=to call、summon，拉丁 vocare 呼叫，同源 vocal/vocation) + 后缀 -er → 『被召唤来作证的东西』→ 证明文件 → 凭证、代金券。",
+      "d": "2026-12-10"
+    },
+    {
+      "w": "preside",
+      "ph": "/prɪˈzaɪd/",
+      "m": "主持；担任(会议/机构)主席",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to be in charge of a meeting, ceremony or organization; to hold the leading position",
+      "defs": [
+        {
+          "cn": "主持(会议)",
+          "en": "to be in charge of a meeting or ceremony",
+          "pos": "v."
+        },
+        {
+          "cn": "担任主席",
+          "en": "to hold the leading position of a body",
+          "pos": "v."
+        },
+        {
+          "cn": "掌管；主导",
+          "en": "to dominate or oversee an activity",
+          "pos": "v."
+        }
+      ],
+      "col": "preside over a meeting 主持会议 · preside over the board 担任董事会主席 · presiding judge 审判长 · preside at a ceremony 主持仪式",
+      "ex": "The new coalition agreement decides who will preside over key economic ministries.",
+      "exZh": "新的联合执政协议决定了谁将执掌关键经济部门。",
+      "ex2": "She presided over the quarterly review with calm authority.",
+      "ex2Zh": "她以沉稳的权威主持了季度评审会。",
+      "t": "以色列正直党与犹太宗教政党签署联合执政协议，谁将 preside over 财政与经济部门，直接牵动市场对该国政策走向的预期。\n职场延伸：preside over a meeting 比 run a meeting 更正式；注意介词搭配是 preside over，而非 preside a meeting。",
+      "root": "前缀 pre-(在前，拉丁，同源 predict/preface) + 词根 sid(=sedere 坐，拉丁，同源 session/reside) → 坐在最前面 → 主持会议、担任主席。",
+      "d": "2026-12-10"
+    },
+    {
+      "w": "multilateral",
+      "ph": "/ˌmʌltiˈlætərəl/",
+      "m": "多边的；多方参与的",
+      "c": "politics",
+      "pos": "adj.",
+      "en": "involving three or more countries or parties, esp. in trade and diplomacy",
+      "defs": [
+        {
+          "cn": "多边的",
+          "en": "involving several countries or parties",
+          "pos": "adj."
+        },
+        {
+          "cn": "多方参与的",
+          "en": "involving more than two sides in talks",
+          "pos": "adj."
+        },
+        {
+          "cn": "多边主义的",
+          "en": "supporting rules-based cooperation among nations",
+          "pos": "adj."
+        }
+      ],
+      "col": "multilateral talks 多边谈判 · multilateral trade system 多边贸易体系 · multilateral lender 多边贷款机构 · multilateral cooperation 多边合作",
+      "ex": "Analysts expect more multilateral trade talks once the new cabinet takes office.",
+      "exZh": "分析人士预计新内阁就职后将出现更多多边贸易谈判。",
+      "ex2": "The fund works with multilateral lenders on cross-border infrastructure.",
+      "ex2Zh": "该基金与多边贷款机构合作开展跨境基建。",
+      "t": "日本安保战略草案围绕『无核三原则』表述写明例外情况，这类安全议题往往牵动多边外交与经贸关系，multilateral 框架下的磋商随之升温。\n对比记忆：multilateral 多边 ↔ bilateral 双边 ↔ unilateral 单边，三者常一起出现在贸易新闻里。",
+      "root": "前缀 multi-(多，拉丁，同源 multiple/multitude) + 词根 later(边、侧，拉丁 latus，同源 lateral) + 形容词后缀 -al → 有很多边的 → 多边的、多方参与的。",
+      "d": "2026-12-10"
+    },
+    {
+      "w": "headcount",
+      "ph": "/ˈhedkaʊnt/",
+      "m": "员工人数；人员编制",
+      "c": "work",
+      "pos": "n.",
+      "en": "the total number of employees in an organization; the act of counting people",
+      "defs": [
+        {
+          "cn": "员工人数",
+          "en": "the total number of people employed",
+          "pos": "n."
+        },
+        {
+          "cn": "人员编制",
+          "en": "the approved staffing level of a team",
+          "pos": "n."
+        },
+        {
+          "cn": "清点人数",
+          "en": "the act of counting people present",
+          "pos": "n."
+        }
+      ],
+      "col": "freeze headcount 冻结招聘 · headcount budget 人员编制预算 · reduce headcount 缩减人员 · headcount approval 增员审批",
+      "ex": "Managers were told to hold headcount flat while consumer demand stays weak.",
+      "exZh": "管理层被告知在消费需求疲软期间保持员工人数不变。",
+      "ex2": "Every new headcount now needs sign-off from two directors.",
+      "ex2Zh": "如今每个新增编制都需要两位总监签字批准。",
+      "t": "消费券建议背后是内需偏弱的现实，不少企业同步收紧招聘：headcount 冻结、增员需层层审批，成为今年职场的关键词。\n记忆点：headcount 字面是『数人头』，HR 说 open headcount 指『开放招聘名额』，close headcount 则是『关闭编制』。",
+      "root": "head(头，古英语，同源 header/heading) + count(计数，古法语 conter，同源 account/counter) → 数人头 → 员工总数、人员编制。",
+      "d": "2026-12-10"
+    },
+    {
+      "w": "turbulence",
+      "ph": "/ˈtɜːbjələns/",
+      "m": "动荡；气流颠簸",
+      "c": "econ",
+      "pos": "n.",
+      "en": "a state of confusion or instability; also rough, uneven air movement",
+      "defs": [
+        {
+          "cn": "动荡；不稳定",
+          "en": "a period of confusion or instability in markets",
+          "pos": "n."
+        },
+        {
+          "cn": "气流颠簸",
+          "en": "irregular air currents that shake an aircraft",
+          "pos": "n."
+        },
+        {
+          "cn": "混乱局面",
+          "en": "a chaotic or disorderly situation",
+          "pos": "n."
+        }
+      ],
+      "col": "market turbulence 市场动荡 · political turbulence 政治动荡 · experience turbulence 遭遇颠簸 · currency turbulence 汇率动荡",
+      "ex": "After the Fed's quarter-point hike and Trump's sharp criticism, currency markets braced for fresh turbulence.",
+      "exZh": "在美联储加息25个基点、特朗普猛烈抨击之后，汇市准备迎接新的动荡。",
+      "ex2": "Passengers were told to fasten their seatbelts as the plane hit turbulence over the mountains.",
+      "ex2Zh": "飞机在山地上空遭遇气流颠簸，乘客被要求系好安全带。",
+      "t": "今日宏观：美联储加息25个基点、特朗普极为不满并呼吁降息，政策预期与政治喊话互相拉扯，市场 turbulence 随之放大；日本安保战略“无核三原则”表述草案写明例外情况，也让地区风险溢价多了变数。\n生活画面：坐飞机遇 turbulence 要系安全带，市场遇 turbulence 则要留现金——同一个词，两种“颠”。",
+      "root": "拉丁 turba(骚动、人群，同源 disturb 打扰、turbid 浑浊) + -ulence(名词后缀，表状态) → 搅动不安的状态 → 动荡；气流上的“颠簸”是同一画面。",
+      "d": "2026-12-10"
     }
   ],
   "preview": {
-    "hook": "全球航运与科技产业链同时拉响警报：最新一期[shipment|shipment]数据显示，主要港口集装箱吞吐量环比骤降，多家跨国企业被迫重新[deploy|deploy]其供应链网络，而本就[volatile|volatile]能源与运费市场再度承压，市场担忧这一连锁反应将[precipitate|precipitate]新一轮成本冲击；与此同时，欧美制造业PMI持续走弱，叠加融资成本高企这一[headwind|headwind]，多家行业巨头在最新财报中[stipulate|stipulate]了更为保守的资本开支上限，并宣布启动涉及数千人的[redundancy|redundancy]计划以压缩[redundancy|redundancy]开支，但人工智能与绿色能源板块的[resurgence|resurgence]又为疲软的投资情绪注入一丝暖意，令投资者在衰退阴影与新增长极之间反复权衡。",
+    "hook": "央行今日意外宣布再度[hike|hike]，将政策利率上调25个基点，决议声明罕见记录到两位委员的公开[dissent|dissent]，凸显内部对通胀路径判断分歧；与此同时，财政部宣布新一轮刺激方案，拟向中低收入家庭发放定向消费券，并承诺在多边框架下与主要经济体协调宏观政策；央行行长在会后[preside|preside]的新闻发布会上强调，将密切监测就业市场[headcount|headcount]变化，以评估紧缩对实体经济的滞后冲击，而近期全球市场的剧烈[turbulence|turbulence]也为政策前景增添不确定性。 为应对经济下行，政府推出[刺激措施|stimulus]并向低收入家庭发放[代金券|voucher]，同时积极推动[多边的|multilateral]贸易合作以稳定市场信心。",
     "impact": ""
   }
 }

@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-10",
+  "updated_on": "2026-12-11",
   "quote": {
-    "en": "Steady learners turn noisy headlines into quiet, compounding practice.",
-    "zh": "稳健的学习者把喧嚣的头条，化为安静而持续累积的练习。"
+    "en": "Steady hands read the storm before it breaks, then act with quiet resolve.",
+    "zh": "沉稳的人在风暴来临前读懂它，然后从容行动。"
   },
   "story": {
-    "en": "The Federal Reserve delivered a quarter-point rate [hike|hike] on Wednesday, a move that drew immediate [dissent|dissent] from President Trump, who lashed out at the central bank's policy and called for lower rates, according to Sohu and Eastmoney dispatches. Fed Chair Kevin Warsh said US inflation is too high but the economy remains strong, SWI swissinfo.ch reported.\n\nOn the fiscal side, economist Li Xunlei proposed allocating 600 billion yuan in fiscal funds for consumer [voucher|voucher] distribution to benefit more low- and middle-income households, First Financial reported. The proposal points to fresh [stimulus|stimulus] aimed at household demand. Separately, the Israeli Integrity Party and a Jewish religious party signed a coalition agreement, Xinhua said, while a Japanese reporter's detention in a spying case was extended to next March, Sohu reported.\n\nDiplomatically, President Xi Jinping sent a congratulatory message to Neves on his re-election as Cape Verde's president, People's Daily reported, underscoring China's [multilateral|multilateral] outreach. Corporate [headcount|headcount] decisions and market [turbulence|turbulence] remain in focus as investors weigh the Fed's path. On Thursday, a senior official is set to [preside|preside] over a briefing on the policy outlook, with consumer-voucher details and rate guidance likely to dominate questions.",
-    "cn": "本周全球市场再度陷入[动荡|turbulence]，投资者一边评估主要央行可能再次[加息|hike]的前景，一边消化增长动能走弱的迹象。多国利率决策者释放谨慎信号，政策委员会内部就借贷成本上升速度出现明显[异议|dissent]。\n\n关于应保留多少刺激措施的争论正在升温。各国财长在多边论坛上预计将讨论协调支持家庭，包括以定向消费券提振消费。[主持|preside]会谈的官员面临平衡财政纪律与帮扶脆弱群体的压力，而企业[员工人数|headcount]计划也因招聘收缩而受到关注。\n\n展望未来，市场焦点转向即将公布的通胀与就业数据。决策者需判断下一步是暂停还是继续加息，以及支持措施能否在不扰乱需求的情况下逐步退出。在情绪脆弱之际，主持相关进程者的清晰沟通对稳定市场至关重要。"
+    "en": "U.S. stocks suffered a broad [selloff|selloff] on Thursday, with all three major indexes plunging about 3%, as technology shares came under heavy pressure and Nvidia slid toward its lowest level of the year. The decline highlighted how quickly sentiment can turn when trade tensions and policy uncertainty dominate headlines.\n\nThe selloff came as Beijing pushed back against Washington's move to include negative China-related bills in the fiscal 2027 National Defense Authorization Act, a reminder that [protectionism|protectionism] and [sanction|sanction] risks remain live. Against that backdrop, supply-chain strategies such as [reshoring|reshoring] and efforts to [upskill|upskill] workers are gaining attention, while governments review [procurement|procurement] rules for critical technologies. The [semiconductor|semiconductor] sector remains a key focus, given its central role in the broader tech [plunge|plunge].\n\nMeanwhile, China's central economic work conference set the tone for 2027, and the country's airshow showcased advances in self-reliance. Investors will watch whether policy signals can steady markets after the sharp selloff, with trade rhetoric and tech earnings likely to drive the next move.",
+    "cn": "周四美股遭遇广泛[抛售|selloff]，三大指数均大跌约3%，科技股承压，英伟达逼近年内低点。此轮下跌凸显市场情绪在贸易紧张和政策不确定性主导下迅速逆转。\n\n在北京方面，商务部就美国会将涉华消极法案纳入《2027财年国防授权法案》审议文本作出回应，提醒人们[贸易保护主义|protectionism]与[制裁|sanction]风险依然存在。在此背景下，制造业[回流本国|reshoring]和[提升技能|upskill]等供应链策略受到关注，各国也在审视关键技术的[采购|procurement]规则。[半导体|semiconductor]行业仍是焦点，因其在科技股[暴跌|plunge]中扮演核心角色。\n\n与此同时，中央经济工作会议为2027年经济工作定调，中国航展则展示了科技自立自强的进展。投资者将关注政策信号能否在剧烈抛售后稳住市场，贸易言论和科技企业业绩可能主导下一步走势。"
   },
   "words": [
     {
@@ -26631,10 +26631,274 @@
       "t": "今日宏观：美联储加息25个基点、特朗普极为不满并呼吁降息，政策预期与政治喊话互相拉扯，市场 turbulence 随之放大；日本安保战略“无核三原则”表述草案写明例外情况，也让地区风险溢价多了变数。\n生活画面：坐飞机遇 turbulence 要系安全带，市场遇 turbulence 则要留现金——同一个词，两种“颠”。",
       "root": "拉丁 turba(骚动、人群，同源 disturb 打扰、turbid 浑浊) + -ulence(名词后缀，表状态) → 搅动不安的状态 → 动荡；气流上的“颠簸”是同一画面。",
       "d": "2026-12-10"
+    },
+    {
+      "w": "selloff",
+      "ph": "/ˈselˌɔːf/",
+      "m": "(股价)抛售；大跌",
+      "c": "econ",
+      "pos": "n.",
+      "en": "a rapid, widespread sale of shares or assets that drives prices sharply lower",
+      "defs": [
+        {
+          "cn": "(股价)抛售",
+          "en": "a heavy wave of selling that pushes prices down",
+          "pos": "n."
+        },
+        {
+          "cn": "折价清仓",
+          "en": "a sale of goods at reduced prices to clear stock",
+          "pos": "n."
+        },
+        {
+          "cn": "抛售潮",
+          "en": "a broad market episode of panic selling",
+          "pos": "n."
+        }
+      ],
+      "col": "tech selloff 科技股抛售 · trigger a selloff 引发抛售 · broad selloff 全面抛售 · selloff deepens 抛售加剧",
+      "ex": "Wall Street's three main indexes all fell about 3% as a tech selloff deepened and Nvidia slid toward its yearly low.",
+      "exZh": "科技股抛售加剧、英伟达逼近年内低点时，美股三大指数均大跌约3%。",
+      "ex2": "Fund managers trimmed risk exposure before the selloff spread from chipmakers to the wider market.",
+      "ex2Zh": "在抛售从芯片股蔓延至整个市场前，基金经理已削减风险敞口。",
+      "t": "今日美股收盘，三大指数均大跌约3%，科技股抛售加剧，英伟达逼近年内低点——这就是一场典型的 selloff。\n职场用法：别把 selloff 和 correction（回调）混用，前者强调\"集中抛售\"这个动作，后者强调\"跌幅区间\"，一个讲行为，一个讲幅度。",
+      "root": "由动词短语 sell off(抛售、清仓) + 后缀 -off(表示\"一次性事件\"的古英语 of-) 构成，同源词 sell 卖、payoff 回报 → 一次性把货或股票甩出去 → 集中抛售、大跌",
+      "d": "2026-12-11"
+    },
+    {
+      "w": "protectionism",
+      "ph": "/prəˈtekʃənɪzəm/",
+      "m": "贸易保护主义",
+      "c": "politics",
+      "pos": "n.",
+      "en": "the policy of shielding domestic industries from foreign competition via tariffs and rules",
+      "defs": [
+        {
+          "cn": "贸易保护主义",
+          "en": "shielding home industries from imports through tariffs",
+          "pos": "n."
+        },
+        {
+          "cn": "保护主义倾向",
+          "en": "a general tendency to restrict foreign competition",
+          "pos": "n."
+        },
+        {
+          "cn": "产业保护政策",
+          "en": "policies that favor domestic producers over imports",
+          "pos": "n."
+        }
+      ],
+      "col": "rising protectionism 保护主义抬头 · trade protectionism 贸易保护主义 · curb protectionism 遏制保护主义 · protectionism fears 保护主义担忧",
+      "ex": "China's commerce ministry pushed back after the US Congress folded negative China-related bills into the draft 2027 defense authorization act.",
+      "exZh": "美国会将涉华消极法案纳入《2027财年国防授权法案》审议文本后，中国商务部作出回应。",
+      "ex2": "Economists warn that protectionism raises costs for consumers and slows cross-border investment.",
+      "ex2Zh": "经济学家警告，保护主义会抬高消费者成本、拖慢跨境投资。",
+      "t": "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问，背后正是 protectionism 抬头的现实压力。\n同根词对比：protection 是\"保护\"这个中性动作，protectionism 则专指\"以邻为壑的贸易保护\"，带明显贬义，写作时别混。",
+      "root": "词根 tect(=teg 覆盖，拉丁 tegere，同源 detect 察觉、protect 保护) + 前缀 pro-(向前) + 后缀 -ism(主义) → 向前遮盖、护住本国产业 → 贸易保护主义",
+      "d": "2026-12-11"
+    },
+    {
+      "w": "reshoring",
+      "ph": "/ˌriːˈʃɔːrɪŋ/",
+      "m": "(制造业)回流本国",
+      "c": "econ",
+      "pos": "n.",
+      "en": "bringing manufacturing or services back to a company's home country",
+      "defs": [
+        {
+          "cn": "(制造业)回流",
+          "en": "moving production back to the home country",
+          "pos": "n."
+        },
+        {
+          "cn": "产业回迁",
+          "en": "relocating supply chains to domestic soil",
+          "pos": "n."
+        },
+        {
+          "cn": "回流趋势",
+          "en": "a broad trend of returning operations home",
+          "pos": "n."
+        }
+      ],
+      "col": "reshoring wave 回流潮 · reshoring strategy 回流战略 · reshoring incentives 回流激励 · reshoring of supply chains 供应链回流",
+      "ex": "Trade tensions have accelerated reshoring, as firms move chip and battery lines back to home soil.",
+      "exZh": "贸易摩擦加速了制造业回流，企业把芯片和电池产线迁回本土。",
+      "ex2": "Reshoring can cut lead times but often raises unit costs for smaller suppliers.",
+      "ex2Zh": "回流能缩短交付周期，却常常抬高小供应商的单位成本。",
+      "t": "在贸易摩擦与关税压力下，越来越多企业把芯片、电池产线搬回本土，reshoring 从口号变成了财报里的资本开支项目。\n构词对比：reshoring(回流本国) ↔ offshoring(外包海外)，前缀 re- 表\"回\"，off- 表\"离开\"，一对反义词一起记最牢。",
+      "root": "前缀 re-(回、再，拉丁 re-) + 词根 shore(岸、国土，古英语 scora，同源 offshore 海外的) + 后缀 -ing(动名词) → 把产业搬回本国岸边 → 制造业回流",
+      "d": "2026-12-11"
+    },
+    {
+      "w": "upskill",
+      "ph": "/ˈʌpskɪl/",
+      "m": "提升技能；技能升级",
+      "c": "work",
+      "pos": "v.",
+      "en": "to teach workers new or higher-level skills, esp. for a changing workplace",
+      "defs": [
+        {
+          "cn": "提升技能",
+          "en": "to train staff in new or advanced skills",
+          "pos": "v."
+        },
+        {
+          "cn": "技能升级",
+          "en": "the process of upgrading workforce capabilities",
+          "pos": "v."
+        },
+        {
+          "cn": "再培训",
+          "en": "retraining employees for new roles",
+          "pos": "v."
+        }
+      ],
+      "col": "upskill the workforce 提升员工技能 · upskill programs 技能提升项目 · upskill for AI 为AI升级技能 · upskill quickly 快速升级技能",
+      "ex": "Employers are racing to upskill staff as AI tools reshape daily office tasks.",
+      "exZh": "随着AI工具重塑日常办公任务，雇主正加紧提升员工技能。",
+      "ex2": "She spent her weekends upskilling in data analysis to qualify for a better role.",
+      "ex2Zh": "她利用周末提升数据分析技能，以争取更好的岗位。",
+      "t": "中央经济工作会议部署2027年经济工作，\"中国智造\"新局背后，是企业必须给员工 upskill 的现实压力——产线越智能，人的技能越要跟上。\n易混提醒：upskill 是\"在原有基础上加技能\"，reskill 是\"换一套全新技能\"，裁员潮里两个词常一起出现，但含义不同。",
+      "root": "前缀 up-(向上，古英语 up) + 词根 skill(技能，古诺斯语 skil) → 把技能往上抬 → 提升技能、技能升级",
+      "d": "2026-12-11"
+    },
+    {
+      "w": "procurement",
+      "ph": "/prəˈkjʊəmənt/",
+      "m": "采购；采购流程",
+      "c": "work",
+      "pos": "n.",
+      "en": "the process of buying goods or services for an organization",
+      "defs": [
+        {
+          "cn": "采购",
+          "en": "the act of buying supplies for a firm or agency",
+          "pos": "n."
+        },
+        {
+          "cn": "采购流程",
+          "en": "the formal process of sourcing and buying",
+          "pos": "n."
+        },
+        {
+          "cn": "采购部门",
+          "en": "the department handling organizational buying",
+          "pos": "n."
+        }
+      ],
+      "col": "public procurement 公共采购 · procurement process 采购流程 · procurement costs 采购成本 · green procurement 绿色采购",
+      "ex": "Procurement teams are renegotiating supplier contracts as shipping and energy costs shift.",
+      "exZh": "随着运输与能源成本变化，采购团队正重新谈判供应商合同。",
+      "ex2": "Transparent procurement rules help smaller firms win public contracts.",
+      "ex2Zh": "透明的采购规则有助于小企业赢得公共合同。",
+      "t": "从中央经济工作会议到\"中国智造\"新局，产业链上游的 procurement 正在被重新设计：企业更看重本地供应商与交付确定性，而不只是最低报价。\n职场搭配：procurement 常与 process、team、cost 连用；日常口语里说 buying 更随意，正式文件才用 procurement。",
+      "root": "前缀 pro-(向前、为了，拉丁 pro-) + 词根 cur(=cure 关心、照料，拉丁 curare，同源 cure 治愈) + 后缀 -ment(名词) → 为组织向前打点、照料物资 → 采购",
+      "d": "2026-12-11"
+    },
+    {
+      "w": "semiconductor",
+      "ph": "/ˌsemikənˈdʌktə/",
+      "m": "半导体",
+      "c": "tech",
+      "pos": "n.",
+      "en": "a material or chip that conducts electricity only under certain conditions",
+      "defs": [
+        {
+          "cn": "半导体",
+          "en": "a material used to build electronic chips",
+          "pos": "n."
+        },
+        {
+          "cn": "半导体芯片",
+          "en": "a chip built from semiconductor material",
+          "pos": "n."
+        },
+        {
+          "cn": "半导体产业",
+          "en": "the industry making chips and related parts",
+          "pos": "n."
+        }
+      ],
+      "col": "semiconductor chip 半导体芯片 · semiconductor industry 半导体产业 · semiconductor supply chain 半导体供应链 · advanced semiconductor 先进半导体",
+      "ex": "Semiconductor shares led the tech selloff, dragging the Nasdaq down sharply.",
+      "exZh": "半导体股票领跌科技股抛售，拖累纳斯达克大幅下挫。",
+      "ex2": "The country is pouring money into semiconductor research to reduce reliance on imports.",
+      "ex2Zh": "该国正大举投资半导体研究，以减少对进口的依赖。",
+      "t": "今日美股科技股抛售加剧，semiconductor 板块首当其冲，英伟达逼近年内低点，芯片股成了拖累大盘的主力。\n构词好记：semi-(半) + conductor(导体)，字面就是\"半导电\"；同族词 superconductor 超导体，一对前缀对比记忆。",
+      "root": "前缀 semi-(一半，拉丁 semi-) + 词根 duct(引导、传导，拉丁 ducere，同源 conduct 传导、duct 管道) + 后缀 -or(物) → 半导之物 → 半导体",
+      "d": "2026-12-11"
+    },
+    {
+      "w": "sanction",
+      "ph": "/ˈsæŋkʃən/",
+      "m": "制裁；批准",
+      "c": "politics",
+      "pos": "n.",
+      "en": "a penalty imposed on a country or firm; also official approval",
+      "defs": [
+        {
+          "cn": "制裁",
+          "en": "a penalty imposed to force policy change",
+          "pos": "n."
+        },
+        {
+          "cn": "批准、认可",
+          "en": "official approval or authorization",
+          "pos": "v."
+        },
+        {
+          "cn": "制裁措施",
+          "en": "restrictive measures against a state or entity",
+          "pos": "n."
+        }
+      ],
+      "col": "impose sanctions 实施制裁 · lift sanctions 解除制裁 · trade sanctions 贸易制裁 · sanction a deal 批准协议",
+      "ex": "Fresh sanctions on key export sectors could reshape global commodity flows.",
+      "exZh": "对关键出口行业的新制裁可能重塑全球大宗商品流向。",
+      "ex2": "The board must sanction the merger before the deal can close.",
+      "ex2Zh": "董事会必须先批准这笔合并，交易才能完成。",
+      "t": "围绕美国会将涉华消极法案纳入《2027财年国防授权法案》审议文本，市场担忧后续可能出现新的 sanction 风险，贸易与投资决策因此更谨慎。\n一词两义要留神：sanction 作名词常是\"制裁\"，作动词却是\"批准\"——同一拼写，方向相反，读财报和外交稿时最容易踩坑。",
+      "root": "词根 sanct(神圣，拉丁 sanctus，同源 saint 圣徒、sanctuary 圣所) + 后缀 -ion(名词) → 以神圣之名颁布的法令 → 批准；引申为强制措施 → 制裁",
+      "d": "2026-12-11"
+    },
+    {
+      "w": "plunge",
+      "ph": "/plʌndʒ/",
+      "m": "(价格)暴跌；骤降",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to fall suddenly and steeply, used of share prices, markets or currencies",
+      "defs": [
+        {
+          "cn": "(价格)暴跌",
+          "en": "to drop sharply and suddenly in value",
+          "pos": "v."
+        },
+        {
+          "cn": "骤降；跳水",
+          "en": "to decrease abruptly in amount or level",
+          "pos": "v."
+        },
+        {
+          "cn": "使陷入",
+          "en": "to cause someone to be in a bad situation",
+          "pos": "v."
+        }
+      ],
+      "col": "plunge sharply 急剧下挫 · plunge to a low 跌至低点 · a plunge in demand 需求骤降 · plunge headlong 一头扎进",
+      "ex": "Wall Street's three main indexes all plunge roughly 3% as the selloff in technology shares deepens.",
+      "exZh": "随着科技股抛售加剧，华尔街三大股指全部暴跌约3%。",
+      "ex2": "If consumer confidence keeps falling, retail sales could plunge in the first quarter.",
+      "ex2Zh": "如果消费者信心持续下滑，零售额可能在第一季度骤降。",
+      "t": "隔夜美股三大指数均大跌约3%，科技股抛售加剧，英伟达逼近年内低点，AI 板块的估值泡沫被重新定价。\n职场用法：plunge 是动词，名词形 a plunge；与 slump 近义，但 plunge 更强调\"垂直下坠\"的画面感，像跳水一样。",
+      "root": "源自拉丁 plumbum(铅，同源 plumber 水管工，因铅管得名) → 古法语 plongier 潜入水中 → 一头扎下去 → 价格垂直下坠、暴跌",
+      "d": "2026-12-11"
     }
   ],
   "preview": {
-    "hook": "央行今日意外宣布再度[hike|hike]，将政策利率上调25个基点，决议声明罕见记录到两位委员的公开[dissent|dissent]，凸显内部对通胀路径判断分歧；与此同时，财政部宣布新一轮刺激方案，拟向中低收入家庭发放定向消费券，并承诺在多边框架下与主要经济体协调宏观政策；央行行长在会后[preside|preside]的新闻发布会上强调，将密切监测就业市场[headcount|headcount]变化，以评估紧缩对实体经济的滞后冲击，而近期全球市场的剧烈[turbulence|turbulence]也为政策前景增添不确定性。 为应对经济下行，政府推出[刺激措施|stimulus]并向低收入家庭发放[代金券|voucher]，同时积极推动[多边的|multilateral]贸易合作以稳定市场信心。",
+    "hook": "美股科技板块今日再现剧烈[selloff|selloff]，费城[semiconductor|semiconductor]指数单日[plunge|plunge]逾5%，市场担忧华盛顿以[sanction|sanction]为筹码收紧对华出口管制，叠加欧洲加速[protectionism|protectionism]立法与制造业[reshoring|reshoring]本国补贴竞赛，跨国企业被迫重估全球[procurement|procurement]链并加大员工[upskill|upskill]投入以应对产能与技术双重迁移。",
     "impact": ""
   }
 }

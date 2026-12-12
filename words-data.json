@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-11",
+  "updated_on": "2026-12-12",
   "quote": {
-    "en": "Steady hands read the storm before it breaks, then act with quiet resolve.",
-    "zh": "沉稳的人在风暴来临前读懂它，然后从容行动。"
+    "en": "Quiet practice compounds while loud markets pass; keep learning through the noise.",
+    "zh": "安静的练习在复利，喧嚣的市场会过去；在噪音中继续学习。"
   },
   "story": {
-    "en": "U.S. stocks suffered a broad [selloff|selloff] on Thursday, with all three major indexes plunging about 3%, as technology shares came under heavy pressure and Nvidia slid toward its lowest level of the year. The decline highlighted how quickly sentiment can turn when trade tensions and policy uncertainty dominate headlines.\n\nThe selloff came as Beijing pushed back against Washington's move to include negative China-related bills in the fiscal 2027 National Defense Authorization Act, a reminder that [protectionism|protectionism] and [sanction|sanction] risks remain live. Against that backdrop, supply-chain strategies such as [reshoring|reshoring] and efforts to [upskill|upskill] workers are gaining attention, while governments review [procurement|procurement] rules for critical technologies. The [semiconductor|semiconductor] sector remains a key focus, given its central role in the broader tech [plunge|plunge].\n\nMeanwhile, China's central economic work conference set the tone for 2027, and the country's airshow showcased advances in self-reliance. Investors will watch whether policy signals can steady markets after the sharp selloff, with trade rhetoric and tech earnings likely to drive the next move.",
-    "cn": "周四美股遭遇广泛[抛售|selloff]，三大指数均大跌约3%，科技股承压，英伟达逼近年内低点。此轮下跌凸显市场情绪在贸易紧张和政策不确定性主导下迅速逆转。\n\n在北京方面，商务部就美国会将涉华消极法案纳入《2027财年国防授权法案》审议文本作出回应，提醒人们[贸易保护主义|protectionism]与[制裁|sanction]风险依然存在。在此背景下，制造业[回流本国|reshoring]和[提升技能|upskill]等供应链策略受到关注，各国也在审视关键技术的[采购|procurement]规则。[半导体|semiconductor]行业仍是焦点，因其在科技股[暴跌|plunge]中扮演核心角色。\n\n与此同时，中央经济工作会议为2027年经济工作定调，中国航展则展示了科技自立自强的进展。投资者将关注政策信号能否在剧烈抛售后稳住市场，贸易言论和科技企业业绩可能主导下一步走势。"
+    "en": "China's policy agenda turns on trade and technology this week. President Xi Jinping will travel to the United States for the G20 leaders' summit, even as former WTO chief Pascal Lamy argues that, 25 years after joining the WTO to avoid protectionism, China is back to square one — a reminder of how a single [tariff|tariff] threat can reshape ties. At home, the Central Economic Work Conference set the tone for 2027, with the top ten brokerages' chief economists reading a push for [coordinate|coordinate] policy efforts, services [consumption|consumption] and new quality productive forces as the main lines, alongside a [budget|budget] that must balance growth and support.\n\nIn industry, private commercial [aerospace|aerospace] is moving from plans to landing, with the sector's \"midfield battle\" heating up, and a new space \"3D camera\" that shoots clearly, measures accurately and transmits fast has been unveiled. Nvidia CEO Jensen Huang apologized for security lapses and pledged to curb super-intelligent [chip|chip] flows to China, a test for export controls. Japan's record defense budget and forward-deployed long-range missiles are drawing scrutiny over its faster remilitarization, while Brussels' 22nd Russia sanctions package and France's budget standoff show how fragile fiscal [consensus|consensus] remains.\n\nMarkets closed mixed on Wall Street on the 11th and oil prices fell sharply. Beijing's tools — a possible [subsidy|subsidy] for strategic sectors among them — will be watched as leaders head to the summit.",
+    "cn": "全球市场本周聚焦贸易政策与产业战略。在全球通胀降温的背景下，多国政府正权衡新的[关税|tariff]措施与更紧缩的财政[预算|budget]，并讨论对战略产业提供国家[补贴|subsidy]的力度与期限，官员强调援助须有时限并挂钩明确绩效目标。\n\n制造业方面，关注点集中在[航空航天|aerospace]供应链与半导体[芯片|chip]生产。产能约束与出口管制促使各国政府比以往更紧密地[协同配合|coordinate]产业政策。分析人士称，各方正形成一种[共识|consensus]，即韧性需要供应来源多元化，而非依赖单一地区，但在成本分担上仍存分歧。\n\n需求端，各地家庭[消费|consumption]表现不一，服务支出好于商品支出。经济学家警告，若贸易紧张升级，消费者信心走弱可能拖累明年增长。未来数周将检验各国财政部门能否在不扩大赤字的前提下，使支出计划与产业优先事项相协调，以及贸易伙伴能否就市场准入保持对话。"
   },
   "words": [
     {
@@ -26895,10 +26895,268 @@
       "t": "隔夜美股三大指数均大跌约3%，科技股抛售加剧，英伟达逼近年内低点，AI 板块的估值泡沫被重新定价。\n职场用法：plunge 是动词，名词形 a plunge；与 slump 近义，但 plunge 更强调\"垂直下坠\"的画面感，像跳水一样。",
       "root": "源自拉丁 plumbum(铅，同源 plumber 水管工，因铅管得名) → 古法语 plongier 潜入水中 → 一头扎下去 → 价格垂直下坠、暴跌",
       "d": "2026-12-11"
+    },
+    {
+      "w": "tariff",
+      "ph": "/ˈtærɪf/",
+      "m": "(n.)关税；价目表",
+      "c": "politics",
+      "en": "a tax imposed on imported or exported goods; a published list of prices or rates",
+      "defs": [
+        {
+          "cn": "关税",
+          "en": "a tax levied by a government on imports or exports",
+          "pos": "n."
+        },
+        {
+          "cn": "价目表",
+          "en": "a schedule of fixed prices or charges for services",
+          "pos": "n."
+        },
+        {
+          "cn": "征收关税",
+          "en": "to impose a duty on goods entering a country",
+          "pos": "v."
+        }
+      ],
+      "col": "impose a tariff 加征关税 · tariff barrier 关税壁垒 · lift tariffs 取消关税 · tariff schedule 关税税则",
+      "ex": "Former WTO chief Lamy warned that China may be back to square one on tariff pressure 25 years after joining the trade body.",
+      "exZh": "前世贸总干事拉米警告，中国入世25年后在关税压力上或回到原点。",
+      "ex2": "The EU's new round of measures revived debate over tariff walls among member states.",
+      "ex2Zh": "欧盟新一轮措施重新点燃成员国之间关于关税壁垒的争论。",
+      "t": "前世贸总干事拉米在法国媒体上直言，中国为避贸易保护而入世，25年后又回到原点，tariff 与保护主义再度成为关键词。\n职场联想：谈判桌上『先加关税再谈』像极了同事先抬价再让步，tariff 就是那根随时可调的杠杆。",
+      "root": "源自阿拉伯语 ta'rif(通知、估价单)，经意大利语 tariffa 进入英语，同源词 tariffa(税率表) → 由『公开标价』引申为政府对进出口货物标定的税率。",
+      "d": "2026-12-12"
+    },
+    {
+      "w": "budget",
+      "ph": "/ˈbʌdʒɪt/",
+      "m": "(n./v.)预算；编制预算",
+      "c": "econ",
+      "en": "a plan for income and spending over a period; to plan how money will be spent",
+      "defs": [
+        {
+          "cn": "预算",
+          "en": "an estimate of income and expenditure for a set period",
+          "pos": "n."
+        },
+        {
+          "cn": "编制预算",
+          "en": "to plan the allocation of money in advance",
+          "pos": "v."
+        },
+        {
+          "cn": "低价的",
+          "en": "inexpensive, offering good value for money",
+          "pos": "adj."
+        }
+      ],
+      "col": "draft budget 预算草案 · budget deficit 预算赤字 · on a tight budget 预算紧张 · budget for growth 为增长编列预算",
+      "ex": "France's government forced its national budget through parliament and now faces a no-confidence motion.",
+      "exZh": "法国政府强行通过国家预算案，如今面临不信任动议。",
+      "ex2": "Japan's defence budget hit a record high, drawing regional attention.",
+      "ex2Zh": "日本防卫预算创下新高，引发地区关注。",
+      "t": "法国政府强行通过国家预算案，随即再度面临不信任动议；同日日本防卫预算创新高，budget 成了两国政坛最烫手的词。\n职场用法：项目立项先问 budget 够不够，再谈 timeline，顺序错了就是自找麻烦。",
+      "root": "源自古法语 bougette(小皮包)，同源 bulge(鼓起) → 装钱的小袋子 → 引申为口袋里的钱如何分配 → 预算",
+      "d": "2026-12-12"
+    },
+    {
+      "w": "subsidy",
+      "ph": "/ˈsʌbsədi/",
+      "m": "(n.)补贴；补助金",
+      "c": "econ",
+      "en": "money paid by a government to support an industry, business, or individual",
+      "defs": [
+        {
+          "cn": "补贴",
+          "en": "financial aid granted to reduce costs or support prices",
+          "pos": "n."
+        },
+        {
+          "cn": "补助金",
+          "en": "a sum granted to help cover expenses",
+          "pos": "n."
+        },
+        {
+          "cn": "补贴政策",
+          "en": "a policy of granting such financial support",
+          "pos": "n."
+        }
+      ],
+      "col": "government subsidy 政府补贴 · cut subsidies 削减补贴 · subsidy scheme 补贴计划 · energy subsidy 能源补贴",
+      "ex": "Brokerage analysts said policy coordination and consumer services will be the main line, with subsidies likely to support new quality productive forces.",
+      "exZh": "券商首席解读称政策协同与服务消费成主线，补贴或支撑新质生产力。",
+      "ex2": "The startup survived its first year thanks to a local innovation subsidy.",
+      "ex2Zh": "这家初创公司靠地方创新补助金熬过了第一年。",
+      "t": "十大券商首席解读中央经济工作会议，认为政策协同发力，服务消费与新质生产力成主线，subsidy 被视为撬动内需的抓手之一。\n对比记忆：subsidy 是政府给钱，tax 是政府收钱，一进一出，方向相反。",
+      "root": "前缀 sub-(在下、辅助，拉丁，同源 submarine 潜水艇) + 词根 sid(坐，拉丁 sedere，同源 sediment 沉淀) + 后缀 -y → 坐在下面托住 → 补贴、资助",
+      "d": "2026-12-12"
+    },
+    {
+      "w": "consensus",
+      "ph": "/kənˈsensəs/",
+      "m": "(n.)共识；一致意见",
+      "c": "work",
+      "en": "general agreement among a group of people on a particular issue",
+      "defs": [
+        {
+          "cn": "共识",
+          "en": "broad agreement reached by a group",
+          "pos": "n."
+        },
+        {
+          "cn": "一致意见",
+          "en": "a shared opinion among participants",
+          "pos": "n."
+        },
+        {
+          "cn": "舆论共识",
+          "en": "a widely accepted view in public or markets",
+          "pos": "n."
+        }
+      ],
+      "col": "reach a consensus 达成共识 · broad consensus 广泛共识 · consensus forecast 一致预期 · build consensus 凝聚共识",
+      "ex": "Analysts at ten brokerages reached a broad consensus that policy coordination will drive next year's growth.",
+      "exZh": "十大券商分析师形成广泛共识：政策协同将驱动明年增长。",
+      "ex2": "The team spent two hours building consensus before approving the roadmap.",
+      "ex2Zh": "团队花了两小时凝聚共识，才通过路线图。",
+      "t": "十大券商首席对中央经济工作会议的解读高度趋同，consensus 指向政策协同发力、服务消费与新质生产力两条主线。\n职场提醒：consensus 不等于 unanimous，多数同意即可推进，别把完美一致当门槛。",
+      "root": "前缀 con-(共同，拉丁，同源 connect 连接) + 词根 sens(感觉，拉丁 sentire，同源 sense 感觉) + 后缀 -us(名词) → 共同的感觉 → 共识",
+      "d": "2026-12-12"
+    },
+    {
+      "w": "aerospace",
+      "ph": "/ˈeərəʊspeɪs/",
+      "m": "(n./adj.)航空航天；航天的",
+      "c": "tech",
+      "en": "the industry and technology of aircraft and spacecraft design and manufacture",
+      "defs": [
+        {
+          "cn": "航空航天",
+          "en": "the sector covering aircraft and spacecraft",
+          "pos": "n."
+        },
+        {
+          "cn": "航天的",
+          "en": "relating to space flight and aviation",
+          "pos": "adj."
+        },
+        {
+          "cn": "航天产业",
+          "en": "the commercial space and aviation industry",
+          "pos": "n."
+        }
+      ],
+      "col": "aerospace industry 航空航天产业 · aerospace engineering 航空航天工程 · commercial aerospace 商业航天 · aerospace giant 航空巨头",
+      "ex": "Private commercial aerospace firms are racing through a mid-field battle as industrial projects accelerate.",
+      "exZh": "随着产业落地提速，民营商业航天企业正展开一场中场战事。",
+      "ex2": "A new space 3D camera promises clearer imaging and faster data transmission.",
+      "ex2Zh": "新一代太空3D相机有望实现更清晰成像与更快传输。",
+      "t": "东方财富网报道民营商业航天『中场战事』，产业落地提速、太空经济潮起；同日太空『3D相机』上新，aerospace 热度持续升温。\n联想记忆：aero(空气) + space(太空)，从大气层到外太空，一个词装下整条产业链。",
+      "root": "前缀 aero-(空气、航空，希腊 aer，同源 aerial 空中的) + 词根 space(空间，拉丁 spatium，同源 spacious 宽敞的) → 空气与太空 → 航空航天",
+      "d": "2026-12-12"
+    },
+    {
+      "w": "chip",
+      "ph": "/tʃɪp/",
+      "m": "(n.)芯片；碎片；(v.)削下碎片",
+      "c": "tech",
+      "en": "a small piece of silicon carrying an integrated circuit; a small fragment; to break off a piece",
+      "defs": [
+        {
+          "cn": "芯片",
+          "en": "a silicon component holding an integrated circuit",
+          "pos": "n."
+        },
+        {
+          "cn": "碎片",
+          "en": "a small broken piece of hard material",
+          "pos": "n."
+        },
+        {
+          "cn": "削下碎片",
+          "en": "to cut or break small pieces from something",
+          "pos": "v."
+        }
+      ],
+      "col": "chip maker 芯片制造商 · AI chip 人工智能芯片 · chip shortage 芯片短缺 · chip away at 逐步削弱",
+      "ex": "Nvidia's CEO Jensen Huang apologised for a security lapse and pledged to curb illegal flows of advanced chips to China.",
+      "exZh": "英伟达CEO黄仁勋就安全疏漏致歉，承诺遏制先进芯片违规流向中国。",
+      "ex2": "The factory invested heavily in new chip testing equipment.",
+      "ex2Zh": "该工厂重金投入新的芯片测试设备。",
+      "t": "英伟达CEO黄仁勋就安全疏漏致歉，承诺遏制超级智能 chip 违规流向中国，出口合规再度成为科技财经焦点。\n习语加分：chip away at 意为『一点点削弱』，谈判中慢慢蚕食对方立场就用它。",
+      "root": "源自古英语 cipp(小木片)，同源 chip 的原始义『削下的碎片』 → 硅片 → 集成电路芯片，语义由实物碎片扩展到电子元件",
+      "d": "2026-12-12"
+    },
+    {
+      "w": "coordinate",
+      "ph": "/koʊˈɔːrdɪneɪt/",
+      "m": "(政策)协同配合；协调",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to organize different policies or groups so they work together effectively, esp. in economic policy",
+      "defs": [
+        {
+          "cn": "(政策)协同配合",
+          "en": "to make policies or groups work together effectively",
+          "pos": "v."
+        },
+        {
+          "cn": "协调(多方)",
+          "en": "to harmonize the actions of several parties",
+          "pos": "v."
+        },
+        {
+          "cn": "协调一致的",
+          "en": "matching in position or design; well organized",
+          "pos": "adj."
+        }
+      ],
+      "col": "coordinate policies 政策协同 · closely coordinate 密切协调 · coordinate efforts 协调各方努力 · a coordinated response 协同应对",
+      "ex": "Analysts said Beijing must coordinate fiscal and monetary policy to support consumption next year.",
+      "exZh": "分析人士称，北京须协同财政与货币政策以提振明年消费。",
+      "ex2": "She was hired to coordinate the launch across three regional offices.",
+      "ex2Zh": "她受聘负责协调三个地区办公室的发布工作。",
+      "t": "中央经济工作会议闭幕后，十大券商首席集体解读：明年关键是政策协同发力，财政、货币与产业政策须 coordinate，服务消费与新质生产力被列为两条主线。\n职场里同样常用：项目经理的日常就是 coordinate 各方——把设计、法务、供应商拉到同一张时间表上，比单打独斗更考验沟通。",
+      "root": "前缀 co-(共同，拉丁 com-，同源 cooperate 合作) + 词根 ordin(=order 次序，拉丁 ordo，同源 order/ordinary) + 后缀 -ate(动词化，拉丁) → 使处于同一秩序 → 协调、协同",
+      "d": "2026-12-12"
+    },
+    {
+      "w": "consumption",
+      "ph": "/kənˈsʌmpʃn/",
+      "m": "消费；消耗量",
+      "c": "econ",
+      "pos": "n.",
+      "en": "the act of buying and using goods and services; the amount used up, in economic contexts",
+      "defs": [
+        {
+          "cn": "消费",
+          "en": "the buying and using of goods and services by people",
+          "pos": "n."
+        },
+        {
+          "cn": "消耗量",
+          "en": "the amount of fuel, energy or resources used",
+          "pos": "n."
+        },
+        {
+          "cn": "(经济)消费支出",
+          "en": "household spending as a component of GDP",
+          "pos": "n."
+        }
+      ],
+      "col": "boost consumption 提振消费 · household consumption 居民消费 · energy consumption 能源消耗 · consumption-driven growth 消费驱动型增长",
+      "ex": "Brokerages highlighted services consumption as a main thread for next year's growth.",
+      "exZh": "券商将服务消费列为明年增长的主线之一。",
+      "ex2": "The plant cut its water consumption by a third last year.",
+      "ex2Zh": "该厂去年将用水量削减了三分之一。",
+      "t": "十大券商首席解读中央经济工作会议时，把服务 consumption 与新质生产力并列为两条主线，指向内需接棒投资的思路。\n记法与 production 成对：production 生产、consumption 消费，一头一尾构成经济循环；日常说 energy consumption 就是能耗。",
+      "root": "前缀 con-(完全，拉丁，同源 complete) + 词根 sumpt(=sumere 取用，拉丁，同源 assume 假定/承担) + 后缀 -tion(名词化，拉丁) → 完全取用掉 → 消费、消耗",
+      "d": "2026-12-12"
     }
   ],
   "preview": {
-    "hook": "美股科技板块今日再现剧烈[selloff|selloff]，费城[semiconductor|semiconductor]指数单日[plunge|plunge]逾5%，市场担忧华盛顿以[sanction|sanction]为筹码收紧对华出口管制，叠加欧洲加速[protectionism|protectionism]立法与制造业[reshoring|reshoring]本国补贴竞赛，跨国企业被迫重估全球[procurement|procurement]链并加大员工[upskill|upskill]投入以应对产能与技术双重迁移。",
+    "hook": "围绕[tariff|tariff]与[budget|budget]的博弈在年末再度升温：美方拟对部分[aerospace|aerospace]零部件加征新税，同时以[subsidy|subsidy]扶持本土[chip|chip]产线，试图拉拢盟友形成[consensus|consensus]；但欧洲与亚洲多国倾向[coordinate|coordinate]政策节奏，避免各自为战，市场则担心此举抬高终端[consumption|consumption]成本，让年末本就脆弱的复苏预期再添变数。",
     "impact": ""
   }
 }

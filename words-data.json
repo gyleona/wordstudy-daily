@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-12",
+  "updated_on": "2026-12-13",
   "quote": {
-    "en": "Quiet practice compounds while loud markets pass; keep learning through the noise.",
-    "zh": "安静的练习在复利，喧嚣的市场会过去；在噪音中继续学习。"
+    "en": "Small steps taken daily will quietly outweigh one burst of effort.",
+    "zh": "每天迈出的小步，终会胜过一时的猛冲。"
   },
   "story": {
-    "en": "China's policy agenda turns on trade and technology this week. President Xi Jinping will travel to the United States for the G20 leaders' summit, even as former WTO chief Pascal Lamy argues that, 25 years after joining the WTO to avoid protectionism, China is back to square one — a reminder of how a single [tariff|tariff] threat can reshape ties. At home, the Central Economic Work Conference set the tone for 2027, with the top ten brokerages' chief economists reading a push for [coordinate|coordinate] policy efforts, services [consumption|consumption] and new quality productive forces as the main lines, alongside a [budget|budget] that must balance growth and support.\n\nIn industry, private commercial [aerospace|aerospace] is moving from plans to landing, with the sector's \"midfield battle\" heating up, and a new space \"3D camera\" that shoots clearly, measures accurately and transmits fast has been unveiled. Nvidia CEO Jensen Huang apologized for security lapses and pledged to curb super-intelligent [chip|chip] flows to China, a test for export controls. Japan's record defense budget and forward-deployed long-range missiles are drawing scrutiny over its faster remilitarization, while Brussels' 22nd Russia sanctions package and France's budget standoff show how fragile fiscal [consensus|consensus] remains.\n\nMarkets closed mixed on Wall Street on the 11th and oil prices fell sharply. Beijing's tools — a possible [subsidy|subsidy] for strategic sectors among them — will be watched as leaders head to the summit.",
-    "cn": "全球市场本周聚焦贸易政策与产业战略。在全球通胀降温的背景下，多国政府正权衡新的[关税|tariff]措施与更紧缩的财政[预算|budget]，并讨论对战略产业提供国家[补贴|subsidy]的力度与期限，官员强调援助须有时限并挂钩明确绩效目标。\n\n制造业方面，关注点集中在[航空航天|aerospace]供应链与半导体[芯片|chip]生产。产能约束与出口管制促使各国政府比以往更紧密地[协同配合|coordinate]产业政策。分析人士称，各方正形成一种[共识|consensus]，即韧性需要供应来源多元化，而非依赖单一地区，但在成本分担上仍存分歧。\n\n需求端，各地家庭[消费|consumption]表现不一，服务支出好于商品支出。经济学家警告，若贸易紧张升级，消费者信心走弱可能拖累明年增长。未来数周将检验各国财政部门能否在不扩大赤字的前提下，使支出计划与产业优先事项相协调，以及贸易伙伴能否就市场准入保持对话。"
+    "en": "BEIJING — Policy signals and diplomacy converged on December 13, with headlines pointing to efforts to [stimulate|stimulate] domestic demand and calm external risks. Analysts at Huatai Securities, interpreting the Central Economic Work Conference, stressed that expanding domestic demand now hinges more on transmission and structural transformation, while a Xinhua commentary argued for turning demand potential into development momentum.\n\nOn the diplomatic front, Trump announced a New Year and Orthodox Christmas ceasefire between Russia and Ukraine, with Zelensky supporting it and again inviting Trump to visit Ukraine. Trump also signed a short-term funding bill to [avert|avert] a US government shutdown, a step that removes one near-term uncertainty even as Pyongyang said its strategic weapons would target areas in Japan hosting long-range attack weapons.\n\nIn infrastructure and technology, the first section of Malaysia's East Coast Rail Link officially opened, a [bilateral|bilateral] project expected to strengthen regional connectivity. The 2026 [quantum|quantum] Technology and Industry Conference opened in Hefei, underscoring ambitions in quantum research. Hubei launched a level-four emergency response to freezing rain and snow, and Beijing braced for a high of 1°C and a low of -9°C. Investors must judge whether policy support can [outweigh|outweigh] external shocks, [accelerate|accelerate] reform and [reallocate|reallocate] resources toward productive sectors, keeping the economy [resilient|resilient] into 2027.",
+    "cn": "政策信号与外交动向交织。华泰证券解读中央经济工作会议时指出，扩大内需更重传导与转型；新华社评论员文章提出，要把内需潜力变为发展势能，以刺激需求并激发增长动能。\n\n外交与安全方面，特朗普宣布俄乌新年和东正教圣诞节停火，泽连斯基表示支持并再邀特朗普访乌。特朗普还签署短期拨款法案，以[避免|avert]美国政府停摆；朝鲜则宣布，鉴于形势变化，其战略武器系统将把日本部署远程攻击武器的地区锁定为重要目标。\n\n基础设施与科技领域，马来西亚东海岸铁路首段正式开通运营，这一双边项目有望强化区域互联互通。2026[量子|quantum]科技和产业大会在合肥开幕，凸显对量子研究的布局。湖北启动四级应急响应应对低温雨雪冰冻天气，北京今日最高1℃、最低-9℃。市场需判断政策支持能否[超过|outweigh]外部冲击，[加速|accelerate]改革并重新调配资源投向生产性领域，使经济保持韧性。 面对外部冲击，政府一方面通过[刺激|stimulate]内需来稳住经济，另一方面借助[双边的|bilateral]合作机制增强产业链的[韧性|resilient]，并引导资金向更高效的领域[重新配置|reallocate]。"
   },
   "words": [
     {
@@ -27153,10 +27153,273 @@
       "t": "十大券商首席解读中央经济工作会议时，把服务 consumption 与新质生产力并列为两条主线，指向内需接棒投资的思路。\n记法与 production 成对：production 生产、consumption 消费，一头一尾构成经济循环；日常说 energy consumption 就是能耗。",
       "root": "前缀 con-(完全，拉丁，同源 complete) + 词根 sumpt(=sumere 取用，拉丁，同源 assume 假定/承担) + 后缀 -tion(名词化，拉丁) → 完全取用掉 → 消费、消耗",
       "d": "2026-12-12"
+    },
+    {
+      "w": "stimulate",
+      "ph": "/ˈstɪmjuleɪt/",
+      "m": "刺激(经济/需求)；激发",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to encourage economic activity or growth; to spur demand or interest in business contexts",
+      "defs": [
+        {
+          "cn": "刺激(经济/需求)",
+          "en": "to boost economic activity or demand",
+          "pos": "v."
+        },
+        {
+          "cn": "激发兴趣",
+          "en": "to make someone interested or excited",
+          "pos": "v."
+        },
+        {
+          "cn": "促进增长",
+          "en": "to encourage growth or development",
+          "pos": "v."
+        }
+      ],
+      "col": "stimulate demand 刺激需求 · stimulate domestic consumption 拉动内需 · stimulate investment 刺激投资 · policies to stimulate growth 促增长政策",
+      "ex": "Analysts expect the central economic work conference's push to stimulate domestic demand to shape next year's investment plans.",
+      "exZh": "分析师预计，中央经济工作会议拉动内需的举措将影响明年的投资计划。",
+      "ex2": "A lively classroom debate can stimulate students to question assumptions they once took for granted.",
+      "ex2Zh": "一场热烈的课堂辩论能激发学生质疑他们曾视为理所当然的假设。",
+      "t": "中央经济工作会议强调把内需潜力变为发展势能，华泰证券解读称，扩大内需更重传导与转型，政策要把资金真正 stimulate 到实体消费端。\n职场里也常用：a bonus can stimulate short-term effort（奖金能短期刺激努力），但长期动力还得靠机制。",
+      "root": "词根 stimul-(刺、刺激，拉丁 stimulus 刺棒，同源 stimulus 刺激物、stimulant 兴奋剂) + 后缀 -ate(动词化，拉丁 -atus) → 用刺棒去戳 → 刺激、激发",
+      "d": "2026-12-13"
+    },
+    {
+      "w": "bilateral",
+      "ph": "/ˌbaɪˈlætərəl/",
+      "m": "双边的；双方的",
+      "c": "politics",
+      "en": "involving two parties or countries, especially in trade, diplomacy or agreements",
+      "defs": [
+        {
+          "cn": "双边的",
+          "en": "involving two sides, esp. two countries",
+          "pos": "adj."
+        },
+        {
+          "cn": "双方的",
+          "en": "affecting or agreed by two parties",
+          "pos": "adj."
+        },
+        {
+          "cn": "双边会谈",
+          "en": "talks between two governments or groups",
+          "pos": "adj."
+        }
+      ],
+      "col": "bilateral trade 双边贸易 · bilateral talks 双边会谈 · bilateral agreement 双边协议 · bilateral relations 双边关系",
+      "ex": "Trade officials said bilateral talks would resume after the winter break to discuss market access and investment rules.",
+      "exZh": "贸易官员表示，双边会谈将在冬季休会后重启，讨论市场准入与投资规则。",
+      "ex2": "The two universities signed a bilateral agreement allowing students to exchange credits across campuses.",
+      "ex2Zh": "两所大学签署双边协议，允许学生在校区间互换学分。",
+      "t": "G20 峰会召开在即，国际社会期待各方推动共同发展、完善全球治理，双边与多边渠道的沟通成为市场关注的政策风向标。\n对比记忆：bilateral 双边 ↔ multilateral 多边；商务谈判里 bilateral contract（双边合同）比 unilateral（单边的）更强调对等。",
+      "root": "前缀 bi-(二、双，拉丁 bis，同源 bicycle 自行车、binary 二进制的) + 词根 later-(边、侧，拉丁 latus，同源 lateral 侧面的) + 后缀 -al(形容词，拉丁 -alis) → 两边的 → 双边的",
+      "d": "2026-12-13"
+    },
+    {
+      "w": "resilient",
+      "ph": "/rɪˈzɪliənt/",
+      "m": "有韧性的；能迅速恢复的",
+      "c": "econ",
+      "pos": "adj.",
+      "en": "able to recover quickly from shocks or difficulties; used of economies, markets and people",
+      "defs": [
+        {
+          "cn": "有韧性的",
+          "en": "able to withstand or recover from shocks",
+          "pos": "adj."
+        },
+        {
+          "cn": "能迅速恢复的",
+          "en": "quick to bounce back after setbacks",
+          "pos": "adj."
+        },
+        {
+          "cn": "有弹性的",
+          "en": "able to spring back into shape",
+          "pos": "adj."
+        }
+      ],
+      "col": "a resilient economy 有韧性的经济 · resilient demand 韧性需求 · remain resilient 保持韧性 · resilient workforce 有韧性的劳动力",
+      "ex": "Despite weak external demand, officials described domestic consumption as resilient and pointed to steady services spending.",
+      "exZh": "尽管外需疲软，官员称国内消费具有韧性，并指出服务消费保持稳定。",
+      "ex2": "She stayed resilient after the project failed, treating the setback as a chance to rebuild her skills.",
+      "ex2Zh": "项目失败后她依然坚韧，把挫折当作重建技能的机会。",
+      "t": "新华社评论员文章提出把内需潜力变为发展势能，市场解读为中国经济在外部扰动下仍保持 resilient 的底色，服务消费与制造业升级是支撑。\n职场同理：a resilient team 能在裁员与重组中快速回血；名词形式 resilience（韧性）常与 risk（风险）成对出现。",
+      "root": "前缀 re-(回、再，拉丁 re-，同源 return 返回) + 词根 sil-(跳，拉丁 salire 跳，同源 salient 突出的) + 后缀 -ent(形容词，拉丁 -ens) → 跳回去 → 有弹性、能恢复的",
+      "d": "2026-12-13"
+    },
+    {
+      "w": "accelerate",
+      "ph": "/əkˈseləreɪt/",
+      "m": "加速；促进(进程)",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to make something happen faster or to increase in speed, often in business or technology contexts",
+      "defs": [
+        {
+          "cn": "加速",
+          "en": "to move or happen more quickly",
+          "pos": "v."
+        },
+        {
+          "cn": "促进(进程)",
+          "en": "to cause a process to develop faster",
+          "pos": "v."
+        },
+        {
+          "cn": "提速",
+          "en": "to increase the speed of something",
+          "pos": "v."
+        }
+      ],
+      "col": "accelerate growth 加速增长 · accelerate digital transformation 加速数字化转型 · accelerate the rollout 加快推广 · accelerate investment 加快投资",
+      "ex": "The railway's first section opened to traffic, and officials said it would accelerate trade and travel along the corridor.",
+      "exZh": "该铁路首段开通运营，官员称这将加速沿线贸易与人员往来。",
+      "ex2": "Regular short reviews help learners accelerate their progress without burning out.",
+      "ex2Zh": "定期的短时复习能帮助学习者加速进步而不会过度疲惫。",
+      "t": "马来西亚东海岸铁路首段正式开通运营，这条通道被寄望 accelerate 沿线物流与贸易，也为区域基建合作提供样本。\n词族记忆：accelerate 加速 → acceleration 加速度 → accelerator 加速器；反义是 decelerate（减速），一快一慢成对记。",
+      "root": "前缀 ac-(=ad 向、朝，拉丁 ad，同源 advance 前进) + 词根 celer-(快，拉丁 celer 迅速的，同源 celerity 敏捷) + 后缀 -ate(动词化) → 使变快 → 加速",
+      "d": "2026-12-13"
+    },
+    {
+      "w": "outweigh",
+      "ph": "/ˌaʊtˈweɪ/",
+      "m": "(重要性/影响)超过；大于",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to be greater in importance, value or amount than something else; often used in cost-benefit analysis",
+      "defs": [
+        {
+          "cn": "(重要性)超过",
+          "en": "to be more important or significant than",
+          "pos": "v."
+        },
+        {
+          "cn": "大于",
+          "en": "to be greater in amount or weight than",
+          "pos": "v."
+        },
+        {
+          "cn": "胜过",
+          "en": "to be stronger or more valuable than",
+          "pos": "v."
+        }
+      ],
+      "col": "benefits outweigh costs 收益大于成本 · outweigh the risks 超过风险 · far outweigh 远远大于 · advantages outweigh drawbacks 利大于弊",
+      "ex": "Economists argued that the long-term gains from the new rail link outweigh its construction costs.",
+      "exZh": "经济学家认为，新铁路的长期收益大于其建设成本。",
+      "ex2": "For most employees, the flexibility of remote work outweighs the loss of a fixed desk.",
+      "ex2Zh": "对多数员工而言，远程办公的灵活性胜过失去固定工位。",
+      "t": "在中央经济工作会议后的解读中，机构反复权衡扩大内需政策的收益与风险，判断只要传导机制改善，长期红利将 outweigh 短期成本。\n写作高频搭配：benefits outweigh costs（利大于弊）；反义表达是 be outweighed by（被……压过），议论文里一正一反很好用。",
+      "root": "前缀 out-(超过、在外，古英语 ūt，同源 outdo 胜过) + 词根 weigh(称重、权衡，古英语 wegan，同源 weight 重量) → 在重量上超过 → 重要性大于",
+      "d": "2026-12-13"
+    },
+    {
+      "w": "reallocate",
+      "ph": "/ˌriːˈæləkeɪt/",
+      "m": "重新分配；调配(资源)",
+      "c": "work",
+      "pos": "v.",
+      "en": "to distribute resources, money or staff again in a different way, common in budgeting and workplace planning",
+      "defs": [
+        {
+          "cn": "重新分配",
+          "en": "to distribute something again differently",
+          "pos": "v."
+        },
+        {
+          "cn": "调配(资源)",
+          "en": "to move resources to a new use",
+          "pos": "v."
+        },
+        {
+          "cn": "重新划拨",
+          "en": "to reassign funds or duties",
+          "pos": "v."
+        }
+      ],
+      "col": "reallocate resources 重新配置资源 · reallocate staff 调配人员 · reallocate budget 重新划拨预算 · reallocate capital 重新配置资本",
+      "ex": "Managers were told to reallocate staff from back-office roles to customer service ahead of the holiday season.",
+      "exZh": "管理层被要求把后台岗位人员调配到客服，以迎接假期旺季。",
+      "ex2": "The fund will reallocate part of its portfolio from bonds into infrastructure projects.",
+      "ex2Zh": "该基金将把部分债券组合重新配置到基建项目。",
+      "t": "华泰证券解读中央经济工作会议时提到，扩大内需更重传导与转型，意味着财政与信贷资源要向消费端 reallocate，而非继续堆在投资端。\n职场场景：季度末老板常说 reallocate your time（重新分配时间），把精力从低价值任务挪到关键项目，比泛泛的 prioritize 更具体。",
+      "root": "前缀 re-(再、重新，拉丁 re-，同源 rebuild 重建) + 词根 alloc-(分配，拉丁 ad 向 + locare 放置，同源 allocate 分配、location 位置) + 后缀 -ate(动词化) → 再次放置 → 重新分配",
+      "d": "2026-12-13"
+    },
+    {
+      "w": "avert",
+      "ph": "/əˈvɜːt/",
+      "m": "避免；防止(危机)发生",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to prevent something bad from happening, especially a crisis, shutdown or disaster",
+      "defs": [
+        {
+          "cn": "避免",
+          "en": "to prevent something bad from happening",
+          "pos": "v."
+        },
+        {
+          "cn": "防止(危机)",
+          "en": "to stop a crisis before it occurs",
+          "pos": "v."
+        },
+        {
+          "cn": "转移(目光)",
+          "en": "to turn your eyes or attention away",
+          "pos": "v."
+        }
+      ],
+      "col": "avert a shutdown 避免停摆 · avert a crisis 避免危机 · avert disaster 避免灾难 · avert one's eyes 移开目光",
+      "ex": "The US president signed a short-term funding bill, averting a government shutdown just before the holidays.",
+      "exZh": "美国总统签署短期拨款法案，在假期前避免了政府停摆。",
+      "ex2": "Quick maintenance checks can avert costly equipment failures on the factory floor.",
+      "ex2Zh": "快速的维护检查能避免车间里代价高昂的设备故障。",
+      "t": "特朗普签署短期拨款法案，避免美国政府停摆，市场把这一动作视为 avert 财政悬崖的临时缓冲，但长期预算分歧仍未解决。\n词义辨析：avert 强调事前阻止坏事，avoid 更泛；avert one's eyes（移开目光）是另一常见义，注意语境。",
+      "root": "前缀 a-(=ab 离开，拉丁 ab，同源 absent 缺席) + 词根 vert-(转，拉丁 vertere 转，同源 convert 转换、reverse 反转) → 把坏事转开 → 避免、防止",
+      "d": "2026-12-13"
+    },
+    {
+      "w": "quantum",
+      "ph": "/ˈkwɒntəm/",
+      "m": "量子；量子的",
+      "c": "tech",
+      "pos": "adj.",
+      "en": "relating to the smallest units of energy or matter; used in advanced computing and physics contexts",
+      "defs": [
+        {
+          "cn": "量子",
+          "en": "a discrete unit of energy or matter",
+          "pos": "n."
+        },
+        {
+          "cn": "量子的",
+          "en": "relating to quantum physics or computing",
+          "pos": "adj."
+        },
+        {
+          "cn": "重大飞跃",
+          "en": "a sudden large increase or leap",
+          "pos": "n."
+        }
+      ],
+      "col": "quantum computing 量子计算 · quantum technology 量子科技 · quantum leap 巨大飞跃 · quantum physics 量子物理",
+      "ex": "The 2026 quantum technology and industry conference opened in Hefei, drawing researchers and investors.",
+      "exZh": "2026量子科技和产业大会在合肥开幕，吸引研究者与投资者参加。",
+      "ex2": "Moving from paper records to a digital archive felt like a quantum leap for the small office.",
+      "ex2Zh": "从纸质记录转向数字档案，对这家小办公室而言像是巨大飞跃。",
+      "t": "2026量子科技和产业大会在合肥开幕，量子计算与产业化应用成为焦点，资本与政策正加速涌入这一前沿赛道。\n固定搭配 quantum leap（巨大飞跃）常被借用于商业写作，形容技术或业绩的跨越式提升，比 big jump 更有分量。",
+      "root": "词根 quant-(多少、量，拉丁 quantus 多大的，同源 quantity 数量、quantify 量化) + 后缀 -um(拉丁中性名词词尾) → 一份确定的量 → 量子",
+      "d": "2026-12-13"
     }
   ],
   "preview": {
-    "hook": "围绕[tariff|tariff]与[budget|budget]的博弈在年末再度升温：美方拟对部分[aerospace|aerospace]零部件加征新税，同时以[subsidy|subsidy]扶持本土[chip|chip]产线，试图拉拢盟友形成[consensus|consensus]；但欧洲与亚洲多国倾向[coordinate|coordinate]政策节奏，避免各自为战，市场则担心此举抬高终端[consumption|consumption]成本，让年末本就脆弱的复苏预期再添变数。",
+    "hook": "今天的故事从华盛顿的一纸短期拨款法案讲起——它 [avert|avert] 了政府停摆，也让市场在假期前松一口气；同一时间，北京的政策解读把焦点放在如何 [stimulate|stimulate] 内需、把信贷 [reallocate|reallocate] 到消费端，机构反复强调经济仍具 [resilient|resilient] 的底色。外交与贸易线上，G20 峰会前的 [bilateral|bilateral] 沟通被视作风向标；实体层面，马来西亚东海岸铁路首段开通，被寄望 [accelerate|accelerate] 沿线物流。科技赛道也没闲着，合肥的量子科技大会把 [quantum|quantum] 产业化推上台面，资本开始计算这笔投入能否 [outweigh|outweigh] 早期押注。对企业与职场人来说，预算收紧的年份里，谁能用有限资源 stimulate 团队、把力气 reallocate 到关键处，谁就更可能平安过冬。",
     "impact": ""
   }
 }

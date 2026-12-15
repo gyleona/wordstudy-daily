@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-14",
+  "updated_on": "2026-12-16",
   "quote": {
-    "en": "Read the data, revise the plan, and keep your footing through the noise.",
-    "zh": "读懂数据，修正计划，在喧嚣中站稳脚跟。"
+    "en": "Learn steadily today; let quiet effort compound into tomorrow's advantage.",
+    "zh": "今天稳步学习，让安静的努力复利成明天的优势。"
   },
   "story": {
-    "en": "A [turbulent|turbulent] diplomatic week opened as Xi Jinping arrived in the United States for the G20 summit, with the White House lowering expectations for a Xi-Trump meeting and Trump not personally greeting him at the airport. Ursula von der Leyen and Antonio Costa met Xi and urged support for a credible path to peace in Ukraine, while Russian Foreign Minister Lavrov reached Miami after a 21-hour-20-minute detour flight, with Putin set to join the summit online. Beijing also conferred with non-Party figures, as Li Ganjie relayed the spirit of the Central Economic Work Conference. China successfully launched the 31st batch of low-orbit [satellite|satellite] internet satellites, and the first section of the Malaysia East Coast Railway opened, its tunnel bored by Chinese-made shield machines. Domestically, soldiers were [dispatch|dispatch] to earthquake relief in Gansu and Ningxia, and Jilin rolled out smart systems and a data team to improve environmental enforcement, a quiet [overhaul|overhaul] of oversight. A former Sichuan Airlines executive, Xu Yun, is under investigation, adding to a widening [audit|audit] of state-linked firms. November financial data pointed to credit supply adapting to changing financing structures, while analysts read the conference's three lists for a clearer [outlook|outlook] on policy. The market's [contingency|contingency] planning now hinges on how far the G20 can steady a fraught year. The judges will [confer|confer] before announcing the winner of the economics essay prize.",
-    "cn": "本周局势动荡，习近平抵美出席G20峰会，特朗普未亲自接机，白宫降低对“习特会”的期待；冯德莱恩、科斯塔会见习近平，呼吁支持通往乌克兰和平的可信路径。俄外长拉夫罗夫专机绕飞“不友好国家”耗时21小时20分钟抵达迈阿密，普京将线上参会。李干杰受中共中央委托向党外人士通报中央经济工作会议精神，与各方[商议|confer]经济部署。\n\n我国成功发射[卫星|satellite]互联网低轨31组卫星，马来西亚东海岸铁路首段开通，中国造盾构机打通东南亚最长铁路隧道。人民子弟兵被[派遣|dispatch]投入甘肃、宁夏抗震救灾；吉林建智慧系统、组“数据战队”，以多举措推动环境执法提质增效，被视为监管的一次全面改革。四川航空集团原副总经理徐云接受[审计|audit]调查，反映对国企的[审计|audit]持续加码。\n\n11月金融数据“出炉”，金融供给将更适应融资结构变化；弘尚资产武林从“三张清单”解读中央经济工作会议，为明年政策[前景|outlook]提供线索。伊朗打击科威特美军基地并强调管控霍尔木兹海峡，哈马斯批评以色列新外长涉加沙言论，外交部关注塞尔维亚军工厂爆炸。各方正为可能的意外情况准备[应急方案|contingency]。 面对[动荡|turbulent]不安的市场环境，政府决定对金融监管体系进行全面[改革|overhaul]，以稳定投资者信心。"
+    "en": "The central economic work conference has put AI's effect on jobs at the centre of next year's agenda. Officials said the meeting would weigh how technology may [displace|displace] workers, while several companies pledged to answer the \"technology for good\" question with practice. Separately, the statistics bureau briefed on the growth [prospect|prospect] for next year, a message that quickly made [headline|headline] news across financial media. On the global stage, the G20 summit opened with growth in focus, and China's leader offered prescriptions for global growth on day one. The policy mood is one of [overhaul|overhaul]: standards for power banks are being revised, and consumers worry about the cost of frequent replacement. In Asia, Thailand is pushing vehicle emission rules to [curb|curb] PM2.5 pollution, a reminder that environmental rules carry economic [repercussion|repercussion] for carmakers. At home, chip maker Hygon said training ability, ecosystem and security all matter for domestic [compute|compute], while a new flagship SUV collected more than 5,800 orders in its first hour. Officials insist the economy still has [momentum|momentum] entering next year.",
+    "cn": "全球经济正进入新阶段，各国决策者正评估对沿用已久的监管体系进行[全面改革|overhaul]，以适应更紧密的互联互通。近期通胀降温与贸易流向不均的数据，为跨境投资重新注入[势头|momentum]，分析人士也在讨论新技术能否带来更高的生产率[前景|prospect]。\n\n争论焦点在于如何[抑制|curb]投机过热而不扼杀增长。监管机构警告，任何失误都可能引发信贷市场的[连锁影响|repercussion]，而自动化[取代|displace]岗位的速度可能快于再培训计划。该议题已成为董事会与议会的[头条新闻|headline]，相关机构呼吁在数据与资本流动方面制定更清晰的规则。\n\n各方关注点转向经济体能够建设并共享多少[计算|compute]。官员强调，稳健而非限制性的监管将决定复苏能否持续；未来数月将检验合作能否跟上变化的步伐。"
   },
   "words": [
     {
@@ -27419,271 +27419,271 @@
     },
     {
       "w": "overhaul",
-      "ph": "/ˌəʊvəˈhɔːl/",
-      "m": "n./v. 大修；全面改革(制度或政策)",
-      "c": "work",
-      "pos": "n.",
-      "en": "a thorough examination and repair or reform of a system, policy or workplace practice",
+      "ph": "/ˌoʊvərˈhɔːl/",
+      "m": "(制度/体系)全面改革；彻底检修",
+      "c": "politics",
+      "pos": "v. / n.",
+      "en": "to change a system or policy completely in order to improve it; a complete redesign",
       "defs": [
         {
-          "cn": "大修；全面改革",
-          "en": "a complete change or reform of a system or policy",
-          "pos": "n."
+          "cn": "(制度/体系)全面改革",
+          "en": "to reform a system or policy thoroughly",
+          "pos": "v."
         },
         {
           "cn": "彻底检修",
-          "en": "to examine and repair something thoroughly",
+          "en": "to examine and repair equipment completely",
           "pos": "v."
         },
         {
-          "cn": "制度重塑",
-          "en": "a major restructuring of rules or processes",
+          "cn": "全面改革方案",
+          "en": "a complete redesign of a system or structure",
           "pos": "n."
         }
       ],
-      "col": "a policy overhaul 政策全面改革 · overhaul the system 彻底改革制度 · a complete overhaul 全面大修 · overhaul procedures 重塑流程",
-      "ex": "The finance ministry signalled an overhaul of lending rules after November's data showed a shifting financing mix.",
-      "exZh": "11月数据显示融资结构变化后，财政部暗示将全面改革信贷规则。",
-      "ex2": "Our team is planning an overhaul of onboarding to cut paperwork and speed up hiring.",
-      "ex2Zh": "我们团队正计划全面改革入职流程，以减少文书、加快招聘。",
-      "t": "11月金融数据“出炉”后，监管层释放信号：金融供给要更加适应融资结构变化，一场信贷与融资规则的 overhaul 已在酝酿。\n职场联想：部门流程臃肿时，说 an overhaul of procedures，比 reform 更带“彻底拆开重修”的画面感。",
-      "root": "前缀 over-(越过、彻底，古英语 ofer，同源 overdo/overload) + 词根 haul(拉、拖，古法语 haler，同源 haulage) → 全身上下彻底拉一遍 → 大修、全面改革",
-      "d": "2026-12-14"
+      "col": "a regulatory overhaul 监管全面改革 · overhaul the tax code 全面修订税法 · an overhaul of standards 标准的全面更新 · major overhaul 大修",
+      "ex": "Officials said the central economic work conference would focus on an overhaul of policies to support next year's growth.",
+      "exZh": "官员表示，中央经济工作会议将聚焦支持明年增长的政策全面改革。",
+      "ex2": "The power bank standard is due for an overhaul, but consumers worry about the cost of replacing devices.",
+      "ex2Zh": "充电宝标准即将全面修订，但消费者担心更换设备的成本。",
+      "t": "中央经济工作会议把明年增长前景摆上桌面，官方在G20峰会首日也为“全球增长”开出良方，一场围绕AI就业影响与产业政策的 overhaul 正在酝酿。\n职场里 overhaul 常指流程大改：a full overhaul of the review process（评审流程彻底重构），比 reform 更强调“拆开重装”。",
+      "root": "前缀 over-(越过、彻底，古英语 ofer，同源 overdo) + 词根 haul(拉、拖，古法语 haler，同源 haulage 拖运) → 把东西整个拉过来检查 → 彻底检修、全面改革",
+      "d": "2026-12-16"
     },
     {
-      "w": "confer",
-      "ph": "/kənˈfɜː(r)/",
-      "m": "v. 商议；授予(权力或称号)",
+      "w": "momentum",
+      "ph": "/moʊˈmentəm/",
+      "m": "势头；增长动能；推进力",
+      "c": "econ",
+      "pos": "n.",
+      "en": "the force that keeps a process or market moving forward; growing strength in economic activity",
+      "defs": [
+        {
+          "cn": "势头",
+          "en": "the force that keeps something moving forward",
+          "pos": "n."
+        },
+        {
+          "cn": "增长动能",
+          "en": "rising strength in an economy or market",
+          "pos": "n."
+        },
+        {
+          "cn": "推进力",
+          "en": "physical force gained by motion",
+          "pos": "n."
+        }
+      ],
+      "col": "gain momentum 获得动能 · lose momentum 失去势头 · build momentum 积蓄势头 · market momentum 市场动能",
+      "ex": "The statistics bureau said the economy still has momentum going into next year despite external pressure.",
+      "exZh": "统计局表示，尽管外部压力犹存，经济进入明年仍具动能。",
+      "ex2": "The new flagship SUV gathered momentum within an hour, with more than 5,800 orders placed.",
+      "ex2Zh": "新旗舰SUV上市一小时便积聚势头，订单突破5800台。",
+      "t": "国家统计局谈明年经济增长前景时强调“稳”字当头，市场关注这股 momentum 能否延续；G20峰会上各方也围绕全球增长寻找新动能。\n记忆法：momentum 与 moment 同源，都是“动”的概念——短期的 moment 是瞬间，持续的 momentum 是势头。",
+      "root": "词根 mov/mot(移动，拉丁 movere，同源 move/motion) + 后缀 -mentum(名词后缀，表结果) → 推动的结果 → 动能、势头",
+      "d": "2026-12-16"
+    },
+    {
+      "w": "prospect",
+      "ph": "/ˈprɑːspekt/",
+      "m": "前景；预期；展望",
+      "c": "econ",
+      "pos": "n.",
+      "en": "the possibility or expectation that something will happen, esp. in economic forecasts",
+      "defs": [
+        {
+          "cn": "前景",
+          "en": "the chance that something good will happen",
+          "pos": "n."
+        },
+        {
+          "cn": "预期",
+          "en": "an expectation about future conditions",
+          "pos": "n."
+        },
+        {
+          "cn": "展望",
+          "en": "a forecast of future trends",
+          "pos": "n."
+        }
+      ],
+      "col": "growth prospect 增长前景 · economic prospect 经济前景 · job prospect 就业前景 · bright prospect 光明前景",
+      "ex": "The statistics bureau's briefing on next year's growth prospect drew close attention from investors.",
+      "exZh": "统计局关于明年增长前景的发布会受到投资者密切关注。",
+      "ex2": "Graduates are weighing job prospects in AI-related roles against traditional positions.",
+      "ex2Zh": "毕业生正在权衡AI相关岗位与传统岗位的就业前景。",
+      "t": "国家统计局专门就明年经济增长 prospect 答问，市场把它当作判断政策力度的风向标；G20峰会上“全球增长”同样成为关键词。\n区分 prospect 与 perspective：前者是“前景/可能性”，后者是“视角”，一个看未来，一个看角度。",
+      "root": "前缀 pro-(向前，拉丁 pro，同源 proceed) + 词根 spect(看，拉丁 specere，同源 inspect/spectator) → 向前看 → 前景、展望",
+      "d": "2026-12-16"
+    },
+    {
+      "w": "curb",
+      "ph": "/kɜːrb/",
+      "m": "抑制；控制；约束",
       "c": "politics",
+      "pos": "v. / n.",
+      "en": "to limit or control something undesirable, such as pollution or spending",
+      "defs": [
+        {
+          "cn": "抑制",
+          "en": "to limit or restrain something undesirable",
+          "pos": "v."
+        },
+        {
+          "cn": "控制",
+          "en": "to keep something within limits",
+          "pos": "v."
+        },
+        {
+          "cn": "约束措施",
+          "en": "a restraint or limitation on activity",
+          "pos": "n."
+        }
+      ],
+      "col": "curb emissions 抑制排放 · curb inflation 抑制通胀 · curb spending 控制开支 · put a curb on 对…加以约束",
+      "ex": "Thailand is moving faster on vehicle emission rules to curb PM2.5 pollution.",
+      "exZh": "泰国正加快汽车减排步伐，以抑制PM2.5污染。",
+      "ex2": "Regulators may curb risky lending as credit growth picks up.",
+      "ex2Zh": "随着信贷增长加快，监管机构可能抑制高风险放贷。",
+      "t": "泰国加快推进汽车减排以 curb PM2.5 污染，是亚洲政策层面对环境议题的最新回应；国内则关注充电宝标准更新后如何控制消费者负担。\ncurb 原指马嚼子，引申为“勒住”——curb inflation 就是给通胀套上缰绳。",
+      "root": "词源为古法语 courbe(弯曲，拉丁 curvus，同源 curve 曲线) → 弯曲的马嚼子 → 勒住、抑制",
+      "d": "2026-12-16"
+    },
+    {
+      "w": "repercussion",
+      "ph": "/ˌriːpərˈkʌʃn/",
+      "m": "(事件的)连锁影响；反响",
+      "c": "econ",
+      "pos": "n.",
+      "en": "an indirect and usually unwelcome effect that spreads from an event, often in markets or policy",
+      "defs": [
+        {
+          "cn": "连锁影响",
+          "en": "an indirect effect spreading from an event",
+          "pos": "n."
+        },
+        {
+          "cn": "反响",
+          "en": "a strong reaction to something that happened",
+          "pos": "n."
+        },
+        {
+          "cn": "后果",
+          "en": "a negative consequence felt later",
+          "pos": "n."
+        }
+      ],
+      "col": "economic repercussion 经济连锁影响 · serious repercussion 严重后果 · have repercussions for 对…产生连锁影响 · global repercussion 全球性反响",
+      "ex": "Analysts warned that slower global growth could have repercussions for export-heavy economies.",
+      "exZh": "分析师警告，全球增长放缓可能对出口型经济体产生连锁影响。",
+      "ex2": "The store-closure wave at a hot-pot chain had immediate repercussions for its franchise partners.",
+      "ex2Zh": "某麻辣烫连锁的关店潮对其加盟伙伴产生了直接影响。",
+      "t": "中央经济工作会议关注AI对就业的 repercussion，企业以“科技向善”作答；G20峰会上各方也担心增长乏力带来的连锁反应。\nrepercussion 常与 effect 混用，但前者更强调“反弹回来的后果”，多用于负面语境。",
+      "root": "前缀 re-(回、再，拉丁 re，同源 return) + 词根 percuss(敲打，拉丁 percutere，同源 percussion 打击乐) + 后缀 -ion(名词) → 敲回去的反响 → 连锁影响",
+      "d": "2026-12-16"
+    },
+    {
+      "w": "displace",
+      "ph": "/dɪsˈpleɪs/",
+      "m": "取代；使(人)失去岗位；迫使离开",
+      "c": "work",
       "pos": "v.",
-      "en": "to discuss and exchange views, or to grant a right or title, esp. in diplomatic and legal contexts",
+      "en": "to take the place of someone or something, esp. workers replaced by technology",
       "defs": [
         {
-          "cn": "商议；磋商",
-          "en": "to discuss something with others before deciding",
+          "cn": "取代",
+          "en": "to take the place of something else",
           "pos": "v."
         },
         {
-          "cn": "授予(权力/称号)",
-          "en": "to grant a right, power or title to someone",
+          "cn": "使失去岗位",
+          "en": "to force workers out of jobs",
           "pos": "v."
         },
         {
-          "cn": "交换意见",
-          "en": "to exchange views in a formal meeting",
+          "cn": "迫使离开",
+          "en": "to force people to leave their homes or places",
           "pos": "v."
         }
       ],
-      "col": "confer with allies 与盟友磋商 · confer a mandate 授予授权 · confer on policy 就政策交换意见 · confer a title 授予称号",
-      "ex": "EU leaders met Xi in the US to confer on a credible path toward peace in Ukraine.",
-      "exZh": "欧盟领导人赴美会见习近平，就通往乌克兰和平的可信路径交换意见。",
-      "ex2": "The board will confer authority on the new CFO to renegotiate supplier contracts.",
-      "ex2Zh": "董事会将授予新任首席财务官重新谈判供应商合同的权限。",
-      "t": "冯德莱恩、科斯塔会见习近平，呼吁支持通往乌克兰和平的可信路径，双方就这一议题 confer，外交磋商的措辞格外谨慎。\n职场用法：老板 confer authority on you（授权给你），和 consult（咨询）不同，重点在正式授予或共同商议。",
-      "root": "前缀 con-(共同，拉丁 con-，同源 connect/convene) + 词根 fer(带来，拉丁 ferre，同源 transfer/refer) → 把意见带到一起 → 商议；引申为把权力带来 → 授予",
-      "d": "2026-12-14"
+      "col": "displace workers 取代工人 · be displaced by AI 被AI取代 · displace traditional jobs 取代传统岗位 · displaced families 流离失所的家庭",
+      "ex": "The central economic work conference flagged how AI may displace workers and reshape hiring.",
+      "exZh": "中央经济工作会议指出AI可能取代工人并重塑招聘格局。",
+      "ex2": "Automation could displace routine tasks, pushing staff toward higher-value roles.",
+      "ex2Zh": "自动化可能取代常规任务，推动员工转向更高价值的岗位。",
+      "t": "中央经济工作会议专门讨论AI对就业的影响，多家企业以实践回应“科技向善”，核心问题正是技术会不会 displace 大量岗位。\n职场句：New tools rarely displace whole teams overnight; they displace tasks first.（新工具很少一夜取代整个团队，先被取代的是任务。）",
+      "root": "前缀 dis-(分离、离开，拉丁 dis，同源 dismiss) + 词根 plac(放置，拉丁 placere，同源 place/placement) → 从原位挪走 → 取代、使离开",
+      "d": "2026-12-16"
     },
     {
-      "w": "dispatch",
-      "ph": "/dɪˈspætʃ/",
-      "m": "n./v. 派遣；发送；调度指令",
-      "c": "work",
-      "pos": "n.",
-      "en": "to send someone or something quickly to a place; also a message or order sent for action",
+      "w": "headline",
+      "ph": "/ˈhedlaɪn/",
+      "m": "头条新闻；标题；成为头条",
+      "c": "news",
+      "pos": "n. / v.",
+      "en": "the title of a news story; to be the main news item",
       "defs": [
         {
-          "cn": "派遣；发送",
-          "en": "to send people or goods quickly to a destination",
+          "cn": "头条新闻",
+          "en": "the main news story of the day",
+          "pos": "n."
+        },
+        {
+          "cn": "标题",
+          "en": "the title printed above a news report",
+          "pos": "n."
+        },
+        {
+          "cn": "成为头条",
+          "en": "to be featured as the leading news item",
           "pos": "v."
-        },
-        {
-          "cn": "调度指令；快讯",
-          "en": "an official message or news report sent quickly",
-          "pos": "n."
-        },
-        {
-          "cn": "调度；分派",
-          "en": "to assign tasks or resources for action",
-          "pos": "v."
         }
       ],
-      "col": "dispatch a team 派遣团队 · dispatch a message 发送消息 · dispatch orders 下达调度指令 · news dispatch 新闻快讯",
-      "ex": "The firm will dispatch a negotiating team to Miami before the G20 finance talks begin.",
-      "exZh": "公司将在G20财金磋商开始前派遣谈判团队前往迈阿密。",
-      "ex2": "Managers dispatch tasks through the new dashboard so nothing slips through.",
-      "ex2Zh": "管理者通过新看板分派任务，确保没有遗漏。",
-      "t": "俄外长拉夫罗夫抵达迈阿密、专机绕飞耗时21小时20分钟，普京将线上参加G20峰会——外交团队的 dispatch 与行程安排本身就是信号。\n职场类比：把任务 dispatch 给合适的人，比 assign 更强调“快速发出去、立刻执行”。",
-      "root": "前缀 dis-(分开，拉丁 dis-，同源 distribute/dismiss) + 词根 patch(源自意大利语 dispacciare，与法语 dépêcher 同源) → 迅速解开、送出 → 派遣、发送、调度",
-      "d": "2026-12-14"
+      "col": "make headlines 登上头条 · headline news 头条新闻 · grab headlines 抢占头条 · headline figure 头条数据",
+      "ex": "The statistics bureau's growth outlook made headlines across financial media.",
+      "exZh": "统计局的经济增长展望登上各大财经媒体头条。",
+      "ex2": "The new SUV's launch price made headlines within an hour of its release.",
+      "ex2Zh": "新SUV的上市价格在发布一小时内成为头条。",
+      "t": "统计局谈明年增长前景、中央经济工作会议关注AI就业，两条消息同时登上财经 headline；充电宝标准迭代也因消费者担忧而成为热议话题。\nheadline 也可作动词：The deal headlined the morning briefing（这笔交易成了早间简报的头条）。",
+      "root": "head(头，古英语 hēafod，同源 head 头部) + line(行、字行，拉丁 linea，同源 line 线) → 报纸最上面那一行 → 头条标题",
+      "d": "2026-12-16"
     },
     {
-      "w": "outlook",
-      "ph": "/ˈaʊtlʊk/",
-      "m": "n. 前景；展望；观点",
-      "c": "econ",
-      "pos": "n.",
-      "en": "the expected future situation for a market or economy; also a person's view or attitude",
-      "defs": [
-        {
-          "cn": "前景；展望",
-          "en": "the expected future condition of a market or economy",
-          "pos": "n."
-        },
-        {
-          "cn": "观点；看法",
-          "en": "a person's attitude or way of seeing things",
-          "pos": "n."
-        },
-        {
-          "cn": "远景；视野",
-          "en": "a view or prospect over a distance",
-          "pos": "n."
-        }
-      ],
-      "col": "economic outlook 经济前景 · outlook for lending 信贷展望 · positive outlook 乐观前景 · change one's outlook 改变看法",
-      "ex": "November's financial data left the outlook for lending growth more dependent on financing structure.",
-      "exZh": "11月金融数据使信贷增长前景更取决于融资结构的变化。",
-      "ex2": "Her outlook on remote work shifted after the team cut its commute costs.",
-      "ex2Zh": "团队削减通勤成本后，她对远程工作的看法发生了转变。",
-      "t": "11月金融数据“出炉”，市场对信贷的 outlook 从“看总量”转向“看融资结构”，金融供给料将更加适应这一变化。\n记忆点：outlook 既是“经济前景”，也是“个人看法”，都指“向外看出去的样子”。",
-      "root": "前缀 out-(向外，古英语 ūt，同源 outside/outward) + 词根 look(看，古英语 lōcian) → 向外看 → 视野、前景、看法",
-      "d": "2026-12-14"
-    },
-    {
-      "w": "audit",
-      "ph": "/ˈɔːdɪt/",
-      "m": "n./v. 审计；审查；查账",
-      "c": "econ",
-      "pos": "n.",
-      "en": "an official examination of financial records or processes; to examine accounts or conduct a review",
-      "defs": [
-        {
-          "cn": "审计；查账",
-          "en": "an official examination of financial records",
-          "pos": "n."
-        },
-        {
-          "cn": "审查；核查",
-          "en": "to review processes or conduct for compliance",
-          "pos": "v."
-        },
-        {
-          "cn": "审计报告",
-          "en": "a formal audit report or review",
-          "pos": "n."
-        }
-      ],
-      "col": "internal audit 内部审计 · audit trail 审计轨迹 · conduct an audit 开展审计 · audit the accounts 查账",
-      "ex": "The group ordered an audit of its financing flows after November's data raised questions.",
-      "exZh": "11月数据引发疑问后，该集团下令审计其融资流向。",
-      "ex2": "Before the merger, the buyer will audit the target's payroll and supplier contracts.",
-      "ex2Zh": "合并前，买方将审计目标公司的薪酬与供应商合同。",
-      "t": "四川航空集团原副总经理徐云接受审查调查，国企高管的 audit 与合规审查再度成为焦点，与11月金融数据一起牵动市场神经。\n职场联想：audit 是“查账”，review 是“复盘”，前者带正式取证意味，别混用。",
-      "root": "词根 aud(听，拉丁 audire，同源 audio/audience) + 后缀 -it(拉丁 -itus，过去分词) → 听人陈述账目 → 审计、查账",
-      "d": "2026-12-14"
-    },
-    {
-      "w": "turbulent",
-      "ph": "/ˈtɜːbjələnt/",
-      "m": "adj. 动荡的；不稳定的；混乱的",
-      "c": "econ",
-      "pos": "adj.",
-      "en": "unstable, disorderly or marked by sudden change, esp. in markets or political situations",
-      "defs": [
-        {
-          "cn": "动荡的；不稳定的",
-          "en": "marked by instability or sudden change",
-          "pos": "adj."
-        },
-        {
-          "cn": "混乱的；骚动的",
-          "en": "disorderly or full of conflict",
-          "pos": "adj."
-        },
-        {
-          "cn": "(市场)剧烈波动的",
-          "en": "experiencing sharp market swings",
-          "pos": "adj."
-        }
-      ],
-      "col": "turbulent markets 动荡市场 · turbulent times 动荡时期 · turbulent flows 湍流 · a turbulent year 动荡的一年",
-      "ex": "Analysts warned that a turbulent financing environment could slow lending into 2027.",
-      "exZh": "分析师警告，动荡的融资环境可能拖慢2027年的信贷投放。",
-      "ex2": "She kept her team calm through a turbulent quarter of shifting priorities.",
-      "ex2Zh": "在优先事项不断变化的动荡季度里，她让团队保持冷静。",
-      "t": "11月金融数据“出炉”之际，市场对融资结构变化议论纷纷，机构称今年的信贷环境颇为 turbulent，预测难度上升。\n对比记忆：turbulent（动荡）↔ stable（稳定），词根 turb 就是“搅动”，像被搅浑的水。",
-      "root": "词根 turb(搅动、混乱，拉丁 turbare，同源 disturb/turbine) + 后缀 -ulent(充满…的，拉丁 -ulentus) → 充满搅动 → 动荡的、不稳定的",
-      "d": "2026-12-14"
-    },
-    {
-      "w": "satellite",
-      "ph": "/ˈsætəlaɪt/",
-      "m": "n. 卫星；附属机构；卫星城",
+      "w": "compute",
+      "ph": "/kəmˈpjuːt/",
+      "m": "计算；算力(计算能力)",
       "c": "tech",
-      "pos": "n.",
-      "en": "a man-made object orbiting Earth for communication or data; also a dependent body or branch",
+      "pos": "v. / n.",
+      "en": "to calculate; (n.) computing power, esp. in AI and chip contexts",
       "defs": [
         {
-          "cn": "卫星",
-          "en": "a man-made object placed in orbit around Earth",
+          "cn": "计算",
+          "en": "to calculate a number or result",
+          "pos": "v."
+        },
+        {
+          "cn": "算力",
+          "en": "computing power available for processing",
           "pos": "n."
         },
         {
-          "cn": "附属机构；卫星城",
-          "en": "a dependent organization or subordinate city",
-          "pos": "n."
-        },
-        {
-          "cn": "卫星的",
-          "en": "relating to a satellite or orbiting device",
-          "pos": "adj."
+          "cn": "运算",
+          "en": "to process data by machine",
+          "pos": "v."
         }
       ],
-      "col": "satellite internet 卫星互联网 · launch a satellite 发射卫星 · satellite campus 卫星校区 · satellite data 卫星数据",
-      "ex": "China successfully launched another batch of low-orbit satellite internet craft this week.",
-      "exZh": "中国本周成功发射了又一批低轨卫星互联网卫星。",
-      "ex2": "The bank opened a satellite office near the port to serve exporters faster.",
-      "ex2Zh": "银行在港口附近开设了卫星办事处，以便更快服务出口商。",
-      "t": "新华网报道，我国成功发射卫星互联网低轨31组卫星，低轨 satellite 网络建设继续提速，为偏远地区通信补网。\n职场类比：satellite office（卫星办事处）与总部相对，规模小但功能独立，和卫星一样“绕着主星转”。",
-      "root": "词根 satellit(随从、护卫，拉丁 satelles/satellitis) + 后缀 -e → 跟随主星运转的随从 → 卫星；引申为附属机构",
-      "d": "2026-12-14"
-    },
-    {
-      "w": "contingency",
-      "ph": "/kənˈtɪndʒənsi/",
-      "m": "(n.)应急方案；偶发事件；意外情况",
-      "c": "work",
-      "pos": "n.",
-      "en": "a possible future event that must be planned for, or the plan itself; common in risk, budget, and workplace planning",
-      "defs": [
-        {
-          "cn": "应急方案",
-          "en": "a plan prepared for a possible future event",
-          "pos": "n."
-        },
-        {
-          "cn": "偶发事件",
-          "en": "an unexpected event that may or may not happen",
-          "pos": "n."
-        },
-        {
-          "cn": "(预算)备用金",
-          "en": "a reserve of money kept for unexpected costs",
-          "pos": "n."
-        }
-      ],
-      "col": "contingency plan 应急预案 · contingency fund 备用金 · a contingency for bad weather 应对恶劣天气的预案 · plan for every contingency 为各种意外做准备",
-      "ex": "Firms drawing up year-end plans are building a contingency for weaker credit demand next year.",
-      "exZh": "正在制定年末计划的企业正为明年信贷需求走弱预留应急方案。",
-      "ex2": "Every project team should keep a contingency in case a key supplier misses a deadline.",
-      "ex2Zh": "每个项目团队都应留有应急预案，以防关键供应商延误交期。",
-      "t": "中央经济工作会议精神通报后，多家机构从“三张清单”读政策，把明年信贷与融资结构变化列入 contingency 预案。\n职场用法：contingency plan 应急预案，比 backup plan 更正式，常用于汇报与合同。",
-      "root": "前缀 con-(共同，拉丁 com，同源 connect 连接) + 词根 ting(=tang 触碰，拉丁 tangere，同源 tangible 可触的) + 后缀 -ency(名词，拉丁 -entia) → 共同碰到的事 → 偶发事件、应急预案",
-      "d": "2026-12-14"
+      "col": "compute power 算力 · cloud compute 云端算力 · compute capacity 计算能力 · edge compute 边缘计算",
+      "ex": "Domestic chip makers say training ability, ecosystem and security all matter for homegrown compute.",
+      "exZh": "国产芯片厂商表示，训练能力、生态与安全对国产算力都缺一不可。",
+      "ex2": "Enterprises are renting cloud compute to train models without buying hardware.",
+      "ex2Zh": "企业正租用云端算力训练模型，而无需自购硬件。",
+      "t": "海光信息谈国产算力新挑战，指出训练能力、生态与安全缺一不可；中央经济工作会议关注AI就业影响，背后都离不开 compute 的支撑。\n区分 compute 与 calculation：前者偏“算力/机器运算”，后者偏“具体的一次计算”。",
+      "root": "前缀 com-(共同、一起，拉丁 com，同源 combine) + 词根 put(计算、思考，拉丁 putare，同源 reputation 原义“反复思量”) → 合起来算 → 计算、算力",
+      "d": "2026-12-16"
     }
   ],
   "preview": {
-    "hook": "在[turbulent|turbulent]全球金融环境下，监管机构宣布对银行业全面改革方案进行[audit|audit]，并与各方[confer|confer]后[dispatch|dispatch]特别工作组进驻多家[satellite|satellite]，同时将2027年[outlook|outlook]纳入评估框架。 面对经济下行压力，政府决定对税收体系进行全面[彻底改革|overhaul]，同时预留专项资金以应对各类[突发情况|contingency]。",
+    "hook": "今天的故事从中央经济工作会议说起：会议把AI对就业的影响摆上桌，讨论技术会不会 [displace|displace] 大量岗位，多家企业以“科技向善”作答；国家统计局同时就明年增长 [prospect|prospect] 答问，相关表态很快成为财经 [headline|headline]。外部看，G20峰会首日聚焦全球增长，中方开出良方；国内充电宝标准迭代引发成本担忧，一场围绕标准的 [overhaul|overhaul] 正在推进。泰国加快汽车减排以 [curb|curb] PM2.5 污染，提醒环境规则也有经济 [repercussion|repercussion]；海光信息谈国产算力，强调训练能力、生态与安全缺一不可，[compute|compute] 成为关键词，而新旗舰SUV一小时大定破5800台，显示需求端仍有 [momentum|momentum]。",
     "impact": ""
   }
 }

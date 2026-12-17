@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-17",
   "quote": {
-    "en": "Learn steadily today; let quiet effort compound into tomorrow's advantage.",
-    "zh": "今天稳步学习，让安静的努力复利成明天的优势。"
+    "en": "Each hard day of practice quietly builds the skill you will need tomorrow.",
+    "zh": "每一次刻苦练习，都在悄悄锻造你明天所需的能力。"
   },
   "story": {
-    "en": "The central economic work conference has put AI's effect on jobs at the centre of next year's agenda. Officials said the meeting would weigh how technology may [displace|displace] workers, while several companies pledged to answer the \"technology for good\" question with practice. Separately, the statistics bureau briefed on the growth [prospect|prospect] for next year, a message that quickly made [headline|headline] news across financial media. On the global stage, the G20 summit opened with growth in focus, and China's leader offered prescriptions for global growth on day one. The policy mood is one of [overhaul|overhaul]: standards for power banks are being revised, and consumers worry about the cost of frequent replacement. In Asia, Thailand is pushing vehicle emission rules to [curb|curb] PM2.5 pollution, a reminder that environmental rules carry economic [repercussion|repercussion] for carmakers. At home, chip maker Hygon said training ability, ecosystem and security all matter for domestic [compute|compute], while a new flagship SUV collected more than 5,800 orders in its first hour. Officials insist the economy still has [momentum|momentum] entering next year.",
-    "cn": "全球经济正进入新阶段，各国决策者正评估对沿用已久的监管体系进行[全面改革|overhaul]，以适应更紧密的互联互通。近期通胀降温与贸易流向不均的数据，为跨境投资重新注入[势头|momentum]，分析人士也在讨论新技术能否带来更高的生产率[前景|prospect]。\n\n争论焦点在于如何[抑制|curb]投机过热而不扼杀增长。监管机构警告，任何失误都可能引发信贷市场的[连锁影响|repercussion]，而自动化[取代|displace]岗位的速度可能快于再培训计划。该议题已成为董事会与议会的[头条新闻|headline]，相关机构呼吁在数据与资本流动方面制定更清晰的规则。\n\n各方关注点转向经济体能够建设并共享多少[计算|compute]。官员强调，稳健而非限制性的监管将决定复苏能否持续；未来数月将检验合作能否跟上变化的步伐。"
+    "en": "Wall Street ended the session with all three major US indices higher as memory-chip stocks staged a rebound while gold and silver prices narrowed their losses, a signal that risk appetite may [recede|recede] further. The move came as the biomanufacturing industry's total scale broke through 1.25 trillion yuan, a figure that continues to [outstrip|outstrip] many analysts' earlier forecasts and is stoking fresh demand for talent and capital across the sector.\n\nRegulatory and governance news dominated the domestic agenda. The Supreme People's Court released typical cases on lawfully punishing duty-related money laundering, underscoring that [enforcement|enforcement] against such crimes is tightening, while Hunan's ecology and environment department expelled former deputy head Huang Yu from the Party and public office. Meanwhile, as the G20 summit speech by President Xi Jinping drew strong international resonance and Beijing offered a high assessment of the Xi-Trump meeting, one figure managed to [bolt|bolt] from the diplomatic pack: a Trump son-in-law who supervised the largest prisoner exchange since the Russia-Ukraine conflict began.\n\nDiplomatic and security tensions show no sign of easing. Trump questioned Zelensky's willingness to stop the war, and Zelensky shot back that the claim was nonsense; Israel's strike in southern Syria killed four UN peacekeepers; and the Philippines deployed over 12,000 police in the capital region ahead of a ruling on the vice-president's impeachment case. As new-media reforms [proliferate|proliferate] and the World Cup 2030 quota plan confirms Asia's eight direct slots, firms should not let short-term volatility [overshadow|overshadow] structural shifts — and investors weighing [onboarding|onboarding] new staff into fast-growing sectors should watch policy signals closely. Rising fuel prices could [stoke|stoke] public anger over the new tax.",
+    "cn": "美股三大股指全线收涨，存储芯片股大反攻，金银价格跌幅收窄，市场风险偏好有望进一步[回落|recede]。我国生物制造产业总规模突破1.25万亿元，增长持续[超过|outstrip]多数机构此前预测，正在[加剧|stoke]行业对人才与资本的旺盛需求。\n\n法治与治理议题密集：最高法发布依法惩处职务犯罪洗钱典型案例，显示相关[(法律/规则的)执行|enforcement]持续收紧；湖南省生态环境厅原党组副书记、副厅长黄宇被开除党籍和公职。与此同时，习近平主席G20峰会重要讲话引发国际社会强烈共鸣，北京对“习特会”高度评价；在俄乌冲突以来最大规模换俘中，特朗普女婿现场监督，从外交斡旋中[脱颖而出|bolt]。\n\n地缘与安全紧张未见缓和：特朗普质疑泽连斯基停战意愿，后者回怼“无稽之谈”；以军袭击叙南部致4名联合国维和人员死亡；菲律宾首都地区部署逾1.2万警力应对副总统弹劾案裁决。随着新媒体变革迅速扩散，2030年世界杯名额方案确认亚洲仍获8个直通名额，企业不应让短期波动掩盖结构性变化，在高速增长行业推进新员工[入职培训|onboarding]时更需紧盯政策信号。 随着短视频平台迅速[激增|proliferate]，传统长视频平台的用户注意力逐渐被[掩盖|overshadow]，行业格局正悄然生变。"
   },
   "words": [
     {
@@ -27680,10 +27680,274 @@
       "t": "海光信息谈国产算力新挑战，指出训练能力、生态与安全缺一不可；中央经济工作会议关注AI就业影响，背后都离不开 compute 的支撑。\n区分 compute 与 calculation：前者偏“算力/机器运算”，后者偏“具体的一次计算”。",
       "root": "前缀 com-(共同、一起，拉丁 com，同源 combine) + 词根 put(计算、思考，拉丁 putare，同源 reputation 原义“反复思量”) → 合起来算 → 计算、算力",
       "d": "2026-12-16"
+    },
+    {
+      "w": "recede",
+      "ph": "/rɪˈsiːd/",
+      "m": "(价格/风险)回落；后退",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to move back or decline gradually; in markets, prices or risks fall back from a peak",
+      "defs": [
+        {
+          "cn": "(价格/风险)回落",
+          "en": "to fall back gradually from a high level",
+          "pos": "v."
+        },
+        {
+          "cn": "后退；退却",
+          "en": "to move back physically or withdraw",
+          "pos": "v."
+        },
+        {
+          "cn": "逐渐淡化",
+          "en": "to fade or weaken over time",
+          "pos": "v."
+        }
+      ],
+      "col": "recede from a peak 从高点回落 · recede into the background 退居次要 · receding prices 持续回落的价格",
+      "ex": "Gold and silver prices receded slightly after the US stock indices closed higher on Wednesday.",
+      "exZh": "美股三大股指收涨后，金银价格小幅回落。",
+      "ex2": "As the trade dispute receded, firms began to plan longer-term investments again.",
+      "ex2Zh": "随着贸易争端缓和，企业重新开始规划长期投资。",
+      "t": "今日美股三大股指全线收涨，存储芯片股大反攻，金银价格跌幅收窄，市场恐慌情绪明显 recede。中央经济工作会议精神强调加强民生保障，也让投资者对增长风险的担忧有所回落。\n职场里同样适用：recede 是渐进回落，与 plunge 暴跌不同，语气更温和；写报告时可用 risks recede 表达风险逐步缓解。",
+      "root": "前缀 re-(向后，拉丁 re-，同源 return 返回) + 词根 ced(=go 走，拉丁 cedere，同源 proceed 前进) → 向后走 → 后退、逐渐回落",
+      "d": "2026-12-17"
+    },
+    {
+      "w": "stoke",
+      "ph": "/stəʊk/",
+      "m": "(情绪/需求)加剧；添柴",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to intensify a feeling, demand or dispute; literally to feed fuel to a fire",
+      "defs": [
+        {
+          "cn": "(情绪/需求)加剧",
+          "en": "to make a feeling or demand stronger",
+          "pos": "v."
+        },
+        {
+          "cn": "添柴；拨旺炉火",
+          "en": "to add fuel to a fire or furnace",
+          "pos": "v."
+        },
+        {
+          "cn": "引发(争论)",
+          "en": "to provoke or stir up a dispute",
+          "pos": "v."
+        }
+      ],
+      "col": "stoke demand 刺激需求 · stoke tensions 加剧紧张 · stoke speculation 助长猜测",
+      "ex": "Renewed debate over the trade talks stoked expectations of a policy shift in Beijing.",
+      "exZh": "围绕贸易谈判的新争论加剧了外界对北京政策转向的预期。",
+      "ex2": "Lower borrowing costs could stoke demand for new machinery next year.",
+      "ex2Zh": "更低的借贷成本可能刺激明年对新机械的需求。",
+      "t": "纽约时报中文网指出，北京对“习特会”高度评价，但现实情况更为复杂；俄乌和谈分歧加剧、特朗普质疑泽连斯基停战意愿，这些表态不断 stoke 外界的疑虑与市场猜测。\n记忆法：stoke 本义是给炉子添柴，情绪和需求就像火，stoke demand 就是给需求添一把柴；与 dampen 抑制相对。",
+      "root": "源自古英语 stoc(=树干、柴堆，同源 stock 库存) → 往火里添柴 → 引申为加剧情绪、需求",
+      "d": "2026-12-17"
+    },
+    {
+      "w": "outstrip",
+      "ph": "/ˌaʊtˈstrɪp/",
+      "m": "超过；增长快于",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to exceed or grow faster than something else, esp. in output, demand or growth",
+      "defs": [
+        {
+          "cn": "超过；增长快于",
+          "en": "to exceed or grow faster than another thing",
+          "pos": "v."
+        },
+        {
+          "cn": "跑得比…快",
+          "en": "to run faster than someone",
+          "pos": "v."
+        },
+        {
+          "cn": "超越(预期)",
+          "en": "to surpass expectations or targets",
+          "pos": "v."
+        }
+      ],
+      "col": "outstrip demand 超出需求 · outstrip expectations 超越预期 · growth outstrips supply 增长快于供给",
+      "ex": "China's bio-manufacturing output has outstripped 1.25 trillion yuan, a record scale for the sector.",
+      "exZh": "我国生物制造产业总规模已突破1.25万亿元，创下行业纪录。",
+      "ex2": "In some teams, workload now outstrips headcount, forcing managers to prioritise.",
+      "ex2Zh": "在一些团队，工作量已超过人手，管理者不得不排优先级。",
+      "t": "新华社报道，我国生物制造产业总规模突破1.25万亿元；产业扩张速度 outstrip 多数机构年初预测，成为中央经济工作会议后备受关注的增长点。\n职场里 outstrip 常与 demand、supply 搭配：订单 outstrip 产能时，企业要么扩产，要么提价；它比 exceed 更强调“跑在前面”的动态感。",
+      "root": "前缀 out-(超过，古英语 ut，同源 outside 外面) + 词根 strip(条带、剥，古英语) → 跑到条带之外 → 超过、增长快于",
+      "d": "2026-12-17"
+    },
+    {
+      "w": "bolt",
+      "ph": "/bəʊlt/",
+      "m": "(从…中)脱颖而出；螺栓",
+      "c": "work",
+      "pos": "v.",
+      "en": "to run away suddenly; to secure with a bolt; to attach or fasten firmly",
+      "defs": [
+        {
+          "cn": "(从…中)脱颖而出",
+          "en": "to stand out or break away from a group",
+          "pos": "v."
+        },
+        {
+          "cn": "螺栓；插销",
+          "en": "a metal pin used to fasten things",
+          "pos": "n."
+        },
+        {
+          "cn": "猛冲；逃跑",
+          "en": "to run away suddenly",
+          "pos": "v."
+        }
+      ],
+      "col": "bolt from the blue 晴天霹雳 · bolt the door 插上门闩 · bolt on 附加",
+      "ex": "A junior analyst bolted from the routine desk to lead the storage-chip research team.",
+      "exZh": "一名初级分析师从常规岗位脱颖而出，牵头存储芯片研究团队。",
+      "ex2": "The company decided to bolt a new compliance unit onto its existing structure.",
+      "ex2Zh": "公司决定在现有架构上附加一个新的合规部门。",
+      "t": "存储芯片股大反攻带动研究需求，有券商把原本做常规跟踪的分析师 bolt 到半导体研究组，负责追踪当日领涨标的；这类内部转岗往往比外部招聘更快见效。\n记忆法：bolt 既是“螺栓”也是“猛冲”，bolt on 表示“附加”，职场里 bolt a new team onto the org chart 就是临时加挂一个团队。",
+      "root": "源自古英语 bolt(=箭、门闩，同源 bolt 螺栓) → 像箭一样射出 → 猛冲、插销、附加固定",
+      "d": "2026-12-17"
+    },
+    {
+      "w": "onboarding",
+      "ph": "/ˈɒnbɔːdɪŋ/",
+      "m": "入职培训；新员工融入",
+      "c": "work",
+      "pos": "n.",
+      "en": "the process of integrating a new employee into a company, incl. training and paperwork",
+      "defs": [
+        {
+          "cn": "入职培训；新员工融入",
+          "en": "the process of bringing a new hire into a firm",
+          "pos": "n."
+        },
+        {
+          "cn": "客户接入流程",
+          "en": "the process of setting up a new customer",
+          "pos": "n."
+        },
+        {
+          "cn": "上手引导",
+          "en": "guidance that helps someone start a role",
+          "pos": "n."
+        }
+      ],
+      "col": "onboarding programme 入职项目 · remote onboarding 远程入职 · onboarding checklist 入职清单",
+      "ex": "The firm shortened its onboarding to two weeks so new analysts could join live projects sooner.",
+      "exZh": "该公司把入职培训压缩到两周，让新分析师更快进入实际项目。",
+      "ex2": "Good onboarding reduces early turnover and helps hires understand the culture.",
+      "ex2Zh": "良好的入职引导能降低早期流失，并帮助新人理解企业文化。",
+      "t": "就业市场分化之际，不少企业把 onboarding 从流程化培训改成“项目制上手”：新人第一周就进组跟单，配合导师复盘；有公司称这样能把适应期缩短近一半。\n与 orientation 相比，onboarding 更强调持续融入的整个过程，而不只是一天的介绍会；写简历时可写 led onboarding for 20 hires。",
+      "root": "前缀 on-(在…上，古英语 on，同源 onto) + 词根 board(甲板、登船，古英语 bord，同源 aboard 在船上) + 后缀 -ing(名词化) → 登船就位 → 入职融入",
+      "d": "2026-12-17"
+    },
+    {
+      "w": "overshadow",
+      "ph": "/ˌəʊvəˈʃædəʊ/",
+      "m": "使黯然失色；掩盖",
+      "c": "news",
+      "pos": "v.",
+      "en": "to make something seem less important or less noticeable by comparison",
+      "defs": [
+        {
+          "cn": "使黯然失色；掩盖",
+          "en": "to make something else seem less important",
+          "pos": "v."
+        },
+        {
+          "cn": "投下阴影",
+          "en": "to cast a shadow over something",
+          "pos": "v."
+        },
+        {
+          "cn": "盖过(消息/成绩)",
+          "en": "to eclipse a piece of news or result",
+          "pos": "v."
+        }
+      ],
+      "col": "overshadow the gains 盖过涨幅 · overshadowed by 被…掩盖 · overshadow a launch 使发布失色",
+      "ex": "The storage-chip rally overshadowed softer gold and silver prices in Wednesday's session.",
+      "exZh": "周三交易中，存储芯片股的反弹盖过了金银价格的走弱。",
+      "ex2": "A single compliance failure can overshadow a year of strong sales.",
+      "ex2Zh": "一次合规失误就可能掩盖一整年的强劲销售。",
+      "t": "美股三大股指收涨、存储芯片股大反攻成为当日焦点，金银价格跌幅收窄的消息几乎被 overshadow；同期《复联5》创系列评分新低、票房预测缩水，娱乐板块的坏消息也盖过了行业其他进展。\n写作提示：overshadow 常与 by 连用，be overshadowed by 表示“被…盖过”；与 eclipse 近义，但 overshadow 更带阴影意象。",
+      "root": "前缀 over-(在上，古英语 ofer，同源 over) + 词根 shadow(影子，古英语 sceadu，同源 shade 阴凉) → 在上方投下影子 → 使黯然失色",
+      "d": "2026-12-17"
+    },
+    {
+      "w": "proliferate",
+      "ph": "/prəˈlɪfəreɪt/",
+      "m": "激增；迅速扩散",
+      "c": "tech",
+      "pos": "v.",
+      "en": "to increase rapidly in number or spread widely, esp. of new products or models",
+      "defs": [
+        {
+          "cn": "激增；迅速扩散",
+          "en": "to multiply or spread rapidly in number",
+          "pos": "v."
+        },
+        {
+          "cn": "(物种)繁殖",
+          "en": "to reproduce in large numbers",
+          "pos": "v."
+        },
+        {
+          "cn": "大量涌现",
+          "en": "to appear in large quantities",
+          "pos": "v."
+        }
+      ],
+      "col": "proliferate rapidly 迅速激增 · proliferate across markets 在各市场扩散 · new models proliferate 新模型大量涌现",
+      "ex": "AI video models like Seedance are proliferating as platforms race to launch new tools.",
+      "exZh": "随着平台竞相推出新工具，像 Seedance 这样的 AI 视频模型大量涌现。",
+      "ex2": "Short-form drama apps proliferated after regulators clarified the rules.",
+      "ex2Zh": "监管明确规则后，微短剧应用大量涌现。",
+      "t": "火山引擎谭待表示，微短剧监管对 Seedance 模型收入没有太大影响；随着 AI 视频工具 proliferate，平台收入结构也在快速变化，监管与增长之间的平衡成为行业焦点。\n记忆法：proliferate 原指细胞或植物“繁殖”，用于商业时常译“激增、大量涌现”，比 increase 更有扩散感；名词是 proliferation。",
+      "root": "词根 prol(=后代，拉丁 proles，同源 prolific 多产的) + 词根 fer(带来，拉丁 ferre，同源 transfer 转移) + 后缀 -ate(动词) → 不断带来后代 → 激增、扩散",
+      "d": "2026-12-17"
+    },
+    {
+      "w": "enforcement",
+      "ph": "/ɪnˈfɔːsmənt/",
+      "m": "n. (法律/规则的)执行；执法",
+      "c": "politics",
+      "pos": "n.",
+      "en": "the act of making people obey a law or rule; the carrying out of a regulation",
+      "defs": [
+        {
+          "cn": "(法律/规则的)执行",
+          "en": "the act of making people obey a law or rule",
+          "pos": "n."
+        },
+        {
+          "cn": "执法；执法部门",
+          "en": "the police or officials who make people obey rules",
+          "pos": "n."
+        },
+        {
+          "cn": "(合同/判决的)强制执行",
+          "en": "the carrying out of a contract or court order",
+          "pos": "n."
+        }
+      ],
+      "col": "law enforcement 执法 · strict enforcement 严格执行 · enforcement action 执法行动 · enforcement of rules 规则执行",
+      "ex": "Beijing stressed that the enforcement of new trade rules will be coordinated across ministries before the year ends.",
+      "exZh": "北京强调，新贸易规则的执行将在年底前由多部门协调推进。",
+      "ex2": "The company said the court ruling would face immediate enforcement, forcing it to repay the disputed sum.",
+      "ex2Zh": "该公司表示，法院判决将立即执行，迫使其偿还争议款项。",
+      "t": "最高法今日发布依法惩处职务犯罪洗钱的典型案例，强调对金融领域洗钱行为的 enforcement 要形成合力。\n职场高频：compliance team 负责 policy enforcement（政策执行），比用 carry out 更显制度感。",
+      "root": "前缀 en-(使, 拉丁 in- 同源 enter) + 词根 forc(=fort 强壮, 拉丁 fortis 同源 fortify) + 后缀 -ment(名词, 拉丁) → 使力量施加于 → 强制执行、执法",
+      "d": "2026-12-17"
     }
   ],
   "preview": {
-    "hook": "今天的故事从中央经济工作会议说起：会议把AI对就业的影响摆上桌，讨论技术会不会 [displace|displace] 大量岗位，多家企业以“科技向善”作答；国家统计局同时就明年增长 [prospect|prospect] 答问，相关表态很快成为财经 [headline|headline]。外部看，G20峰会首日聚焦全球增长，中方开出良方；国内充电宝标准迭代引发成本担忧，一场围绕标准的 [overhaul|overhaul] 正在推进。泰国加快汽车减排以 [curb|curb] PM2.5 污染，提醒环境规则也有经济 [repercussion|repercussion]；海光信息谈国产算力，强调训练能力、生态与安全缺一不可，[compute|compute] 成为关键词，而新旗舰SUV一小时大定破5800台，显示需求端仍有 [momentum|momentum]。",
+    "hook": "全球科技与能源市场再起波澜：随着芯片供给过剩担忧逐步[recede|recede]，人工智能算力需求却持续[stoke|stoke]，新订单增速已明显[outstrip|outstrip]产能扩张节奏，使头部云厂商在竞争中[bolt|bolt]；与此同时，围绕数据合规的[enforcement|enforcement]力度升级，令中小企业加速涌入合规培训与入职流程改造，而宏观利率不确定性正掩盖行业短期乐观情绪。 新员工[入职培训|onboarding]若流于形式，不仅难以[掩盖|overshadow]团队原有的协作短板，还可能让管理漏洞在各层级[激增|proliferate]。",
     "impact": ""
   }
 }

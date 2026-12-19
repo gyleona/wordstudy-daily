@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-18",
+  "updated_on": "2026-12-19",
   "quote": {
-    "en": "Learn the trade, then let patience do the heavy lifting.",
-    "zh": "先学会手艺，再让耐心替你扛起重担。"
+    "en": "Read the numbers carefully, then let patience prove your judgment.",
+    "zh": "细读数字，再让耐心证明你的判断。"
   },
   "story": {
-    "en": "Oil markets opened the week on edge after Iran said two tankers exploded near the Strait of Hormuz, a development that pushed crude prices to [surge|surge] more than 4% and revived fears of a fresh [disruption|disruption] to global shipping. Traders in Asia moved quickly to hedge, while energy analysts warned that any prolonged threat to crude exports could ripple through freight rates and insurance costs.\n\nIn Washington, Commerce Secretary Lutnick faced sharp questions on Capitol Hill over allegations that Nvidia chips were [smuggle|smuggle] through Taiwan to China on a large scale, a claim first flagged in a US diplomatic cable. Lawmakers pressed for a stronger [mandate|mandate] for customs enforcement, arguing that weak controls [erode|erode] confidence in export rules and hand rivals an advantage.\n\nOn the corporate side, the pressure is showing up in hiring and budgets. With costs rising and demand [stagnant|stagnant], many firms are reviewing how they [outsource|outsource] logistics and back-office work, and HR teams are being asked to lift employee [retention|retention] without raising pay. The message from boardrooms is clear: keep talent, cut waste, and watch the shipping lanes.",
-    "cn": "今日市场被三条线索牵动。其一是能源与航运：伊朗称两艘油轮在霍尔木兹海峡附近海域发生爆炸，波斯湾原油外运受威胁，国际油价应声[暴涨|surge]逾4%，市场担忧新一轮供应链[中断|disruption]，交易员忙着对冲风险。\n其二是监管与贸易：卢特尼克在国会接受“拷问”，为芯片被[走私|smuggle]至中国辩解；美驻台官员的电报警告英伟达芯片经台湾大规模走私，议员要求给海关更明确的[授权|mandate]，认为管控薄弱会[侵蚀|erode]外界对出口规则的信心。\n其三是企业与职场：在油价与运费高企、需求[停滞的|stagnant]背景下，不少公司重新审视物流与后台业务的[外包|outsource]安排，人力资源团队被要求在不加薪的前提下提升[留任|retention]。中央农村工作会议与澳门各界对五中全会精神的讨论，也把“实干担当、高质量发展”摆上桌面。\n机会藏在分化里：谁能稳住人才、压住成本，谁就能在动荡中守住利润。"
+    "en": "A packed session of market and policy news is reshaping the agenda. US stocks closed with all three major [index|index] values up more than 1%, yet memory-chip names slid sharply, with Micron down over 6% and SanDisk down over 4%, while Anthropic rose nearly 13% and pushed its [valuation|valuation] past $2 trillion. The split shows how uneven the rally remains even on a green day.\n\nOn the regulatory side, four departments led by the State Council food-safety office summoned Harbin's municipal leadership for talks, a signal that local [compliance|compliance] and [oversight|oversight] will be tightened after repeated food-safety concerns. Separately, Anhui Jianghuai Automobile Group announced a [recall|recall] of some Zunjie vehicles, adding pressure on brand reputation.\n\nPolicy and industry also moved. The Central Rural Work Conference said next year's agricultural work will focus on farmers' [livelihood|livelihood] concerns, while a 2026 guideline was issued to [standardize|standardize] the humanoid-robot industry across design, testing and safety. In energy, the first 100-million-ton shale oilfield in the Sichuan Basin was confirmed, lifting demand for equipment such as [turbine|turbine] units. Investors now watch whether earnings can catch up with headline valuations.",
+    "cn": "全球能源市场本周关注[监管|oversight]动态：有关部门扩大了对可再生能源设备的安全监管，并推动风电机组部件测试规程的统一标准化。部分供应商因控制单元故障发起自愿[召回|recall]，分析人士认为此举有望保护相关从业者的[生计|livelihood]与公众信任。\n\n尽管面临这些压力，主要股指整体保持韧性，清洁能源板块在政策支持预期下呈现看涨的情绪。不过，经历一年快速上涨后，投资者正重新审视[估值|valuation]水平；[合规|compliance]成本上升也在挤压中小运营商。监管方强调，更严格的执法是避免事故重演、稳定保险市场的必要之举。\n\n接下来，市场将关注新规能否在不拖慢项目落地的前提下实施。行业组织希望明确时间表，消费者权益机构则强调安全与可负担性必须同步推进。若当局能在监管与可预期的标准化实践之间取得平衡，该板块有望重拾信心，但召回风险与估值争论仍将令波动维持高位。"
   },
   "words": [
     {
@@ -27682,272 +27682,239 @@
       "d": "2026-12-16"
     },
     {
-      "w": "surge",
-      "ph": "/sɜːdʒ/",
-      "m": "(价格/数量)暴涨；激增",
+      "w": "recall",
+      "ph": "/rɪˈkɔːl/",
+      "m": "(产品)召回；收回；回忆",
       "c": "econ",
       "pos": "v./n.",
-      "en": "to rise suddenly and sharply in price, volume or number; a sudden large increase",
+      "en": "to officially ask customers to return faulty goods; to remember; the act of returning a product for safety reasons",
       "defs": [
         {
-          "cn": "(价格/数量)暴涨",
-          "en": "to increase suddenly and by a large amount",
+          "cn": "(产品)召回",
+          "en": "to ask customers to return faulty products for safety",
           "pos": "v."
         },
         {
-          "cn": "激增；飙升",
-          "en": "a sudden large rise in prices or numbers",
-          "pos": "n."
+          "cn": "回忆；记起",
+          "en": "to remember something from the past",
+          "pos": "v."
         },
         {
-          "cn": "(情绪/需求)涌动",
-          "en": "a sudden strong movement of feeling or demand",
+          "cn": "召回令；召回行动",
+          "en": "an official order to bring back defective goods",
           "pos": "n."
         }
       ],
-      "col": "surge past $80 突破80美元 · oil price surge 油价飙升 · a surge in demand 需求激增 · surge ahead 大幅领先",
-      "ex": "Oil prices surge more than 4% after two tankers explode near the Strait of Hormuz, rattling energy traders in Asia.",
-      "exZh": "两艘油轮在霍尔木兹海峡附近爆炸后，油价暴涨逾4%，令亚洲能源交易商紧张。",
-      "ex2": "Retail sales surge during the holiday season as shoppers rush to lock in prices before year-end.",
-      "ex2Zh": " shoppers 抢在年底前锁定价格，零售额在假日季大幅飙升。",
-      "t": "伊朗称两艘油轮在霍尔木兹海峡附近海域发生爆炸，波斯湾航运受威胁，国际油价应声 surge 逾4%，能源板块成为今日最热的交易主线。\n记忆法：surge 强调“突然、猛烈地向上冲”，比 rise 更有冲击力，像海浪 surge 一样一涌而上。",
-      "root": "词根 surg(=rise 升起，拉丁 surgere，同源 source 源头、resource 资源) → 向上涌起 → 数量或价格突然暴涨、激增",
-      "d": "2026-12-18"
+      "col": "issue a recall 发布召回 · recall a batch of cars 召回一批车辆 · product recall 产品召回 · recall notice 召回公告",
+      "ex": "Anhui Jianghuai Automobile Group has announced a recall of some Zunjie vehicles, a move that could weigh on its brand reputation.",
+      "exZh": "安全测试发现制动系统缺陷后，监管机构要求全面召回。",
+      "ex2": "The regulator demanded a full recall after safety tests revealed a defect in the braking system.",
+      "t": "今日央视网消息，安徽江淮汽车集团股份有限公司宣布召回部分尊界汽车，这是继多起质量投诉后的一次主动处置。\n对比记忆：recall（召回）与 retrieve（取回）不同，前者带强制与公开意味，产品出问题才用。",
+      "root": "前缀 re-(回, 拉丁, 同源 return 返回) + 词根 call(呼喊, 古英语, 同源 call out 喊出) → 把货喊回来 → 召回；引申为把记忆喊回来 → 回忆",
+      "d": "2026-12-19"
     },
     {
-      "w": "smuggle",
-      "ph": "/ˈsmʌɡl/",
-      "m": "(货物/芯片)走私；偷运",
+      "w": "livelihood",
+      "ph": "/ˈlaɪvlihʊd/",
+      "m": "生计；谋生手段",
       "c": "politics",
-      "pos": "v.",
-      "en": "to move goods, especially restricted items, secretly and illegally across borders",
-      "defs": [
-        {
-          "cn": "(货物/芯片)走私",
-          "en": "to move goods illegally across a border",
-          "pos": "v."
-        },
-        {
-          "cn": "偷运；暗中携带",
-          "en": "to carry something secretly and illicitly",
-          "pos": "v."
-        },
-        {
-          "cn": "走私行为",
-          "en": "the act of smuggling goods",
-          "pos": "n."
-        }
-      ],
-      "col": "smuggle chips 走私芯片 · smuggle goods across the border 跨境走私货物 · anti-smuggling crackdown 反走私打击 · smuggle out 偷运出境",
-      "ex": "A US official told Congress that Nvidia chips were smuggled through Taiwan to China on a large scale.",
-      "exZh": "一名美国官员在国会表示，英伟达芯片经台湾被大规模走私至中国。",
-      "ex2": "Customs officers intercepted a container of luxury watches that smugglers had hidden among electronics.",
-      "ex2Zh": "海关人员截获了一个藏匿在电子产品中的奢侈品手表集装箱。",
-      "t": "美驻台官员曾在外交电报中警告英伟达芯片经台湾大规模走私至中国，卢特尼克今日在国会接受“拷问”并为芯片被走私辩解，出口管制话题再度升温。\n对比记：smuggle 是“偷偷越境”，export 是“合法出口”，一字之差，监管含义天壤之别。",
-      "root": "词源为低地德语 smokkeln（秘密携带，同源 smock 罩衫）→ 把东西藏在衣服里偷运 → 走私、偷运",
-      "d": "2026-12-18"
-    },
-    {
-      "w": "erode",
-      "ph": "/ɪˈrəʊd/",
-      "m": "侵蚀；逐渐削弱(信心/利润)",
-      "c": "econ",
-      "pos": "v.",
-      "en": "to gradually weaken or destroy something such as confidence, profit or value",
-      "defs": [
-        {
-          "cn": "侵蚀；逐渐削弱",
-          "en": "to weaken gradually over time",
-          "pos": "v."
-        },
-        {
-          "cn": "(利润/信心)被蚕食",
-          "en": "to be eaten away little by little",
-          "pos": "v."
-        },
-        {
-          "cn": "磨损；风化",
-          "en": "to wear away by natural forces",
-          "pos": "v."
-        }
-      ],
-      "col": "erode confidence 侵蚀信心 · erode profit margins 蚕食利润率 · erode trust 削弱信任 · gradually erode 逐步侵蚀",
-      "ex": "Rising shipping costs and oil prices erode profit margins for Asian exporters already squeezed by weak demand.",
-      "exZh": "航运成本和油价上涨，正在蚕食本已因需求疲软而承压的亚洲出口商利润率。",
-      "ex2": "Repeated delays erode customer trust faster than any single service failure.",
-      "ex2Zh": "反复延误对客户信任的侵蚀，比任何一次服务失误都更快。",
-      "t": "北大光华院长在人民日报撰文谈对中国经济发展的信心从何而来；在油价暴涨、航运受阻的背景下，成本压力正 erode 企业利润与市场信心。\n记忆：erode 像水慢慢冲蚀岩石，强调“日积月累的削弱”，比 weaken 更形象、更书面。",
-      "root": "前缀 e-(=ex 出，拉丁，同源 exit 出口) + 词根 rod(=ros 啃咬，拉丁 rodere，同源 rodent 啮齿动物) → 一点点啃掉 → 侵蚀、削弱",
-      "d": "2026-12-18"
-    },
-    {
-      "w": "stagnant",
-      "ph": "/ˈstæɡnənt/",
-      "m": "停滞的；不景气的",
-      "c": "econ",
-      "pos": "adj.",
-      "en": "not growing or developing; dull and inactive, especially of an economy or market",
-      "defs": [
-        {
-          "cn": "停滞的；不景气的",
-          "en": "not growing or improving",
-          "pos": "adj."
-        },
-        {
-          "cn": "(水/空气)不流动的",
-          "en": "not flowing or moving, of water or air",
-          "pos": "adj."
-        },
-        {
-          "cn": "(工资/需求)长期不变",
-          "en": "remaining unchanged for a long period",
-          "pos": "adj."
-        }
-      ],
-      "col": "stagnant economy 停滞的经济 · stagnant wages 停滞的工资 · stagnant demand 疲软需求 · remain stagnant 持续停滞",
-      "ex": "With oil surging and shipping disrupted, analysts warn that trade volumes could stay stagnant into next year.",
-      "exZh": "油价飙升、航运受阻之际，分析师警告贸易量可能持续停滞至明年。",
-      "ex2": "Many young workers complain that stagnant wages make it harder to plan for the future.",
-      "ex2Zh": "许多年轻员工抱怨工资停滞，使未来规划更加困难。",
-      "t": "中央农村工作会议在北京召开，习近平对“三农”工作作出重要指示；与此同时，油价与航运成本高企，全球贸易量面临 stagnant 风险，增长动能承压。\n对比记：stagnant 停滞 ↔ buoyant 繁荣，一个“不动”，一个“向上”，反义成对记更牢。",
-      "root": "词根 stagn(=pool 水塘，拉丁 stagnum，同源 stagnate 停滞) + 后缀 -ant(形容词后缀，拉丁) → 像死水一样不流动 → 停滞的、不景气的",
-      "d": "2026-12-18"
-    },
-    {
-      "w": "disruption",
-      "ph": "/dɪsˈrʌpʃn/",
-      "m": "中断；扰乱；(商业)颠覆",
-      "c": "econ",
       "pos": "n.",
-      "en": "a serious interruption to a system, service or market; radical change to an industry",
+      "en": "the way a person earns money to support themselves; means of living, often in policy and rural-affairs contexts",
       "defs": [
         {
-          "cn": "中断；扰乱",
-          "en": "an interruption to normal activity or service",
+          "cn": "生计；谋生之道",
+          "en": "the means by which a person earns a living",
           "pos": "n."
         },
         {
-          "cn": "(商业)颠覆",
-          "en": "radical change that reshapes an industry",
-          "pos": "n."
-        },
-        {
-          "cn": "混乱；动荡",
-          "en": "a state of disorder or upheaval",
+          "cn": "生活来源",
+          "en": "a source of income or support for daily life",
           "pos": "n."
         }
       ],
-      "col": "supply chain disruption 供应链中断 · market disruption 市场扰乱 · digital disruption 数字化颠覆 · cause disruption 造成中断",
-      "ex": "The tanker explosions near Hormuz raised fears of a fresh disruption to global oil shipping.",
-      "exZh": "霍尔木兹海峡附近的油轮爆炸，引发了对全球石油航运再度中断的担忧。",
-      "ex2": "AI tools are causing disruption across office work, from drafting reports to scheduling meetings.",
-      "ex2Zh": "AI 工具正从起草报告到安排会议，给办公室工作带来颠覆。",
-      "t": "伊朗称两艘油轮在霍尔木兹海峡附近海域发生爆炸，油价暴涨超4%，波斯湾航运威胁原油外运，市场担忧新一轮 supply chain disruption。\n职场用法：disruption 常指“颠覆性变化”，比 change 更强调对既有秩序的打断与重构。",
-      "root": "前缀 dis-(分开、破坏，拉丁，同源 disrupt 打乱) + 词根 rupt(=break 断裂，拉丁 rumpere，同源 rupture 破裂) + 后缀 -ion(名词后缀) → 打断 → 中断、颠覆",
-      "d": "2026-12-18"
+      "col": "secure a livelihood 保障生计 · rural livelihood 农村生计 · lose one's livelihood 失去生计 · livelihood protection 生计保障",
+      "ex": "The Central Rural Work Conference stressed that next year's agricultural agenda should focus on the livelihood concerns farmers care about most.",
+      "exZh": "投入成本上升威胁着该地区小农户的生计。",
+      "ex2": "Rising input costs threaten the livelihood of smallholders across the region.",
+      "t": "中央农村工作会议释放信号，明年“三农”工作聚焦农民“心头事”，把 livelihood 这类民生议题摆到台面中央。\n职场延伸：一份稳定收入就是 livelihood 的底座，policy 落到田间地头才算真正见效。",
+      "root": "词根 live(生活, 古英语, 同源 live 居住) + 后缀 -lihood(状态, 古英语, 同源 likelihood 可能性) → 维持生活的状态 → 生计",
+      "d": "2026-12-19"
     },
     {
-      "w": "mandate",
-      "ph": "/ˈmændeɪt/",
-      "m": "授权；指令；强制要求",
+      "w": "compliance",
+      "ph": "/kəmˈplaɪəns/",
+      "m": "合规；遵守；顺从",
+      "c": "work",
+      "pos": "n.",
+      "en": "the act of obeying rules, laws or standards; in business, adherence to regulations and internal policies",
+      "defs": [
+        {
+          "cn": "合规；遵守法规",
+          "en": "the practice of obeying laws and regulations",
+          "pos": "n."
+        },
+        {
+          "cn": "顺从；服从",
+          "en": "the state of agreeing to a request or order",
+          "pos": "n."
+        },
+        {
+          "cn": "合规部门",
+          "en": "a corporate function that monitors rule adherence",
+          "pos": "n."
+        }
+      ],
+      "col": "regulatory compliance 监管合规 · compliance officer 合规官 · ensure compliance 确保合规 · compliance review 合规审查",
+      "ex": "Food-safety regulators summoned Harbin's municipal leadership for talks, a step aimed at tightening compliance across local supply chains.",
+      "exZh": "每位新员工在处理客户数据前都必须完成合规培训模块。",
+      "ex2": "Every new hire must complete a compliance training module before handling client data.",
+      "t": "国务院食安办等四部门约谈哈尔滨市政府主要负责人，把 compliance 从纸面制度推到问责现场。\n职场高频：compliance officer 是公司里“说不”的人，宁可流程慢一步，也不让风险过界。",
+      "root": "前缀 com-(共同, 拉丁, 同源 combine 结合) + 词根 pli(填满, 拉丁, 同源 complete 完成) + 后缀 -ance(状态) → 共同填满要求 → 遵守、合规",
+      "d": "2026-12-19"
+    },
+    {
+      "w": "oversight",
+      "ph": "/ˈəʊvəsaɪt/",
+      "m": "监管；监督；疏忽",
       "c": "politics",
+      "pos": "n.",
+      "en": "official supervision of an industry or process; also an accidental failure to notice something",
+      "defs": [
+        {
+          "cn": "监管；监督",
+          "en": "official monitoring and supervision of activities",
+          "pos": "n."
+        },
+        {
+          "cn": "疏忽；失察",
+          "en": "an unintentional failure to notice or do something",
+          "pos": "n."
+        }
+      ],
+      "col": "regulatory oversight 监管监督 · parliamentary oversight 议会监督 · an oversight error 疏忽性错误 · tighten oversight 加强监督",
+      "ex": "The four-department talks with Harbin officials signal that food-safety oversight will be tightened at the municipal level.",
+      "exZh": "漏签只是疏忽，并非故意违反程序。",
+      "ex2": "The missing signature was a simple oversight, not a deliberate breach of procedure.",
+      "t": "四部门约谈哈尔滨市政府主要负责人，核心指向 food-safety 的 oversight 是否到位，监管链条上任何一环松手都会被追问。\n一词两义：oversight 既能是“监督”，也能是“疏忽”，语境决定褒贬，读新闻要看清。",
+      "root": "前缀 over-(在上, 古英语, 同源 over 上方) + 词根 sight(看, 古英语, 同源 sight 视力) → 从上方看 → 监督；看漏了 → 疏忽",
+      "d": "2026-12-19"
+    },
+    {
+      "w": "index",
+      "ph": "/ˈɪndeks/",
+      "m": "指数；指标；索引",
+      "c": "econ",
       "pos": "n./v.",
-      "en": "an official order or authority to do something; to require something officially",
+      "en": "a statistical measure of market or price performance; also an alphabetical list or a pointer",
       "defs": [
         {
-          "cn": "授权；指令",
-          "en": "official authority or an order to act",
+          "cn": "指数；指标",
+          "en": "a number showing the level of prices or markets",
           "pos": "n."
         },
         {
-          "cn": "强制要求",
-          "en": "to require something by official rule",
+          "cn": "索引；目录",
+          "en": "an alphabetical list pointing to information",
+          "pos": "n."
+        },
+        {
+          "cn": "编制指数",
+          "en": "to link a value to an index for adjustment",
           "pos": "v."
-        },
-        {
-          "cn": "(选民)授权",
-          "en": "authority given by voters to a government",
-          "pos": "n."
         }
       ],
-      "col": "regulatory mandate 监管指令 · mandate disclosure 强制披露 · a clear mandate 明确授权 · mandate a review 强制要求审查",
-      "ex": "Lawmakers demanded a clear mandate for customs to check high-end chips before they leave the island.",
-      "exZh": "议员们要求给海关明确授权，在高端芯片离岛前进行检查。",
-      "ex2": "The new policy mandates that all suppliers report their emissions annually.",
-      "ex2Zh": "新政策强制要求所有供应商每年报告排放量。",
-      "t": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解；美驻台官员的电报警告芯片经台湾大规模走私，监管机构面临补强 mandate 的压力。\n记忆：mandate 与 demand、command 同根，都带“命令、要求”的意味，但 mandate 更偏“正式授权”。",
-      "root": "词根 mand(=order 命令，拉丁 mandare，同源 command 命令、demand 要求) + 后缀 -ate(动词/名词后缀) → 下达命令 → 授权、强制要求",
-      "d": "2026-12-18"
+      "col": "stock index 股指 · price index 价格指数 · index fund 指数基金 · benchmark index 基准指数",
+      "ex": "All three major US stock indices closed more than 1% higher, even as memory-chip names slid.",
+      "exZh": "分析师预计消费者价格指数将指引央行下一步行动。",
+      "ex2": "Analysts expect the consumer price index to guide the central bank's next move.",
+      "t": "美股收盘三大指数涨超1%，存储概念股却大跌，美光科技跌超6%，闪迪跌超4%，index 内部结构分化明显。\n记忆点：index 复数可用 indices，财经报道里 indices 更常见，别写成 indexes。",
+      "root": "词根 indic(指出, 拉丁, 同源 indicate 指示) + 后缀 -ex(名词标记) → 指出位置的东西 → 索引、指数",
+      "d": "2026-12-19"
     },
     {
-      "w": "retention",
-      "ph": "/rɪˈtenʃn/",
-      "m": "留任；保留；留存率",
-      "c": "work",
+      "w": "valuation",
+      "ph": "/ˌvæljuˈeɪʃn/",
+      "m": "估值；估价；评价",
+      "c": "econ",
       "pos": "n.",
-      "en": "the ability or act of keeping employees, customers or data; the state of being retained",
+      "en": "an estimate of the worth of a company or asset; the process of assessing value, common in finance and M&A",
       "defs": [
         {
-          "cn": "留任；保留",
-          "en": "the act of keeping someone or something",
+          "cn": "估值；估价",
+          "en": "an estimate of the market worth of an asset",
           "pos": "n."
         },
         {
-          "cn": "员工留存率",
-          "en": "the rate at which employees stay with a firm",
-          "pos": "n."
-        },
-        {
-          "cn": "记忆力；保持",
-          "en": "the ability to keep or remember information",
+          "cn": "价值评估",
+          "en": "the process of assessing how much something is worth",
           "pos": "n."
         }
       ],
-      "col": "employee retention 员工留存 · talent retention 人才保留 · customer retention 客户留存 · retention rate 留存率",
-      "ex": "Firms facing stagnant wages are investing in training to improve employee retention.",
-      "exZh": "面对工资停滞，企业正加大培训投入以提升员工留存率。",
-      "ex2": "High retention of skilled staff has become a key advantage in a tight labour market.",
-      "ex2Zh": "在紧张的劳动力市场中，高技能员工的留存已成为关键优势。",
-      "t": "澳门各界热议党的二十届五中全会精神，强调强化实干担当、开创高质量发展新局面；企业则在工资停滞与成本上升中，把 talent retention 当作稳团队的关键。\n职场搭配：retention 常与 rate、strategy 连用，谈“留人”时比 keep 更正式、更专业。",
-      "root": "前缀 re-(回、向后，拉丁，同源 return 返回) + 词根 tent(=hold 握住，拉丁 tenere，同源 retain 保留) + 后缀 -ion(名词后缀) → 往回握住 → 保留、留存",
-      "d": "2026-12-18"
+      "col": "market valuation 市场估值 · valuation model 估值模型 · rich valuation 高估值 · valuation gap 估值差距",
+      "ex": "Anthropic surged nearly 13%, pushing its valuation past $2 trillion in a single session.",
+      "exZh": "投资者质疑该初创公司的估值反映的是真实收入还是炒作。",
+      "ex2": "Investors questioned whether the startup's valuation reflected real revenue or just hype.",
+      "t": "Anthropic 大涨近13%，市值突破2万亿美元，这一 valuation 让市场重新讨论 AI 资产的定价逻辑。\n对比：valuation 是“值多少”，price 是“卖多少”，前者是判断，后者是成交。",
+      "root": "词根 valu(价值, 拉丁, 同源 value 价值) + 后缀 -ation(过程, 拉丁, 同源 evaluation 评估) → 给出价值的过程 → 估值",
+      "d": "2026-12-19"
     },
     {
-      "w": "outsource",
-      "ph": "/ˈaʊtsɔːs/",
-      "m": "外包；把业务委托外部",
-      "c": "work",
+      "w": "standardize",
+      "ph": "/ˈstændədaɪz/",
+      "m": "使标准化；统一规格",
+      "c": "tech",
       "pos": "v.",
-      "en": "to have work done by an outside company or supplier rather than in-house",
+      "en": "to make things conform to a common standard or specification, especially in manufacturing and technology",
       "defs": [
         {
-          "cn": "外包",
-          "en": "to contract work to an outside supplier",
+          "cn": "使标准化",
+          "en": "to bring into line with a common standard",
           "pos": "v."
         },
         {
-          "cn": "把…委托外部",
-          "en": "to hand over a function to a third party",
+          "cn": "统一规格",
+          "en": "to make products or processes uniform",
           "pos": "v."
+        }
+      ],
+      "col": "standardize a process 标准化流程 · standardize specifications 统一规格 · standardize reporting 统一报告口径",
+      "ex": "China issued a 2026 guideline for standardizing the humanoid-robot industry, covering design, testing and safety.",
+      "exZh": "该工厂计划在明年扩大产量前先标准化其装配线。",
+      "ex2": "The plant plans to standardize its assembly lines before scaling output next year.",
+      "t": "《国家人形机器人产业标准体系建设指南（2026版）》印发，意在 standardize 这一新兴产业的规格与安全门槛。\n产业逻辑：先定标准再放量，standardize 往往是人形机器人从样机走向量产的关键一步。",
+      "root": "词根 stand(站立, 古英语, 同源 stand 站立) + 后缀 -ard(标准标记) + 后缀 -ize(使…, 希腊, 同源 modernize 现代化) → 使站到同一标杆 → 标准化",
+      "d": "2026-12-19"
+    },
+    {
+      "w": "turbine",
+      "ph": "/ˈtɜːbaɪn/",
+      "m": "涡轮机；汽轮机",
+      "c": "tech",
+      "pos": "n.",
+      "en": "a machine that produces power from a moving fluid such as steam, gas or wind, used in energy and aviation",
+      "defs": [
+        {
+          "cn": "涡轮机",
+          "en": "a rotary engine driven by a fluid flow",
+          "pos": "n."
         },
         {
-          "cn": "外包业务",
-          "en": "work performed by an external provider",
+          "cn": "汽轮机；风力机",
+          "en": "a steam or wind machine generating power",
           "pos": "n."
         }
       ],
-      "col": "outsource production 外包生产 · outsource to a supplier 委托供应商 · outsource IT support 外包IT支持 · outsourcing costs 外包成本",
-      "ex": "To cut costs amid supply chain disruption, some manufacturers outsource logistics to regional partners.",
-      "exZh": "为在供应链中断中削减成本，一些制造商把物流外包给区域伙伴。",
-      "ex2": "Many small firms outsource payroll and accounting so they can focus on sales.",
-      "ex2Zh": "许多小企业把薪资和会计外包，以便专注于销售。",
-      "t": "党的二十届四中全会精神宣讲在澳门各界引发热烈反响，强调实干担当；在企业侧，面对成本与航运 disruption，不少公司选择 outsource 物流与部分职能以保利润。\n对比记：outsource 外包给外部 ↔ insource 内部完成，一外一内，成对记忆更清晰。",
-      "root": "前缀 out-(向外，古英语，同源 outside 外部) + 词根 source(=源头，拉丁 surgere，同源 resource 资源) → 把工作送到外部源头 → 外包",
-      "d": "2026-12-18"
+      "col": "wind turbine 风力涡轮机 · gas turbine 燃气轮机 · turbine blade 涡轮叶片 · turbine output 涡轮机出力",
+      "ex": "Energy firms are ordering more wind turbines as grid operators seek steadier renewable supply.",
+      "exZh": "风暴过后，技术人员检查了涡轮叶片以排除裂纹。",
+      "ex2": "Technicians inspected the turbine blades after the storm to rule out cracks.",
+      "t": "四川盆地首个亿吨级页岩油田诞生，配套的能源装备需求同步升温，turbine 等重型设备订单受关注。\n联想：turbine 与 turbo（涡轮增压）同源，核心都是“转起来做功”的机械意象。",
+      "root": "词根 turb(旋转, 拉丁, 同源 disturb 扰乱) + 后缀 -ine(机械名词) → 靠旋转做功的机器 → 涡轮机",
+      "d": "2026-12-19"
     }
   ],
   "preview": {
-    "hook": "今天的故事从波斯湾开始：伊朗称两艘油轮在霍尔木兹海峡附近爆炸，油价应声 [surge|surge] 逾4%，全球航运面临新一轮 [disruption|disruption]。镜头转向华盛顿，卢特尼克在国会为芯片被 [smuggle|smuggle] 至中国的指控辩解，议员要求补强监管 [mandate|mandate]；成本高企之下，企业利润被逐步 [erode|erode]，需求 [stagnant|stagnant]，于是纷纷重新审视 how to [outsource|outsource] 物流，同时想办法提升 employee [retention|retention]。能源、监管与职场三条线交织，谁能稳住人才、压住成本，谁就能在动荡里守住利润。",
+    "hook": "今天的故事从美股收盘说起：三大 [index|index] 涨超1%，存储股却大跌，Anthropic 大涨近13%、[valuation|valuation] 突破2万亿美元；另一边，四部门约谈哈尔滨市政府主要负责人，food-safety 的 [compliance|compliance] 与 [oversight|oversight] 被推到台前，江淮汽车宣布 [recall|recall] 部分尊界汽车。政策线同样密集，中央农村工作会议聚焦农民 [livelihood|livelihood]，人形机器人指南要 [standardize|standardize] 整个产业，四川盆地首个亿吨级页岩油田诞生也带火了 [turbine|turbine] 需求。市场分化、监管收紧、产业定标，三条线同时发力，读懂它们比追涨更值钱。",
     "impact": ""
   }
 }

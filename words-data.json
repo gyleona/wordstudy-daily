@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-20",
+  "updated_on": "2026-12-21",
   "quote": {
-    "en": "Fix the flaw, own the cost, and trust grows slow but sure.",
-    "zh": "修补缺陷、承担成本，信任虽慢却稳。"
+    "en": "Build the habit first; the results will follow quietly.",
+    "zh": "先养成习惯，成果自会悄然跟上。"
   },
   "story": {
-    "en": "In a day of scattered developments, the most concrete corporate news came from China's auto sector: an investigation into a brake pedal issue concluded that three models must be [recall|recall], with the [defect|defect] at the center of the probe, according to IT之家's morning briefing. The same roundup noted SF Intra-city's response to a swapped order involving Wang Ziru, and Microsoft's confirmation that it is pushing ahead with Windows 11 optimization.\n\nOn the data front, 财联社 reported that the Earth System Data International Exchange Center in Macao completed its first batch of [cross-border|cross-border] data exchange at 10:00:59, a step that carries obvious [compliance|compliance] implications for cross-jurisdiction data flows. Separately, a 中国经济网 piece on the unified national market asked where the bottlenecks lie, pointing to procurement preferences for local student milk and accountability for firms relocating, themes that touch [outsourcing|outsourcing] and the [workload|workload] borne by local regulators.\n\nScience and industry also moved: 观察者网 reported that China has built the world's largest high-current proton superconducting linear [accelerator|accelerator], while 中国青年网 highlighted computing power flowing across Inner Mongolia's grasslands. With a [reshuffle|reshuffle] of priorities expected in the coming 十五五 planning cycle, these threads — product safety, data governance and research infrastructure — are likely to shape the agenda into 2027.",
-    "cn": "多家行业协会本周表示，全球制造企业正倾向于对部分产品线实施[召回]([召回|recall])，原因是独立实验室在多家供应商提供的零部件中发现了反复出现的[缺陷]([缺陷|defect])。这一现象出现在消费电子与汽车零部件领域，促使质量团队在正式市场行动前加强检验与文件记录。\n\n与此同时，贸易机构称企业对[跨境]([跨境的|cross-border])供应安排的关注度上升，正在重新审视标签、安全认证与数据处理方面的[合规]([合规|compliance])要求。多家分销商已启动采购团队的内部[改组]([改组|reshuffle])，并将部分测试与物流[外包]([外包|outsourcing])给专业合作伙伴，以应对审计增多带来的更大[工作量]([工作量|workload])。\n\n分析人士提醒，这些调整是渐进而非突发的，成本控制将决定企业推进速度。不少人预计，质量保证将成为数字可追溯性的[加速器]([加速器|accelerator])，因为买家要求供应商提供更清晰的记录。当前关注点在于，协调一致的标准能否减少重复工作并重建对全球供应链的信心。"
+    "en": "China [launch|launch] a satellite internet low-orbit group of 32 satellites, a step to [consolidate|consolidate] its space-based network and [integrate|integrate] orbital connectivity with terrestrial systems. The December LPR held steady, while the Hong Kong Monetary Authority ordered banks to conduct [cyber|cyber] security reviews, sharpening [oversight|oversight] of digital risk. A tanker was hit by an unidentified drone in Iraqi waters, underlining the security challenge.\n\nOn the domestic front, the Ministry of Commerce set next year's work priorities, pledging to optimize trade-in policies for consumer goods. Meanwhile, Shanghai moved to unify regulation of taxis and ride-hailing under one integrated framework. Prosecutors filed charges against Yue Puyu for suspected bribery and influence peddling, a case that underscores the resolve to [prosecute|prosecute] corruption.\n\nIn fiscal and social policy, Han Wenxiu addressed employment and income growth, raising the basic [pension|pension], and the progress of local [debt|debt] resolution. Markets opened higher, with the KOSPI up 1.21% and the Nikkei 225 up 0.95%. The Gansu earthquake rescue and two rounds of rain and snow in Hubei kept attention on relief efforts.",
+    "cn": "我国成功[发射|launch]卫星互联网低轨32组卫星，进一步[巩固|consolidate]天基网络布局，推动太空与地面系统一体化融合。12月LPR维持不变，香港金管局要求银行开展网络安全复查，强化金融数字风险[监管|oversight]。一艘油轮在伊拉克领海遭不明无人机袭击，凸显安全挑战。\n\n国内方面，商务部部署明年工作，提出优化消费品以旧换新政策。上海推进出租汽车与网约车一体化监管，[巩固|consolidate]行业规则。检察机关依法对岳普煜涉嫌受贿、利用影响力受贿案提起公诉，彰显惩治腐败决心。\n\n财政与民生领域，韩文秀就就业增收、提高基本[养老金|pension]、地方化债进程发声。韩国KOSPI开盘上涨1.21%，日经225高开0.95%。甘肃地震救援与湖北两轮雨雪冰冻天气持续牵动人心。 随着[网络|cyber]诈骗案激增，检方决定[起诉|prosecute]涉案团伙，并推动银行[整合|integrate]监管系统，以避免更多家庭陷入[债务|debt]危机。"
   },
   "words": [
     {
@@ -27682,272 +27682,272 @@
       "d": "2026-12-16"
     },
     {
-      "w": "recall",
-      "ph": "/rɪˈkɔːl/",
-      "m": "(产品)召回；使想起",
+      "w": "consolidate",
+      "ph": "/kənˈsɒlɪdeɪt/",
+      "m": "v. 巩固；整合；合并",
       "c": "econ",
-      "pos": "n. / v.",
-      "en": "to ask customers to return a faulty product; to remember something; the official act of such return",
+      "pos": "v.",
+      "en": "to strengthen or combine into a single, more effective whole; common in corporate and policy contexts",
       "defs": [
         {
-          "cn": "(产品)召回",
-          "en": "to ask buyers to return a product due to a defect",
+          "cn": "巩固；强化",
+          "en": "to make a position or gain stronger and more secure",
           "pos": "v."
         },
         {
-          "cn": "召回令；召回行动",
-          "en": "an official order or campaign to take back goods",
-          "pos": "n."
+          "cn": "整合；合并",
+          "en": "to combine several parts or firms into one",
+          "pos": "v."
         },
         {
-          "cn": "使想起；忆起",
-          "en": "to bring a memory back to mind",
+          "cn": "使巩固（地位/优势）",
+          "en": "to consolidate a lead or market position",
           "pos": "v."
         }
       ],
-      "col": "issue a recall 发布召回 · recall notice 召回通知 · product recall 产品召回 · recall costs 召回成本",
-      "ex": "The automaker issued a recall covering three models after investigators found a brake-pedal defect.",
-      "exZh": "调查发现刹车踏板缺陷后，该车企对三款车型发起召回。",
-      "ex2": "I cannot recall exactly when the supplier first flagged the quality problem.",
-      "ex2Zh": "我记不清供应商究竟何时首次提示了质量问题。",
-      "t": "今日IT早报显示，尊界刹车踏板调查结果出炉，三大车型全部召回，品牌方随即启动售后与成本核算。\n职场提醒：遇到质量问题先写 recall notice，再谈责任划分；recall 与 withdraw 近义，但前者更强调官方强制与安全。",
-      "root": "前缀 re-(再、回，拉丁 re，同源 return 返回) + 词根 call(呼叫，古英语 ceallian，同源 call 呼叫) → 再叫回来 → 召回、忆起",
-      "d": "2026-12-20"
+      "col": "consolidate gains 巩固涨幅 · consolidate operations 整合业务 · consolidate market position 巩固市场地位 · consolidate debt 合并债务",
+      "ex": "After the LPR stayed unchanged, banks moved to consolidate their lending margins ahead of the year-end review.",
+      "exZh": "12月LPR维持不变后，银行在年末考核前着手巩固放贷利差。",
+      "ex2": "The group plans to consolidate three regional offices into one hub to cut overheads next year.",
+      "ex2Zh": "该集团计划明年把三个区域办事处整合为一个中心以削减开支。",
+      "t": "12月LPR维持不变，银行并未急于扩张，而是选择 consolidate 净息差与客户结构，为明年信贷投放留出余量。\n职场用法：季度复盘时把零散成果 consolidate 成一份清单，比罗列流水账更有说服力；近义词 merge 侧重合并主体，consolidate 更强调巩固与集约。",
+      "root": "前缀 con-(共同，拉丁 com-，同源 connect/combine) + 词根 solid(坚实，拉丁 solidus，同源 solid/solidity) + 后缀 -ate(动词，拉丁) → 把分散的东西变坚实、聚成一体 → 巩固、整合",
+      "d": "2026-12-21"
     },
     {
-      "w": "defect",
-      "ph": "/ˈdiːfekt/",
-      "m": "缺陷；瑕疵",
-      "c": "econ",
-      "pos": "n.",
-      "en": "a fault or imperfection in a product, system, or process, often in manufacturing or quality contexts",
-      "defs": [
-        {
-          "cn": "缺陷；瑕疵",
-          "en": "a fault or imperfection in a product or process",
-          "pos": "n."
-        },
-        {
-          "cn": "质量隐患",
-          "en": "a hidden quality problem that may cause failure",
-          "pos": "n."
-        },
-        {
-          "cn": "背叛(古义)",
-          "en": "archaic sense: desertion or betrayal",
-          "pos": "n."
-        }
-      ],
-      "col": "design defect 设计缺陷 · manufacturing defect 制造缺陷 · defect rate 缺陷率 · detect a defect 发现缺陷",
-      "ex": "Engineers traced the brake-pedal defect to a supplier's revised component specification.",
-      "exZh": "工程师将刹车踏板缺陷追溯到供应商修改过的零部件规格。",
-      "ex2": "A single defect in the billing system can delay thousands of customer refunds.",
-      "ex2Zh": "计费系统里的一处缺陷就可能延误数千笔客户退款。",
-      "t": "尊界三大车型因刹车踏板缺陷全部召回，调查结论把矛头指向零部件规格与质检环节，缺陷成本直接计入季度损益。\n对比记忆：defect 是产品层面的“毛病”，deficiency 多指能力或资源“不足”，两者常被混用。",
-      "root": "前缀 de-(离开、否定，拉丁 de，同源 depart 离开) + 词根 fect(做，拉丁 facere，同源 perfect 完美的) → 没做好 → 缺陷、瑕疵",
-      "d": "2026-12-20"
-    },
-    {
-      "w": "cross-border",
-      "ph": "/ˌkrɒs ˈbɔːdə(r)/",
-      "m": "跨境的；跨境交易",
-      "c": "econ",
-      "pos": "adj.",
-      "en": "involving movement of data, goods, or money between countries, common in trade and data-flow contexts",
-      "defs": [
-        {
-          "cn": "跨境的",
-          "en": "spanning two or more countries or jurisdictions",
-          "pos": "adj."
-        },
-        {
-          "cn": "跨境交易",
-          "en": "a transaction moving across national borders",
-          "pos": "n."
-        },
-        {
-          "cn": "跨境流动",
-          "en": "the flow of data or capital across borders",
-          "pos": "adj."
-        }
-      ],
-      "col": "cross-border data flow 数据跨境流动 · cross-border trade 跨境贸易 · cross-border payment 跨境支付 · cross-border exchange 跨境交换",
-      "ex": "The new center completed its first cross-border data exchange between Macao and overseas partners.",
-      "exZh": "该中心完成了澳门与海外伙伴之间的首批数据跨境交换。",
-      "ex2": "Cross-border payments still carry higher fees and slower settlement than domestic transfers.",
-      "ex2Zh": "跨境支付的费用仍高于境内转账，结算也更慢。",
-      "t": "财联社报道，地球系统数据国际交换中心（澳门）完成首批数据跨境交换，为科研与商业数据流动打开通道。\n日常用法：谈合规时说 cross-border data flow，谈生意时说 cross-border trade，一词两用，比 international 更强调“过境”动作。",
-      "root": "cross(穿越，古英语 cros，同源 across 横过) + border(边界，古法语 bordure，同源 boundary 边界) → 穿过边界 → 跨境的",
-      "d": "2026-12-20"
-    },
-    {
-      "w": "compliance",
-      "ph": "/kəmˈplaɪəns/",
-      "m": "合规；遵从",
+      "w": "oversight",
+      "ph": "/ˈəʊvəsaɪt/",
+      "m": "n. 监管；监督；疏忽",
       "c": "politics",
       "pos": "n.",
-      "en": "the act of obeying rules, laws, or standards; a department or function ensuring such obedience",
+      "en": "the act of supervising a process or institution; also a careless mistake (in regulatory/policy contexts)",
       "defs": [
         {
-          "cn": "合规；遵从",
-          "en": "the state of obeying laws, rules, or standards",
+          "cn": "监管；监督",
+          "en": "official supervision of an industry or institution",
           "pos": "n."
         },
         {
-          "cn": "合规部门",
-          "en": "the corporate function that monitors rule-following",
+          "cn": "疏忽；失察",
+          "en": "an unintentional failure to notice something",
           "pos": "n."
         },
         {
-          "cn": "依从性",
-          "en": "willingness to follow instructions or treatment",
+          "cn": " oversight committee",
+          "en": "a body that monitors an organization",
           "pos": "n."
         }
       ],
-      "col": "regulatory compliance 监管合规 · compliance risk 合规风险 · compliance officer 合规官 · ensure compliance 确保合规",
-      "ex": "Data centers handling cross-border exchange must prove compliance with local privacy rules.",
-      "exZh": "承接跨境数据交换的数据中心须证明其符合本地隐私规则。",
-      "ex2": "The bank hired a compliance officer to review every new product before launch.",
-      "ex2Zh": "银行聘请合规官在新产品上线前逐一审查。",
-      "t": "澳门数据跨境交换中心落地后，跨境数据流动的合规审查成为监管焦点，企业需就数据出境逐项备案。\n职场场景：合规部门常被称作 compliance，与 legal 分工不同——legal 管诉讼与合同，compliance 管“事前守规矩”。",
-      "root": "前缀 com-(完全，拉丁 com，同源 complete 完整) + 词根 pli(填满、满足，拉丁 plere，同源 supply 供给) + 后缀 -ance(名词) → 完全满足要求 → 合规",
-      "d": "2026-12-20"
+      "col": "regulatory oversight 监管监督 · oversight committee 监督委员会 · oversight failure 监管失察 · tighten oversight 收紧监督",
+      "ex": "Hong Kong's monetary authority asked banks to review cybersecurity, a fresh test of regulatory oversight.",
+      "exZh": "香港金管局要求银行开展网络安全复查，再次检验监管监督的力度。",
+      "ex2": "Analysts warned that weak oversight of ride-hailing platforms could leave passengers exposed.",
+      "ex2Zh": "分析师警告，对网约车平台监督不力可能让乘客暴露于风险。",
+      "t": "上海推进出租汽车与网约车一体化监管，正是把原先分散的 oversight 收拢到统一框架，避免平台之间规则打架。\n记忆点：oversight 有两副面孔——监管（oversight committee）与疏忽（an oversight）；语境决定褒贬，别一看到就译成“监督”。",
+      "root": "前缀 over-(在……之上，古英语 ofer，同源 over/overlook) + 词根 sight(看，古英语 gesiht，同源 sight/insight) → 从上方俯看 → 监督；看漏了 → 疏忽",
+      "d": "2026-12-21"
     },
     {
-      "w": "reshuffle",
-      "ph": "/ˌriːˈʃʌfl/",
-      "m": "改组；重新洗牌",
-      "c": "politics",
-      "pos": "n. / v.",
-      "en": "to reorganize a team, cabinet, or portfolio; a reorganization of positions or responsibilities",
-      "defs": [
-        {
-          "cn": "改组；重新洗牌",
-          "en": "to reorganize people or roles within an organization",
-          "pos": "v."
-        },
-        {
-          "cn": "人事改组",
-          "en": "a reshuffle of posts, esp. in government or management",
-          "pos": "n."
-        },
-        {
-          "cn": "重新安排",
-          "en": "to rearrange items or priorities",
-          "pos": "v."
-        }
-      ],
-      "col": "cabinet reshuffle 内阁改组 · management reshuffle 管理层改组 · portfolio reshuffle 资产组合重排 · reshuffle the team 重组团队",
-      "ex": "Analysts expect a management reshuffle after the recall exposed gaps in quality control.",
-      "exZh": "召回暴露质检漏洞后，分析师预计管理层将进行改组。",
-      "ex2": "The fund's portfolio reshuffle shifted weight from exporters to domestic services.",
-      "ex2Zh": "该基金的投资组合重排把权重从出口商转向内需服务。",
-      "t": "围绕芯片产地与供应链的战略调整持续发酵，外界关注相关团队是否迎来一轮 reshuffle，以应对产能与政策双重压力。\n记忆点：reshuffle 原指“重新洗牌”，人事、内阁、投资组合都能用；比 reform 更轻、更快。",
-      "root": "前缀 re-(再次，拉丁 re，同源 repeat 重复) + shuffle(洗牌，中古英语 shovelen，同源 shovel 铲动) → 再洗一次牌 → 改组、重排",
-      "d": "2026-12-20"
-    },
-    {
-      "w": "outsourcing",
-      "ph": "/ˈaʊtsɔːsɪŋ/",
-      "m": "外包；业务外委",
+      "w": "pension",
+      "ph": "/ˈpenʃn/",
+      "m": "n. 养老金；退休金",
       "c": "work",
       "pos": "n.",
-      "en": "the practice of contracting work to outside suppliers instead of doing it internally, common in operations and HR",
+      "en": "a regular payment made to a retired person, or the fund providing it; common in labor and welfare policy",
       "defs": [
         {
-          "cn": "外包；业务外委",
-          "en": "assigning work to external suppliers rather than in-house staff",
+          "cn": "养老金；退休金",
+          "en": "regular income paid after retirement",
           "pos": "n."
         },
         {
-          "cn": "外委生产",
-          "en": "contracting manufacturing to third-party plants",
+          "cn": "退休金制度",
+          "en": "a system or fund that pays retirement benefits",
           "pos": "n."
         },
         {
-          "cn": "外包决策",
-          "en": "the strategic choice to externalize a function",
-          "pos": "n."
+          "cn": "（动词）发放养老金",
+          "en": "to pay a pension to someone",
+          "pos": "v."
         }
       ],
-      "col": "outsourcing contract 外包合同 · IT outsourcing IT外包 · outsourcing costs 外包成本 · shift to outsourcing 转向外包",
-      "ex": "The manufacturer expanded outsourcing of non-core parts to cut fixed costs.",
-      "exZh": "该制造商扩大非核心零部件外包以削减固定成本。",
-      "ex2": "Some firms reversed outsourcing after quality problems surfaced at suppliers.",
-      "ex2Zh": "部分企业在供应商出现质量问题后回撤了外包安排。",
-      "t": "企业外迁要担责、统一大市场卡在哪——相关讨论把 outsourcing 与供应链责任重新推到台前，地方政府要求外迁企业承担相应义务。\n职场对照：outsourcing 是把业务交给外部，offshoring 是把业务搬到海外，两者常同时发生但含义不同。",
-      "root": "out(在外，古英语 ut，同源 outside 外面) + source(来源，古法语 sourse，同源 resource 资源) + 后缀 -ing(动名词) → 把来源放到外面 → 外包",
-      "d": "2026-12-20"
+      "col": "basic pension 基本养老金 · pension fund 养老基金 · raise the pension 提高养老金 · pension scheme 养老金计划",
+      "ex": "Officials signalled a rise in the basic pension alongside new measures to support employment and income growth.",
+      "exZh": "官员释放信号，将提高基本养老金，并配套出台支持就业增收的新举措。",
+      "ex2": "Many younger workers worry that their pension will be smaller than the one their parents receive.",
+      "ex2Zh": "许多年轻员工担心自己的养老金会少于父母那一代。",
+      "t": "韩文秀最新发声把就业增收、提高基本养老金与地方化债进程并列，pension 成为民生与财政之间的关键连接点。\n职场延伸：谈薪酬包时别只看月薪，pension contribution（养老金缴存）往往才是长期差距所在。",
+      "root": "词根 pens(=pend 悬挂、称量，拉丁 pendere，同源 pendant/depend) + 后缀 -ion(名词，拉丁) → 定期“称量发放”的钱 → 养老金、退休金",
+      "d": "2026-12-21"
     },
     {
-      "w": "workload",
-      "ph": "/ˈwɜːkləʊd/",
-      "m": "工作量；工作负荷",
-      "c": "work",
+      "w": "debt",
+      "ph": "/det/",
+      "m": "n. 债务；欠款",
+      "c": "econ",
       "pos": "n.",
-      "en": "the amount of work assigned to a person, team, or system, often in staffing and productivity contexts",
+      "en": "money owed to another party; used widely in fiscal, corporate and household finance",
       "defs": [
         {
-          "cn": "工作量；工作负荷",
-          "en": "the amount of work a person or team must handle",
+          "cn": "债务；欠款",
+          "en": "money that must be repaid to a creditor",
           "pos": "n."
         },
         {
-          "cn": "系统负载",
-          "en": "the load placed on a machine or network",
+          "cn": "负债状态",
+          "en": "the condition of owing money",
           "pos": "n."
         },
         {
-          "cn": "课业负担",
-          "en": "the volume of tasks assigned to students",
+          "cn": "（比喻）人情债",
+          "en": "a figurative obligation owed to someone",
           "pos": "n."
         }
       ],
-      "col": "heavy workload 繁重工作量 · workload distribution 工作量分配 · reduce workload 减轻负荷 · balance the workload 平衡工作量",
-      "ex": "After the recall, the quality team's workload doubled within a week.",
-      "exZh": "召回发生后，质检团队的工作量一周内翻倍。",
-      "ex2": "Managers should balance the workload before deadlines start to slip.",
-      "ex2Zh": "管理者应在截止期开始延误前平衡工作量。",
-      "t": "河南拟新增3家制造业创新中心，配套规划同时强调应急体系建设，一线岗位的 workload 与排班压力成为落地难点。\n生活化记忆：workload 是“压在你身上的活”，workload 重就说 heavy workload，比 busy 更客观、可量化。",
-      "root": "work(工作，古英语 weorc，同源 worker 工人) + load(负担，古英语 lād，同源 lade 装载) → 装在你身上的活 → 工作量",
-      "d": "2026-12-20"
+      "col": "local government debt 地方政府债务 · debt resolution 化债 · in debt 负债 · debt burden 债务负担",
+      "ex": "Beijing's latest briefing linked progress on local government debt resolution with support for wages and pensions.",
+      "exZh": "最新吹风会把地方化债进程与支持工资、养老金并列推进。",
+      "ex2": "The company cut its debt by selling two warehouses before the year-end audit.",
+      "ex2Zh": "公司在年末审计前卖掉两座仓库以削减债务。",
+      "t": "地方化债进程被列入明年重点工作，debt 不再只是账面数字，而是关系到基层工资与基本养老金的现金流问题。\n近义辨析：debt 是欠款总额，liability 是会计上的负债项目，arrears 特指逾期未付的欠款。",
+      "root": "词源拉丁 debitum(所欠之物)，源自 de-(离开，拉丁，同源 depart) + habere(持有，拉丁，同源 habit) → 本应持有却已离手之物 → 债务",
+      "d": "2026-12-21"
     },
     {
-      "w": "accelerator",
-      "ph": "/əkˈseləreɪtə(r)/",
-      "m": "加速器；推进器",
+      "w": "launch",
+      "ph": "/lɔːntʃ/",
+      "m": "v. 发射；推出；启动",
       "c": "tech",
-      "pos": "n.",
-      "en": "a device that speeds up particles or processes; also a program that speeds up startup growth",
+      "pos": "v.",
+      "en": "to send something into the air or space; to start or introduce a product, policy or campaign",
       "defs": [
         {
-          "cn": "加速器；推进器",
-          "en": "a device or program that speeds up a process",
-          "pos": "n."
+          "cn": "发射（卫星/火箭）",
+          "en": "to send a spacecraft or satellite into orbit",
+          "pos": "v."
         },
         {
-          "cn": "粒子加速器",
-          "en": "a machine that accelerates charged particles",
-          "pos": "n."
+          "cn": "推出；启动",
+          "en": "to introduce a product, policy or campaign",
+          "pos": "v."
         },
         {
-          "cn": "创业加速器",
-          "en": "a program that helps startups grow fast",
-          "pos": "n."
+          "cn": "发起（行动）",
+          "en": "to begin an initiative or operation",
+          "pos": "v."
         }
       ],
-      "col": "particle accelerator 粒子加速器 · startup accelerator 创业加速器 · linear accelerator 直线加速器 · accelerator program 加速计划",
-      "ex": "China completed the world's largest high-current superconducting proton linear accelerator.",
-      "exZh": "中国建成世界最大规模强流质子超导直线加速器。",
-      "ex2": "The startup joined an accelerator to speed up its product launch.",
-      "ex2Zh": "这家初创公司加入加速器项目以加快产品上市。",
-      "t": "观察者网报道，中国建成世界最大规模强流质子超导直线加速器，标志大科学装置能力再上台阶。\n延伸用法：商业语境里的 accelerator 指“创业加速器”，与物理装置同名不同义，靠上下文区分。",
-      "root": "前缀 ac-(加强，拉丁 ad，同源 adapt 适应) + 词根 celer(快，拉丁 celer，同源 celerity 迅速) + 后缀 -ator(工具、施动者) → 使变快的装置 → 加速器",
-      "d": "2026-12-20"
+      "col": "launch a satellite 发射卫星 · launch a product 推出产品 · launch a campaign 发起行动 · product launch 产品发布",
+      "ex": "China launched another batch of low-orbit satellites for its internet constellation this week.",
+      "exZh": "本周中国又成功发射一组用于卫星互联网星座的低轨卫星。",
+      "ex2": "The ministry will launch an upgraded trade-in programme for consumer goods next year.",
+      "ex2Zh": "商务部明年将启动升级版的消费品以旧换新计划。",
+      "t": "我国成功发射卫星互联网低轨32组卫星，launch 一词把商业航天与通信基建绑在一起，成为科技板块的高频动词。\n职场用法：launch a pilot（先试点）比直接 launch 全面铺开更稳妥，也更容易在预算评审时过关。",
+      "root": "词源古法语 lancier(投掷)，源自拉丁 lancea(长矛，同源 lance) → 把长矛掷出 → 发射、推出、启动",
+      "d": "2026-12-21"
+    },
+    {
+      "w": "cyber",
+      "ph": "/ˈsaɪbə(r)/",
+      "m": "adj. 网络的；网络空间的",
+      "c": "tech",
+      "pos": "adj.",
+      "en": "relating to computers, networks and the internet, especially security and crime; common in tech-policy news",
+      "defs": [
+        {
+          "cn": "网络的；网络空间的",
+          "en": "relating to computer networks and the internet",
+          "pos": "adj."
+        },
+        {
+          "cn": "网络安全的",
+          "en": "concerning protection against digital attacks",
+          "pos": "adj."
+        },
+        {
+          "cn": "网络犯罪的",
+          "en": "involving crime committed via networks",
+          "pos": "adj."
+        }
+      ],
+      "col": "cyber attack 网络攻击 · cyber security 网络安全 · cyber review 网络安全复查 · cyber defence 网络防御",
+      "ex": "Hong Kong's monetary authority ordered banks to conduct a cyber review after fresh warnings about attacks.",
+      "exZh": "在最新攻击警告之后，香港金管局要求银行开展网络安全复查。",
+      "ex2": "Regulators say AI tools are making cyber attacks cheaper and faster to carry out.",
+      "ex2Zh": "监管机构表示，AI 工具让网络攻击成本更低、速度更快。",
+      "t": "香港金管局要求银行开展 cyber 安全复查，同日媒体也报道 AI 正成为网络攻击的“利器”，防御战全面打响。\n构词提示：cyber- 是万能前缀，cyber attack、cyber defence、cyber crime 都能套；但单独作名词时指“网络空间”。",
+      "root": "前缀/词根 cyber-(舵手、控制，希腊 kybernētēs，同源 governor/govern) → 由“掌舵”引申为控制机器与网络 → 网络的、网络空间的",
+      "d": "2026-12-21"
+    },
+    {
+      "w": "prosecute",
+      "ph": "/ˈprɒsɪkjuːt/",
+      "m": "v. 起诉；提起公诉；执行",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to bring a criminal case against someone in court; also to carry out a plan or policy",
+      "defs": [
+        {
+          "cn": "起诉；提起公诉",
+          "en": "to formally accuse someone in a court of law",
+          "pos": "v."
+        },
+        {
+          "cn": "执行；推行",
+          "en": "to carry out a policy or plan to completion",
+          "pos": "v."
+        },
+        {
+          "cn": "（法律）追究",
+          "en": "to pursue a legal claim against a party",
+          "pos": "v."
+        }
+      ],
+      "col": "prosecute a case 提起公诉 · prosecute for bribery 因受贿起诉 · prosecute a policy 推行政策 · public prosecutor 检察官",
+      "ex": "Prosecutors brought charges against a former official for suspected bribery and influence-peddling.",
+      "exZh": "检察机关就一名前官员涉嫌受贿、利用影响力受贿案提起公诉。",
+      "ex2": "The regulator said it would prosecute firms that ignore the new disclosure rules.",
+      "ex2Zh": "监管机构表示将起诉无视新披露规定的公司。",
+      "t": "检察机关依法对岳普煜涉嫌受贿、利用影响力受贿案提起公诉，prosecute 再次成为反腐新闻里的核心动词。\n形近提醒：prosecute 起诉，persecute 迫害，一字之差、褒贬相反，考试里常被拿来设陷阱。",
+      "root": "前缀 pro-(向前，拉丁，同源 proceed/promote) + 词根 secut(=sequ 跟随，拉丁，同源 sequence/consecutive) + 后缀 -e → 一路跟到底 → 追诉、起诉",
+      "d": "2026-12-21"
+    },
+    {
+      "w": "integrate",
+      "ph": "/ˈɪntɪɡreɪt/",
+      "m": "v. 整合；一体化；融入",
+      "c": "work",
+      "pos": "v.",
+      "en": "to combine parts into a whole; to bring people or systems into full participation",
+      "defs": [
+        {
+          "cn": "整合；使一体化",
+          "en": "to combine separate parts into one system",
+          "pos": "v."
+        },
+        {
+          "cn": "融入；使成为一体",
+          "en": "to bring a group into full participation",
+          "pos": "v."
+        },
+        {
+          "cn": "（技术）集成",
+          "en": "to link software or systems so they work together",
+          "pos": "v."
+        }
+      ],
+      "col": "integrated regulation 一体化监管 · integrate systems 集成系统 · fully integrated 全面整合 · integrate into the team 融入团队",
+      "ex": "Shanghai is moving to integrate taxi and ride-hailing regulation under a single framework.",
+      "exZh": "上海正着手把巡游出租汽车与网约车的监管纳入统一框架。",
+      "ex2": "New hires need about three months to integrate into a cross-border project team.",
+      "ex2Zh": "新员工大约需要三个月才能融入一个跨境项目团队。",
+      "t": "上海推进出租汽车与网约车一体化监管，integrate 把两套平行规则合成一套，减少平台之间的套利空间。\n职场搭配：integrate A into B（把 A 并入 B）比 merge 更强调“运转顺畅”，常用于系统、流程与团队。",
+      "root": "前缀 in-(不、非，拉丁，同源 inactive) + 词根 teg(=tang 触碰，拉丁 tangere，同源 tangible) + 后缀 -ate(使……，拉丁) → 未被触碰、保持完整 → 使成整体、整合",
+      "d": "2026-12-21"
     }
   ],
   "preview": {
-    "hook": "今天的故事从一次刹车踏板 [defect|defect] 开始：尊界三大车型全部 [recall|recall]，调查把矛头指向零部件规格，质量成本一夜之间写进报表。同一时间，澳门的地球系统数据国际交换中心完成首批 [cross-border|cross-border] 数据交换，数据出境如何满足 [compliance|compliance] 成了监管新考题；企业外迁要不要担责，又把 [outsourcing|outsourcing] 与供应链责任推回台前，一线质检团队的 [workload|workload] 一周内翻倍，管理层 [reshuffle|reshuffle] 的传闻随之而起。科技侧，中国建成世界最大规模强流质子超导直线 [accelerator|accelerator]，大科学装置再进一步。缺陷、数据、产能三条线索里，谁承担、承担多快，正在决定下一轮竞争的胜负。",
+    "hook": "今天的故事从一串政策信号开始：12月LPR按兵不动，香港金管局要求银行做 [cyber|cyber] 安全复查，上海把出租车与网约车[oversight|oversight] [integrate|integrate] 成一套框架。财政端，韩文秀把就业增收、提高 [pension|pension] 与地方 [debt|debt] 化解进程并列，商务部则承诺优化以旧换新政策，意在 [consolidate|consolidate] 居民信心。科技线同样热闹，我国成功发射卫星互联网低轨32组卫星，[launch|launch] 节奏不减；执法线上，检察机关对岳普煜案提起公诉，[prosecute|prosecute] 一词重回头条。亚太开盘走高，KOSPI 涨1.21%、日经225高开0.95%，市场把这一轮解读为稳而非放。",
     "impact": ""
   }
 }

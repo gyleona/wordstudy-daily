@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-21",
+  "updated_on": "2026-12-22",
   "quote": {
-    "en": "Build the habit first; the results will follow quietly.",
-    "zh": "先养成习惯，成果自会悄然跟上。"
+    "en": "Revise the plan early; clarity rewards those who move first.",
+    "zh": "尽早修正计划，清晰只会奖赏先行动的人。"
   },
   "story": {
-    "en": "China [launch|launch] a satellite internet low-orbit group of 32 satellites, a step to [consolidate|consolidate] its space-based network and [integrate|integrate] orbital connectivity with terrestrial systems. The December LPR held steady, while the Hong Kong Monetary Authority ordered banks to conduct [cyber|cyber] security reviews, sharpening [oversight|oversight] of digital risk. A tanker was hit by an unidentified drone in Iraqi waters, underlining the security challenge.\n\nOn the domestic front, the Ministry of Commerce set next year's work priorities, pledging to optimize trade-in policies for consumer goods. Meanwhile, Shanghai moved to unify regulation of taxis and ride-hailing under one integrated framework. Prosecutors filed charges against Yue Puyu for suspected bribery and influence peddling, a case that underscores the resolve to [prosecute|prosecute] corruption.\n\nIn fiscal and social policy, Han Wenxiu addressed employment and income growth, raising the basic [pension|pension], and the progress of local [debt|debt] resolution. Markets opened higher, with the KOSPI up 1.21% and the Nikkei 225 up 0.95%. The Gansu earthquake rescue and two rounds of rain and snow in Hubei kept attention on relief efforts.",
-    "cn": "我国成功[发射|launch]卫星互联网低轨32组卫星，进一步[巩固|consolidate]天基网络布局，推动太空与地面系统一体化融合。12月LPR维持不变，香港金管局要求银行开展网络安全复查，强化金融数字风险[监管|oversight]。一艘油轮在伊拉克领海遭不明无人机袭击，凸显安全挑战。\n\n国内方面，商务部部署明年工作，提出优化消费品以旧换新政策。上海推进出租汽车与网约车一体化监管，[巩固|consolidate]行业规则。检察机关依法对岳普煜涉嫌受贿、利用影响力受贿案提起公诉，彰显惩治腐败决心。\n\n财政与民生领域，韩文秀就就业增收、提高基本[养老金|pension]、地方化债进程发声。韩国KOSPI开盘上涨1.21%，日经225高开0.95%。甘肃地震救援与湖北两轮雨雪冰冻天气持续牵动人心。 随着[网络|cyber]诈骗案激增，检方决定[起诉|prosecute]涉案团伙，并推动银行[整合|integrate]监管系统，以避免更多家庭陷入[债务|debt]危机。"
+    "en": "China's central leadership on December 22 convened a Politburo Standing Committee meeting chaired by Xi Jinping to study and deploy earthquake relief work in Huining, Gansu, as state media reported. Separately, the US House unanimously passed legislation to tighten semiconductor export controls, a move set to [curtail|curtail] shipments and intensify [scrutiny|scrutiny] of cross-border chip flows. In Hong Kong, the Hang Seng Tech Index fell 1.57% at midday, while A-shares saw more than 4,200 stocks decline and semiconductors [slump|slump] sharply, dragging the three major indices lower.\n\nDespite the equity weakness, China's express delivery volume surpassed 200 billion parcels for the first time in a year, a [surge|surge] underscoring resilient consumption and logistics. Beijing also moved to [enact|enact] measures supporting community services, highlighted by the one-year anniversary of the 'Good Mom Dumpling Team,' while party organizations in Hunan safeguarded transport, supply and livelihoods amid snow and wind. Analysts said such grassroots efforts help steady public [morale|morale] and support workforce [retention|retention] in difficult conditions.\n\nLooking ahead, markets will [recalibrate|recalibrate] expectations as a new cold wave hits most of China from tomorrow after a brief warming, and as Middle East risk, following Trump's meeting with Israel's new prime minister, pushes oil prices higher. Investors are watching whether export curbs and semiconductor weakness persist into the new year.",
+    "cn": "中共中央政治局常务委员会召开会议，研究部署甘肃会宁抗震救灾工作，习近平总书记主持会议。与此同时，美国众议院全票通过法案，收紧芯片出口管制，此举势将[削减|curtail]相关出货，并加大对跨境芯片流动的[审查|scrutiny]。港股方面，恒生科技指数午间下跌1.57%，蓝筹地产股涨幅居前；A股超4200只个股下跌，三大指数集体收跌，半导体板块[暴跌|slump]。\n\n与股市疲弱形成对比的是，我国快递年业务量首次突破2000亿件，这一[激增|surge]凸显消费与物流韧性。湖南各级党组织和党员干部在风雪中保畅通、保供应、保民生；北京“好妈妈饺子队”成立一年，以家的味道暖出社区温度。分析认为，此类基层举措有助于稳定[士气|morale]，并在困难条件下支撑人员[留任|retention]。相关法律与政策的[颁布（法律）|enact]亦为民生托底。\n\n展望后市，随着今明天我国大部短暂升温、新一股寒潮明起影响我国，以及特朗普会见以色列新总理后中东风险推升油价，市场将[重新校准|recalibrate]预期。投资者关注出口限制与半导体走弱是否会延续至新年。"
   },
   "words": [
     {
@@ -27682,272 +27682,272 @@
       "d": "2026-12-16"
     },
     {
-      "w": "consolidate",
-      "ph": "/kənˈsɒlɪdeɪt/",
-      "m": "v. 巩固；整合；合并",
+      "w": "curtail",
+      "ph": "/kɜːˈteɪl/",
+      "m": "v. 削减；限制（开支、出口等）",
       "c": "econ",
       "pos": "v.",
-      "en": "to strengthen or combine into a single, more effective whole; common in corporate and policy contexts",
+      "en": "to cut short or reduce, esp. spending, exports or rights; common in policy and budget contexts",
       "defs": [
         {
-          "cn": "巩固；强化",
-          "en": "to make a position or gain stronger and more secure",
+          "cn": "削减；限制",
+          "en": "to reduce or limit something such as spending or exports",
           "pos": "v."
         },
         {
-          "cn": "整合；合并",
-          "en": "to combine several parts or firms into one",
+          "cn": "缩短；截短",
+          "en": "to make something shorter in length or duration",
           "pos": "v."
         },
         {
-          "cn": "使巩固（地位/优势）",
-          "en": "to consolidate a lead or market position",
+          "cn": "剥夺（权利）",
+          "en": "to restrict someone's rights or privileges",
           "pos": "v."
         }
       ],
-      "col": "consolidate gains 巩固涨幅 · consolidate operations 整合业务 · consolidate market position 巩固市场地位 · consolidate debt 合并债务",
-      "ex": "After the LPR stayed unchanged, banks moved to consolidate their lending margins ahead of the year-end review.",
-      "exZh": "12月LPR维持不变后，银行在年末考核前着手巩固放贷利差。",
-      "ex2": "The group plans to consolidate three regional offices into one hub to cut overheads next year.",
-      "ex2Zh": "该集团计划明年把三个区域办事处整合为一个中心以削减开支。",
-      "t": "12月LPR维持不变，银行并未急于扩张，而是选择 consolidate 净息差与客户结构，为明年信贷投放留出余量。\n职场用法：季度复盘时把零散成果 consolidate 成一份清单，比罗列流水账更有说服力；近义词 merge 侧重合并主体，consolidate 更强调巩固与集约。",
-      "root": "前缀 con-(共同，拉丁 com-，同源 connect/combine) + 词根 solid(坚实，拉丁 solidus，同源 solid/solidity) + 后缀 -ate(动词，拉丁) → 把分散的东西变坚实、聚成一体 → 巩固、整合",
-      "d": "2026-12-21"
+      "col": "curtail spending 削减开支 · curtail exports 限制出口 · curtail rights 限制权利 · sharply curtail 大幅削减",
+      "ex": "The US House voted unanimously to curtail chip exports, a move that sent semiconductor shares lower across Asian markets.",
+      "exZh": "美国众议院全票通过收紧芯片出口管制的法案，亚洲半导体股应声下挫。",
+      "ex2": "Facing a tight budget, the department decided to curtail travel and freeze new hires for the coming quarter.",
+      "ex2Zh": "面对紧张的预算，该部门决定下季度削减差旅并冻结招聘。",
+      "t": "美国众议院全票通过法案，进一步 curtail 芯片出口管制，A股超4200只个股下跌、半导体板块领跌，恒生科技指数午盘跌1.57%。\n职场用法：预算吃紧时，管理者会说 curtail travel and hiring（削减差旅与招聘），比 cut 更正式、更有政策味。",
+      "root": "词根 curt(短，拉丁 curtus，同源 curt 简慢的、curtsey 屈膝礼) + 后缀 -ail(使动) → 使变短 → 削减、限制",
+      "d": "2026-12-22"
     },
     {
-      "w": "oversight",
-      "ph": "/ˈəʊvəsaɪt/",
-      "m": "n. 监管；监督；疏忽",
+      "w": "enact",
+      "ph": "/ɪˈnækt/",
+      "m": "v. 颁布（法律）；实施；扮演",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to pass a law or put a policy into effect; also to act out a role, in legal and political contexts",
+      "defs": [
+        {
+          "cn": "颁布；制定（法律）",
+          "en": "to pass a bill into law formally",
+          "pos": "v."
+        },
+        {
+          "cn": "实施；执行",
+          "en": "to put a policy or rule into practice",
+          "pos": "v."
+        },
+        {
+          "cn": "扮演；上演",
+          "en": "to act out a role on stage or in life",
+          "pos": "v."
+        }
+      ],
+      "col": "enact legislation 颁布立法 · enact a ban 实施禁令 · enact reforms 推行改革 · newly enacted 新颁布的",
+      "ex": "Lawmakers moved to enact stricter export rules, and the market read the vote as a signal of tighter trade policy.",
+      "exZh": "议员们推动颁布更严格的出口规则，市场将其解读为贸易政策收紧的信号。",
+      "ex2": "The company enacted a new remote-work policy that took effect at the start of the quarter.",
+      "ex2Zh": "公司颁布了新的远程办公政策，于本季度初生效。",
+      "t": "美国众议院全票通过法案，拟 enact 更严的芯片出口管制；同日安理会推荐波拉德为代理秘书长，政策与外交两条线同时收紧。\n对比记忆：enact 是“把法案变成法”，implement 是“把法变成行动”，前者在立法环节，后者在执行环节。",
+      "root": "前缀 en-(使，法语 en，同源 enable 使能够) + 词根 act(做、行动，拉丁 actus，同源 action 行动) → 使成为行动 → 颁布、实施",
+      "d": "2026-12-22"
+    },
+    {
+      "w": "scrutiny",
+      "ph": "/ˈskruːtəni/",
+      "m": "n. 审查；细查；严格监督",
       "c": "politics",
       "pos": "n.",
-      "en": "the act of supervising a process or institution; also a careless mistake (in regulatory/policy contexts)",
+      "en": "careful and critical examination, esp. by regulators, auditors or the public",
       "defs": [
         {
-          "cn": "监管；监督",
-          "en": "official supervision of an industry or institution",
+          "cn": "严格审查；细查",
+          "en": "close and critical examination by authorities or the public",
           "pos": "n."
         },
         {
-          "cn": "疏忽；失察",
-          "en": "an unintentional failure to notice something",
+          "cn": "监督；关注",
+          "en": "sustained public or regulatory attention",
           "pos": "n."
         },
         {
-          "cn": " oversight committee",
-          "en": "a body that monitors an organization",
+          "cn": "细看；端详",
+          "en": "a careful look at something in detail",
           "pos": "n."
         }
       ],
-      "col": "regulatory oversight 监管监督 · oversight committee 监督委员会 · oversight failure 监管失察 · tighten oversight 收紧监督",
-      "ex": "Hong Kong's monetary authority asked banks to review cybersecurity, a fresh test of regulatory oversight.",
-      "exZh": "香港金管局要求银行开展网络安全复查，再次检验监管监督的力度。",
-      "ex2": "Analysts warned that weak oversight of ride-hailing platforms could leave passengers exposed.",
-      "ex2Zh": "分析师警告，对网约车平台监督不力可能让乘客暴露于风险。",
-      "t": "上海推进出租汽车与网约车一体化监管，正是把原先分散的 oversight 收拢到统一框架，避免平台之间规则打架。\n记忆点：oversight 有两副面孔——监管（oversight committee）与疏忽（an oversight）；语境决定褒贬，别一看到就译成“监督”。",
-      "root": "前缀 over-(在……之上，古英语 ofer，同源 over/overlook) + 词根 sight(看，古英语 gesiht，同源 sight/insight) → 从上方俯看 → 监督；看漏了 → 疏忽",
-      "d": "2026-12-21"
+      "col": "under scrutiny 受到审查 · close scrutiny 严密审查 · regulatory scrutiny 监管审查 · come under scrutiny 遭到审视",
+      "ex": "Export controls on chips have put cross-border supply chains under intense scrutiny from regulators and investors alike.",
+      "exZh": "芯片出口管制让跨境供应链同时受到监管者与投资者的严密审视。",
+      "ex2": "After the audit, the branch's expense claims came under close scrutiny from headquarters.",
+      "ex2Zh": "审计之后，该分部的报销单受到总部的严格审查。",
+      "t": "众议院全票通过收紧芯片出口管制，跨境供应链随即进入 scrutiny 模式；检察机关对新疆生产建设兵团原副司令员李旭涉嫌受贿案提起公诉，也是反腐审查的一环。\n职场联想：scrutiny 常与 under 连用——under scrutiny 就是“被盯着看”，比 check 更有压力感。",
+      "root": "词根 scrut(翻查、搜寻，拉丁 scrutari，同源 inscrutable 难以捉摸的) + 后缀 -iny(名词) → 翻查的行为 → 细查、审查",
+      "d": "2026-12-22"
     },
     {
-      "w": "pension",
-      "ph": "/ˈpenʃn/",
-      "m": "n. 养老金；退休金",
-      "c": "work",
-      "pos": "n.",
-      "en": "a regular payment made to a retired person, or the fund providing it; common in labor and welfare policy",
-      "defs": [
-        {
-          "cn": "养老金；退休金",
-          "en": "regular income paid after retirement",
-          "pos": "n."
-        },
-        {
-          "cn": "退休金制度",
-          "en": "a system or fund that pays retirement benefits",
-          "pos": "n."
-        },
-        {
-          "cn": "（动词）发放养老金",
-          "en": "to pay a pension to someone",
-          "pos": "v."
-        }
-      ],
-      "col": "basic pension 基本养老金 · pension fund 养老基金 · raise the pension 提高养老金 · pension scheme 养老金计划",
-      "ex": "Officials signalled a rise in the basic pension alongside new measures to support employment and income growth.",
-      "exZh": "官员释放信号，将提高基本养老金，并配套出台支持就业增收的新举措。",
-      "ex2": "Many younger workers worry that their pension will be smaller than the one their parents receive.",
-      "ex2Zh": "许多年轻员工担心自己的养老金会少于父母那一代。",
-      "t": "韩文秀最新发声把就业增收、提高基本养老金与地方化债进程并列，pension 成为民生与财政之间的关键连接点。\n职场延伸：谈薪酬包时别只看月薪，pension contribution（养老金缴存）往往才是长期差距所在。",
-      "root": "词根 pens(=pend 悬挂、称量，拉丁 pendere，同源 pendant/depend) + 后缀 -ion(名词，拉丁) → 定期“称量发放”的钱 → 养老金、退休金",
-      "d": "2026-12-21"
-    },
-    {
-      "w": "debt",
-      "ph": "/det/",
-      "m": "n. 债务；欠款",
+      "w": "slump",
+      "ph": "/slʌmp/",
+      "m": "n./v. 暴跌；骤降；不景气",
       "c": "econ",
+      "pos": "n./v.",
+      "en": "a sudden sharp fall in prices, sales or activity; to decline steeply, in market contexts",
+      "defs": [
+        {
+          "cn": "暴跌；骤降",
+          "en": "a sudden sharp decline in prices or sales",
+          "pos": "n."
+        },
+        {
+          "cn": "（经济）不景气",
+          "en": "a period of weak economic activity",
+          "pos": "n."
+        },
+        {
+          "cn": "骤降；下跌",
+          "en": "to fall sharply in value or volume",
+          "pos": "v."
+        }
+      ],
+      "col": "market slump 市场暴跌 · sales slump 销售骤降 · slump in demand 需求骤降 · hit a slump 陷入低谷",
+      "ex": "A-share semiconductor names led a broad slump, with more than 4,200 stocks closing lower on the day.",
+      "exZh": "A股半导体板块领跌，全天超过4200只个股收跌。",
+      "ex2": "Retail sales slumped during the cold snap as shoppers stayed home and postponed purchases.",
+      "ex2Zh": "寒潮期间消费者待在家中推迟购物，零售销售骤降。",
+      "t": "A股超4200只个股下跌、三大指数集体收跌，半导体大跌；恒生科技指数午盘跌1.57%，蓝筹地产股逆势领涨，市场分化明显。\n记忆法：slump 与 slump（瘫坐）同形——价格像人一样“一屁股坐下去”，就是暴跌、不景气。",
+      "root": "词源为拟声词，古英语/中古英语 slumpen(沉重地落下，同源 lump 块、团) → 沉重下坠 → 价格骤降、经济不景气",
+      "d": "2026-12-22"
+    },
+    {
+      "w": "surge",
+      "ph": "/sɜːdʒ/",
+      "m": "n./v. 激增；飙升；涌动",
+      "c": "econ",
+      "pos": "n./v.",
+      "en": "a sudden large increase in volume, price or demand; to rise sharply, in economic contexts",
+      "defs": [
+        {
+          "cn": "激增；飙升",
+          "en": "a sudden sharp increase in amount or price",
+          "pos": "n."
+        },
+        {
+          "cn": "涌动；涌入",
+          "en": "to move forward in a strong wave",
+          "pos": "v."
+        },
+        {
+          "cn": "（需求）猛增",
+          "en": "to rise rapidly in demand or activity",
+          "pos": "v."
+        }
+      ],
+      "col": "surge in demand 需求激增 · price surge 价格飙升 · surge ahead 大幅领先 · a surge of orders 订单激增",
+      "ex": "China's express delivery volume topped 200 billion parcels for the first time, a surge driven by year-end shopping.",
+      "exZh": "我国快递年业务量首次突破2000亿件，年末购物推动业务量激增。",
+      "ex2": "Oil prices edged up as Middle East risk rose after the Trump meeting with Israel's new premier.",
+      "ex2Zh": "特朗普会见以色列新总理后中东风险上升，油价小幅走高。",
+      "t": "我国快递年业务量首次突破2000亿件，年末贺岁档连续5天单日票房破亿，消费端出现明显 surge；中东风险推升油价，能源价格同步走高。\n职场例句：订单 surge 时，团队要提前排班；surge 作动词时常接 in，如 demand surged in Q4。",
+      "root": "前缀 sur-(向上、超过，拉丁 super，同源 surface 表面) + 词根 g(拉丁 gurgere 涌，同源 regurgitate 反刍) → 向上涌 → 激增、涌动",
+      "d": "2026-12-22"
+    },
+    {
+      "w": "morale",
+      "ph": "/məˈrɑːl/",
+      "m": "n. 士气；斗志；精神状态",
+      "c": "work",
       "pos": "n.",
-      "en": "money owed to another party; used widely in fiscal, corporate and household finance",
+      "en": "the confidence and enthusiasm of a group, esp. employees or teams, in workplace contexts",
       "defs": [
         {
-          "cn": "债务；欠款",
-          "en": "money that must be repaid to a creditor",
+          "cn": "士气；斗志",
+          "en": "the confidence and spirit of a group or team",
           "pos": "n."
         },
         {
-          "cn": "负债状态",
-          "en": "the condition of owing money",
+          "cn": "精神状态",
+          "en": "the overall mood or psychological state of people",
           "pos": "n."
         },
         {
-          "cn": "（比喻）人情债",
-          "en": "a figurative obligation owed to someone",
+          "cn": "道德准则（旧义）",
+          "en": "moral principles or standards of conduct",
           "pos": "n."
         }
       ],
-      "col": "local government debt 地方政府债务 · debt resolution 化债 · in debt 负债 · debt burden 债务负担",
-      "ex": "Beijing's latest briefing linked progress on local government debt resolution with support for wages and pensions.",
-      "exZh": "最新吹风会把地方化债进程与支持工资、养老金并列推进。",
-      "ex2": "The company cut its debt by selling two warehouses before the year-end audit.",
-      "ex2Zh": "公司在年末审计前卖掉两座仓库以削减债务。",
-      "t": "地方化债进程被列入明年重点工作，debt 不再只是账面数字，而是关系到基层工资与基本养老金的现金流问题。\n近义辨析：debt 是欠款总额，liability 是会计上的负债项目，arrears 特指逾期未付的欠款。",
-      "root": "词源拉丁 debitum(所欠之物)，源自 de-(离开，拉丁，同源 depart) + habere(持有，拉丁，同源 habit) → 本应持有却已离手之物 → 债务",
-      "d": "2026-12-21"
+      "col": "boost morale 提振士气 · low morale 士气低落 · morale among staff 员工士气 · morale booster 士气鼓舞",
+      "ex": "After a year of cost cuts, managers are looking for ways to lift morale without raising headcount.",
+      "exZh": "经历一年的成本削减后，管理者正设法在不增加人手的情况下提振士气。",
+      "ex2": "The team's morale rose after the project shipped ahead of schedule and the client sent thanks.",
+      "ex2Zh": "项目提前交付、客户致谢后，团队士气明显回升。",
+      "t": "日本高市政府不支持率创新高，扩军与民生形成零和博弈，执政团队 morale 承压；国内快递业务量破2000亿件，一线网点年末加班，士气管理成关键。\n职场用法：morale 不可数，常说 boost / lift / damage morale，比 spirit 更常用于组织层面。",
+      "root": "词根 mor(风俗、习惯，拉丁 mos/moris，同源 moral 道德的) + 后缀 -ale(形容词转名词) → 群体的风气 → 士气、精神状态",
+      "d": "2026-12-22"
     },
     {
-      "w": "launch",
-      "ph": "/lɔːntʃ/",
-      "m": "v. 发射；推出；启动",
-      "c": "tech",
-      "pos": "v.",
-      "en": "to send something into the air or space; to start or introduce a product, policy or campaign",
+      "w": "retention",
+      "ph": "/rɪˈtenʃn/",
+      "m": "n. 留任；保留；留存率",
+      "c": "work",
+      "pos": "n.",
+      "en": "the ability to keep employees, customers or data; common in HR and business contexts",
       "defs": [
         {
-          "cn": "发射（卫星/火箭）",
-          "en": "to send a spacecraft or satellite into orbit",
-          "pos": "v."
+          "cn": "员工留任；保留",
+          "en": "the act of keeping employees or members in an organization",
+          "pos": "n."
         },
         {
-          "cn": "推出；启动",
-          "en": "to introduce a product, policy or campaign",
-          "pos": "v."
+          "cn": "留存率",
+          "en": "the rate at which customers or users stay",
+          "pos": "n."
         },
         {
-          "cn": "发起（行动）",
-          "en": "to begin an initiative or operation",
-          "pos": "v."
+          "cn": "记忆力；保持",
+          "en": "the ability to remember or hold something",
+          "pos": "n."
         }
       ],
-      "col": "launch a satellite 发射卫星 · launch a product 推出产品 · launch a campaign 发起行动 · product launch 产品发布",
-      "ex": "China launched another batch of low-orbit satellites for its internet constellation this week.",
-      "exZh": "本周中国又成功发射一组用于卫星互联网星座的低轨卫星。",
-      "ex2": "The ministry will launch an upgraded trade-in programme for consumer goods next year.",
-      "ex2Zh": "商务部明年将启动升级版的消费品以旧换新计划。",
-      "t": "我国成功发射卫星互联网低轨32组卫星，launch 一词把商业航天与通信基建绑在一起，成为科技板块的高频动词。\n职场用法：launch a pilot（先试点）比直接 launch 全面铺开更稳妥，也更容易在预算评审时过关。",
-      "root": "词源古法语 lancier(投掷)，源自拉丁 lancea(长矛，同源 lance) → 把长矛掷出 → 发射、推出、启动",
-      "d": "2026-12-21"
+      "col": "talent retention 人才留任 · customer retention 客户留存 · retention rate 留存率 · retention bonus 留任奖金",
+      "ex": "With hiring frozen, the firm shifted its focus from recruitment to retention of key staff.",
+      "exZh": "招聘冻结后，公司把重点从招人转向留住核心员工。",
+      "ex2": "Subscription retention improved after the app simplified its cancellation process.",
+      "ex2Zh": "应用简化退订流程后，订阅留存率有所提升。",
+      "t": "在成本收紧、招聘放缓的背景下，企业把 KPI 从招聘转向 retention；年末快递业务量破2000亿件，一线网点如何留住分拣员成为管理难题。\n对比记忆：retention 是“留住”，attrition 是“自然流失”，两者常成对出现在 HR 报告中。",
+      "root": "前缀 re-(回、再，拉丁 re，同源 return 返回) + 词根 ten(握、持，拉丁 tenere，同源 tenant 租户) + 后缀 -tion(名词) → 往回握住 → 保留、留任",
+      "d": "2026-12-22"
     },
     {
-      "w": "cyber",
-      "ph": "/ˈsaɪbə(r)/",
-      "m": "adj. 网络的；网络空间的",
-      "c": "tech",
-      "pos": "adj.",
-      "en": "relating to computers, networks and the internet, especially security and crime; common in tech-policy news",
-      "defs": [
-        {
-          "cn": "网络的；网络空间的",
-          "en": "relating to computer networks and the internet",
-          "pos": "adj."
-        },
-        {
-          "cn": "网络安全的",
-          "en": "concerning protection against digital attacks",
-          "pos": "adj."
-        },
-        {
-          "cn": "网络犯罪的",
-          "en": "involving crime committed via networks",
-          "pos": "adj."
-        }
-      ],
-      "col": "cyber attack 网络攻击 · cyber security 网络安全 · cyber review 网络安全复查 · cyber defence 网络防御",
-      "ex": "Hong Kong's monetary authority ordered banks to conduct a cyber review after fresh warnings about attacks.",
-      "exZh": "在最新攻击警告之后，香港金管局要求银行开展网络安全复查。",
-      "ex2": "Regulators say AI tools are making cyber attacks cheaper and faster to carry out.",
-      "ex2Zh": "监管机构表示，AI 工具让网络攻击成本更低、速度更快。",
-      "t": "香港金管局要求银行开展 cyber 安全复查，同日媒体也报道 AI 正成为网络攻击的“利器”，防御战全面打响。\n构词提示：cyber- 是万能前缀，cyber attack、cyber defence、cyber crime 都能套；但单独作名词时指“网络空间”。",
-      "root": "前缀/词根 cyber-(舵手、控制，希腊 kybernētēs，同源 governor/govern) → 由“掌舵”引申为控制机器与网络 → 网络的、网络空间的",
-      "d": "2026-12-21"
-    },
-    {
-      "w": "prosecute",
-      "ph": "/ˈprɒsɪkjuːt/",
-      "m": "v. 起诉；提起公诉；执行",
-      "c": "politics",
-      "pos": "v.",
-      "en": "to bring a criminal case against someone in court; also to carry out a plan or policy",
-      "defs": [
-        {
-          "cn": "起诉；提起公诉",
-          "en": "to formally accuse someone in a court of law",
-          "pos": "v."
-        },
-        {
-          "cn": "执行；推行",
-          "en": "to carry out a policy or plan to completion",
-          "pos": "v."
-        },
-        {
-          "cn": "（法律）追究",
-          "en": "to pursue a legal claim against a party",
-          "pos": "v."
-        }
-      ],
-      "col": "prosecute a case 提起公诉 · prosecute for bribery 因受贿起诉 · prosecute a policy 推行政策 · public prosecutor 检察官",
-      "ex": "Prosecutors brought charges against a former official for suspected bribery and influence-peddling.",
-      "exZh": "检察机关就一名前官员涉嫌受贿、利用影响力受贿案提起公诉。",
-      "ex2": "The regulator said it would prosecute firms that ignore the new disclosure rules.",
-      "ex2Zh": "监管机构表示将起诉无视新披露规定的公司。",
-      "t": "检察机关依法对岳普煜涉嫌受贿、利用影响力受贿案提起公诉，prosecute 再次成为反腐新闻里的核心动词。\n形近提醒：prosecute 起诉，persecute 迫害，一字之差、褒贬相反，考试里常被拿来设陷阱。",
-      "root": "前缀 pro-(向前，拉丁，同源 proceed/promote) + 词根 secut(=sequ 跟随，拉丁，同源 sequence/consecutive) + 后缀 -e → 一路跟到底 → 追诉、起诉",
-      "d": "2026-12-21"
-    },
-    {
-      "w": "integrate",
-      "ph": "/ˈɪntɪɡreɪt/",
-      "m": "v. 整合；一体化；融入",
+      "w": "recalibrate",
+      "ph": "/ˌriːˈkælɪbreɪt/",
+      "m": "v. 重新校准；调整（预期、策略）",
       "c": "work",
       "pos": "v.",
-      "en": "to combine parts into a whole; to bring people or systems into full participation",
+      "en": "to adjust expectations, strategy or instruments again after new data, in business contexts",
       "defs": [
         {
-          "cn": "整合；使一体化",
-          "en": "to combine separate parts into one system",
+          "cn": "重新校准",
+          "en": "to adjust an instrument or measure again for accuracy",
           "pos": "v."
         },
         {
-          "cn": "融入；使成为一体",
-          "en": "to bring a group into full participation",
+          "cn": "调整（预期/策略）",
+          "en": "to revise expectations or plans after new information",
           "pos": "v."
         },
         {
-          "cn": "（技术）集成",
-          "en": "to link software or systems so they work together",
+          "cn": "重新定位",
+          "en": "to reset one's position or approach",
           "pos": "v."
         }
       ],
-      "col": "integrated regulation 一体化监管 · integrate systems 集成系统 · fully integrated 全面整合 · integrate into the team 融入团队",
-      "ex": "Shanghai is moving to integrate taxi and ride-hailing regulation under a single framework.",
-      "exZh": "上海正着手把巡游出租汽车与网约车的监管纳入统一框架。",
-      "ex2": "New hires need about three months to integrate into a cross-border project team.",
-      "ex2Zh": "新员工大约需要三个月才能融入一个跨境项目团队。",
-      "t": "上海推进出租汽车与网约车一体化监管，integrate 把两套平行规则合成一套，减少平台之间的套利空间。\n职场搭配：integrate A into B（把 A 并入 B）比 merge 更强调“运转顺畅”，常用于系统、流程与团队。",
-      "root": "前缀 in-(不、非，拉丁，同源 inactive) + 词根 teg(=tang 触碰，拉丁 tangere，同源 tangible) + 后缀 -ate(使……，拉丁) → 未被触碰、保持完整 → 使成整体、整合",
-      "d": "2026-12-21"
+      "col": "recalibrate expectations 调整预期 · recalibrate strategy 调整策略 · recalibrate the model 重新校准模型 · recalibrate forecasts 修正预测",
+      "ex": "After the export-control vote, analysts had to recalibrate their forecasts for chipmakers' fourth-quarter revenue.",
+      "exZh": "出口管制法案通过后，分析师不得不重新校准芯片企业四季度营收预测。",
+      "ex2": "When the deadline moved forward, the team recalibrated its plan and reassigned two engineers.",
+      "ex2Zh": "截止日期提前后，团队调整了计划并重新分配了两名工程师。",
+      "t": "众议院全票通过收紧芯片出口管制，A股半导体大跌，卖方连夜 recalibrate 盈利预测；恒生科技指数午盘跌1.57%，资金也在重新校准仓位。\n职场高频：数据一变就 recalibrate your expectations（把预期重新标定），比 change 显得有依据、有分寸。",
+      "root": "前缀 re-(再，拉丁 re，同源 repeat 重复) + 词根 calibr(口径、管径，阿拉伯语 qālib 模具，同源 caliber 口径) + 后缀 -ate(动词) → 再量一次口径 → 重新校准、调整预期",
+      "d": "2026-12-22"
     }
   ],
   "preview": {
-    "hook": "今天的故事从一串政策信号开始：12月LPR按兵不动，香港金管局要求银行做 [cyber|cyber] 安全复查，上海把出租车与网约车[oversight|oversight] [integrate|integrate] 成一套框架。财政端，韩文秀把就业增收、提高 [pension|pension] 与地方 [debt|debt] 化解进程并列，商务部则承诺优化以旧换新政策，意在 [consolidate|consolidate] 居民信心。科技线同样热闹，我国成功发射卫星互联网低轨32组卫星，[launch|launch] 节奏不减；执法线上，检察机关对岳普煜案提起公诉，[prosecute|prosecute] 一词重回头条。亚太开盘走高，KOSPI 涨1.21%、日经225高开0.95%，市场把这一轮解读为稳而非放。",
+    "hook": "今天的故事从华盛顿开始：众议院全票通过法案，要 [curtail|curtail] 芯片出口，并准备 [enact|enact] 更严规则，亚洲市场随即上演一场 [slump|slump]——恒生科技指数午盘跌1.57%，A股超4200只个股收跌，半导体领跌，跨境供应链被置于严密 [scrutiny|scrutiny] 之下，分析师连夜 [recalibrate|recalibrate] 四季度盈利预测。另一头，我国快递年业务量首破2000亿件，贺岁档连续5天单日票房破亿，消费端出现明显 [surge|surge]；中东风险推升油价。企业内部的情绪则更谨慎：招聘冻结后，HR 把重心从招人转向 [retention|retention]，管理者担心一年的成本削减已经伤到 [morale|morale]。政策跑得比预测快，先 recalibrate 的团队，才接得住下一波 surge 与 slump。",
     "impact": ""
   }
 }

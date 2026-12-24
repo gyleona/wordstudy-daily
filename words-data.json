@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-23",
+  "updated_on": "2026-12-24",
   "quote": {
-    "en": "Master the fundamentals, then let consistency carry you past the noise.",
-    "zh": "先吃透基本功，再让坚持带你穿过喧嚣。"
+    "en": "Learn the rules, then let patient judgment outlast the noise.",
+    "zh": "先学规则，再以耐心判断穿越喧嚣。"
   },
   "story": {
-    "en": "China, the EU and Japan jointly opposed a U.S. bill to [restrict|restrict] chip exports, while the Philadelphia Semiconductor Index fell 4% in a pre-market report on A-shares. The coordinated pushback underscores how export controls are reshaping global technology supply chains, with Beijing's development commission issuing a document to support major private-sector projects as a counterweight.\n\nIn corporate news, JD Group announced a fresh capital [injection|injection] into Dreame Technology, and Kimi released its first Flash model, K3.2 Flash. SpaceX achieved the first full recovery of an orbital-class rocket with Starship's dual recovery, a milestone described as the \"holy grail\" of rocket technology. Meanwhile, Xiaopeng opened its L4 driverless robotaxi service to the public, marking a significant [rollout|rollout] of autonomous mobility.\n\nGeopolitically, the selection of a new UN secretary-general has [stall|stall], with the Security Council recommending an interim head. Iraqi and Yemeni security developments added to regional uncertainty. Analysts remain [overweight|overweight] on Hang Seng tech names, which rose over 2%, even as the U.S. [mandate|mandate] on chip export curbs faces trilateral opposition. Companies may need to [repatriate|repatriate] profits amid regulatory [disruption|disruption], while investors watch whether the chip-export standoff and UN deadlock resolve before year-end.",
-    "cn": "全球市场在年末阶段保持谨慎基调。监管层继续[限制|restrict]敏感技术出口，并加强对跨境资本流动的审查，试图在国家安全与开放贸易之间取得平衡。投资者担忧，此类措施可能在接下来数月令跨境投资与供应链扩张陷入[停滞|stall]。\n\n流动性方面，市场对央行新一轮[注资|injection]的预期支撑了风险偏好，但分析人士提醒，新型数字支付基础设施的[推广|rollout]节奏在不同地区可能并不均衡。基金经理仍选择性超配防御性板块，跨国企业则在更严格的合规要求下，面临更明确的[指令|mandate]，需将利润从高税负辖区汇回。由此带来的业务[颠覆|disruption]正在重塑企业战略。\n\n展望未来，关键问题在于政策协调能否避免跨境活动长期停滞。随着技术[颠覆|disruption]加速、监管指令框架仍在演进，投资者应预期波动将延续至新一年。"
+    "en": "China's Ministry of Commerce said on December 24 that Beijing and Washington agreed to [defer|defer] the joint arrangement for the Kuala Lumpur economic and trade consultations, a decision that keeps the negotiating track alive rather than closing it. In Washington, President Trump signalled he leans toward a [veto|veto] of the chip bill, a move that would reshape the policy backdrop for semiconductor firms. Investors, meanwhile, treated the news as a [catalyst|catalyst]: US stocks rose across the board, with memory-chip shares staging a [rebound|rebound] and Nvidia gaining more than 4 percent.\n\nThe corporate and diplomatic calendar was crowded. The National Development and Reform Commission presented 46 investment projects to private enterprises, a step aimed at lifting business [morale|morale] and broadening private capital's role. Analysts said JD.com's investment in Dreame is a cost-effective choice for the e-commerce group's [outbound|outbound] expansion, supporting its global layout. Separately, the UN General Assembly appointed Deputy Secretary-General Pollard as acting Secretary-General, a [nominee|nominee] who takes the helm at a delicate moment.\n\nRisk and regulation also intruded. A chemical plant explosion in Xinjiang County, Yuncheng, Shanxi, drew emergency attention, while a bus plunged into a ravine in Chiapas, Mexico, killing more than ten people. The studio of singer Cyndi Wang issued a statement condemning AI [synthetic|synthetic] images that falsely portrayed intimate contact with the star. Chinese authorities also released new mandatory national standards for automobiles. As year-end temperatures slide, with the 0°C line pushing south toward northeastern Yunnan and southern Guizhou, officials and markets now wait to see whether the deferred talks can deliver a durable framework in 2027.",
+    "cn": "商务部新闻发言人12月24日就中美同意吉隆坡经贸磋商联合安排延期发表谈话，表示双方选择[推迟|defer]这一安排，而非终止磋商轨道。与此同时，特朗普暗示倾向于[否决|veto]芯片法案，半导体行业的政策前景因此再添变数。美股三大指数集体走高，存储芯片股出现[反弹|rebound]，英伟达涨逾4%，市场将上述消息视为推动情绪回暖的[催化剂|catalyst]。\n\n国内层面，国家发展改革委向民营企业推介46个投资项目，意在提振企业[士气|morale]、拓宽民间资本空间。专家称注资追觅是京东出海性价比之选，助力其全球化布局。国际方面，联合国大会任命副秘书长波拉德为代理秘书长，这位[被提名人|nominee]在敏感时点接掌联合国事务。\n\n风险与监管同样交织。山西运城新绛一化工厂发生爆炸，墨西哥恰帕斯州客车坠沟致十余人死亡；王心凌工作室就多人晒AI[合成的|synthetic]“亲密合照”发布声明，指其虚构不当亲密互动。汽车强制性国家标准同日发布。中央气象台预计27日最低气温0℃线南压至云南东北部、贵州南部至华南北部一带，年末寒潮之下，各方仍在观察延期后的经贸磋商能否在2027年形成稳定框架。 今年出境旅游市场明显回暖，[出境的|outbound]客流较去年同期大幅增长，带动了航空与酒店业的复苏。"
   },
   "words": [
     {
@@ -27682,272 +27682,272 @@
       "d": "2026-12-16"
     },
     {
-      "w": "restrict",
-      "ph": "/rɪˈstrɪkt/",
-      "m": "v. 限制；约束（出口、准入、规模）",
+      "w": "defer",
+      "ph": "/dɪˈfɜːr/",
+      "m": "v. 推迟；延期；顺从",
       "c": "politics",
       "pos": "v.",
-      "en": "to limit the size, amount, or range of something, esp. in trade, policy, or regulation contexts",
+      "en": "to delay or postpone something; to yield to another's judgment in formal contexts",
       "defs": [
         {
-          "cn": "限制；约束",
-          "en": "to keep something within limits; to curb its scope",
+          "cn": "推迟；延期",
+          "en": "to postpone an event or decision to a later time",
           "pos": "v."
         },
         {
-          "cn": "限定于某范围",
-          "en": "to confine something to a particular area or group",
+          "cn": "顺从；听从",
+          "en": "to yield to someone's authority or judgment",
           "pos": "v."
         },
         {
-          "cn": "管制（出口/准入）",
-          "en": "to impose official controls on exports or access",
+          "cn": "延期安排",
+          "en": "to delay a scheduled arrangement or plan",
           "pos": "v."
         }
       ],
-      "col": "restrict exports 限制出口 · restrict access 限制准入 · restrict growth 抑制增长 · be restricted to 仅限于",
-      "ex": "China, the EU and Japan jointly opposed a US bill that would restrict chip exports, arguing it would fragment global supply chains.",
-      "exZh": "中国、欧盟和日本一致反对美国一项限制芯片出口的法案，认为它会割裂全球供应链。",
-      "ex2": "The company will restrict new hiring to core engineering roles until margins recover next year.",
-      "ex2Zh": "在利润率明年恢复之前，公司将把新增招聘限定在核心工程岗位。",
-      "t": "纽约时报中文网报道，中国、欧盟和日本一致反对美国一项限制芯片出口的法案——三方罕见同声，说明各国都担心 restrict 出口会反噬自身产业链。\n职场记忆：预算吃紧时，经理会说 restrict spending to essentials（只批必要开支），比 cut 更强调“划定边界”。",
-      "root": "前缀 re-(向后、再，拉丁，同源 return 返回) + 词根 strict(=string 拉紧，拉丁，同源 strict 严格的、constrict 收缩) → 向后拉紧 → 限制、约束",
-      "d": "2026-12-23"
+      "col": "defer a decision 推迟决定 · defer payment 延期付款 · defer to authority 听从权威 · defer the schedule 延后日程",
+      "ex": "Beijing and Washington agreed to defer the joint arrangement for their Kuala Lumpur trade consultations, keeping business talks alive into next year.",
+      "exZh": "中美同意推迟吉隆坡经贸磋商的联合安排，使商业谈判延续到明年。",
+      "ex2": "When the board could not agree on the merger, they chose to defer the vote until the next quarter.",
+      "ex2Zh": "董事会无法就合并达成一致，于是决定将投票推迟到下季度。",
+      "t": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话，双方选择 defer 联合安排，为后续谈判留出窗口。\n职场里也常用 defer：预算没定就先 defer the decision，比直接说 no 更留余地。",
+      "root": "前缀 de-(向下、离开，拉丁，同源 descend 下降) + 词根 fer(携带，拉丁，同源 transfer 转移) → 把事往下带 → 推迟、延后",
+      "d": "2026-12-24"
     },
     {
-      "w": "injection",
-      "ph": "/ɪnˈdʒekʃn/",
-      "m": "n. 注资；注入（资金、流动性）",
+      "w": "nominee",
+      "ph": "/ˌnɒmɪˈniː/",
+      "m": "n. 被提名人；候选人",
+      "c": "politics",
+      "pos": "n.",
+      "en": "a person officially proposed for a position, award, or office; a candidate in elections or appointments",
+      "defs": [
+        {
+          "cn": "被提名人；候选人",
+          "en": "a person proposed for a position or award",
+          "pos": "n."
+        },
+        {
+          "cn": "提名对象",
+          "en": "someone formally named for an office or honor",
+          "pos": "n."
+        },
+        {
+          "cn": "获提名者",
+          "en": "a candidate put forward by a party or group",
+          "pos": "n."
+        }
+      ],
+      "col": "presidential nominee 总统候选人 · award nominee 奖项提名者 · board nominee 董事会提名人 · nominee for the post 该职位提名人",
+      "ex": "The UN General Assembly appointed the deputy secretary-general as acting secretary-general, a nominee whose mandate now runs through a transition period.",
+      "exZh": "联合国大会任命副秘书长为代理秘书长，这位被提名人的任期贯穿过渡期。",
+      "ex2": "Every nominee for the central bank board must disclose past consulting contracts before the hearing.",
+      "ex2Zh": "每位央行董事会提名人都必须在听证会前披露过往咨询合同。",
+      "t": "联合国大会任命副秘书长波拉德为代理秘书长，这位 nominee 的任命正值机构人事过渡期。\n提名机制也见于企业：board nominee 要过听证与披露两关，比普通 hire 更透明。",
+      "root": "词根 nomin(名字，拉丁，同源 nominate 提名、nominal 名义上的) + 后缀 -ee(被动者，法语) → 被点名的人 → 被提名人",
+      "d": "2026-12-24"
+    },
+    {
+      "w": "rebound",
+      "ph": "/rɪˈbaʊnd/",
+      "m": "v./n. 反弹；回升；回弹",
       "c": "econ",
-      "pos": "n.",
-      "en": "a large amount of money or resources put into a company, market, or economy; in finance, a capital injection",
+      "pos": "v.",
+      "en": "to recover in price or value after a fall; a sharp recovery in markets or economic data",
       "defs": [
         {
-          "cn": "注资；注入资金",
-          "en": "a large sum of money put into a firm or market",
+          "cn": "反弹；回升",
+          "en": "to rise again after a decline in price or value",
+          "pos": "v."
+        },
+        {
+          "cn": "回弹；恢复",
+          "en": "a recovery after a setback or drop",
           "pos": "n."
         },
         {
-          "cn": "注射（医疗）",
-          "en": "the act of injecting a substance into the body",
-          "pos": "n."
-        },
-        {
-          "cn": "（流动性）投放",
-          "en": "central-bank liquidity added to the banking system",
+          "cn": "价格反弹",
+          "en": "a price rebound in financial markets",
           "pos": "n."
         }
       ],
-      "col": "capital injection 资本注资 · cash injection 现金注入 · liquidity injection 流动性投放 · a fresh injection of funds 新一轮资金注入",
-      "ex": "JD Group's cash injection into Dreame Technology signals a push into robotics and smart hardware.",
-      "exZh": "京东集团向追觅科技注资，释放出加码机器人与智能硬件的信号。",
-      "ex2": "Analysts expect a fresh liquidity injection from the central bank before the year-end funding squeeze.",
-      "ex2Zh": "分析师预计央行会在年底资金面紧张前投放新一轮流动性。",
-      "t": "IT之家报道，京东集团向追觅科技注资，这笔 capital injection 被解读为电商巨头向机器人赛道延伸的又一步。\n区分记忆：injection 是“一次性大额注入”，infusion 更强调持续输血；医院里的“打针”也是 injection，联想“一针见效”。",
-      "root": "前缀 in-(向内，拉丁，同源 inflow 流入) + 词根 ject(=jac 投、掷，拉丁，同源 project 投射、reject 拒绝) + 后缀 -ion(名词，拉丁) → 投进去 → 注入、注资",
-      "d": "2026-12-23"
+      "col": "rebound sharply 大幅反弹 · price rebound 价格反弹 · rebound from lows 自低位回升 · earnings rebound 盈利回升",
+      "ex": "US stocks closed higher as memory-chip shares rebounded, with Nvidia gaining more than 4% on the day.",
+      "exZh": "美股三大指数集体走高，存储芯片股反弹，英伟达涨逾4%。",
+      "ex2": "After two weak quarters, the retailer's sales rebounded once holiday discounts kicked in.",
+      "ex2Zh": "经历两个疲软季度后，零售商在节日折扣推动下销售回升。",
+      "t": "美股三大指数集体走高，存储芯片股 rebound，英伟达涨逾4%，市场情绪随之修复。\n反弹不等于反转：rebound 是价格从低点回升，recovery 更强调基本面修复，别混用。",
+      "root": "前缀 re-(再、回，拉丁，同源 return 返回) + 词根 bound(弹跳，法语 bondir 跳跃) → 再弹回来 → 反弹、回升",
+      "d": "2026-12-24"
     },
     {
-      "w": "rollout",
-      "ph": "/ˈrəʊlaʊt/",
-      "m": "n. 推广；全面铺开（产品、服务）",
-      "c": "tech",
-      "pos": "n.",
-      "en": "the official launch or gradual introduction of a new product, service, or policy to users",
-      "defs": [
-        {
-          "cn": "推广；铺开",
-          "en": "the staged introduction of a product or policy",
-          "pos": "n."
-        },
-        {
-          "cn": "（新车/新机）发布",
-          "en": "the public launch of a new model or device",
-          "pos": "n."
-        },
-        {
-          "cn": "（政策）落地实施",
-          "en": "the implementation of a policy across regions",
-          "pos": "n."
-        }
-      ],
-      "col": "product rollout 产品推广 · phased rollout 分阶段铺开 · nationwide rollout 全国铺开 · rollout schedule 推广时间表",
-      "ex": "XPeng opened its L4 driverless taxi service to the public, marking the first large-scale rollout of its kind in China.",
-      "exZh": "小鹏向公众开放L4级无人驾驶出租车服务，这是国内同类服务首次大规模铺开。",
-      "ex2": "The bank delayed the rollout of its new payment app after users reported login errors.",
-      "ex2Zh": "在用户反映登录故障后，该银行推迟了新支付应用的推广。",
-      "t": "IT之家消息，小鹏L4级无人驾驶出租车向公众开放，这一 rollout 被视为自动驾驶从测试走向商业运营的关键一步。\n职场用法：项目会上常说 rollout plan（上线计划），强调“分阶段、有节奏”，区别于一次性的 launch。",
-      "root": "动词短语 roll out(滚出来、铺展开，古英语 roll 滚动 + out 向外) → 把东西铺开 → 引申为产品、政策的分阶段推广",
-      "d": "2026-12-23"
-    },
-    {
-      "w": "stall",
-      "ph": "/stɔːl/",
-      "m": "v./n. 停滞；陷入僵局；熄火",
+      "w": "veto",
+      "ph": "/ˈviːtəʊ/",
+      "m": "v./n. 否决；否决权",
       "c": "politics",
       "pos": "v.",
-      "en": "to stop making progress or come to a halt, esp. talks, negotiations, or an economy; also a market stand",
+      "en": "to reject or block a proposed law or decision; the power to do so",
       "defs": [
         {
-          "cn": "停滞；陷入僵局",
-          "en": "to stop progressing; to reach a deadlock",
+          "cn": "否决；否决权",
+          "en": "to reject a proposal or the power to block it",
           "pos": "v."
         },
         {
-          "cn": "（发动机）熄火",
-          "en": "of an engine, to stop running suddenly",
+          "cn": "行使否决",
+          "en": "to exercise the right to block a decision",
           "pos": "v."
         },
         {
-          "cn": "摊位；货摊",
-          "en": "a small open-fronted shop or market stand",
+          "cn": "否决票",
+          "en": "a vote that blocks an official action",
           "pos": "n."
         }
       ],
-      "col": "talks stall 谈判陷入僵局 · stall for time 拖延时间 · economic growth stalls 经济增长停滞 · market stall 市场摊位",
-      "ex": "The selection of a new UN secretary-general has stalled, with the Security Council recommending an interim head.",
-      "exZh": "新任联合国秘书长的遴选陷入僵局，安理会推荐了过渡时期负责人。",
-      "ex2": "Sales stalled in the fourth quarter as shoppers waited for year-end discounts.",
-      "ex2Zh": "由于消费者等待年终折扣，第四季度销售陷入停滞。",
-      "t": "美国之音报道，新任联合国秘书长遴选陷僵局，安理会推荐过渡时期负责人——diplomatic talks 一旦 stall，往往意味着各方在关键人选上互不让步。\n对比记忆：stall 强调“卡住不动”，delay 只是“推迟”；发动机熄火也叫 stall，画面感很强。",
-      "root": "源自古英语 steall(站立处、畜栏，同源 stall 摊位、install 安置) → 站在原处不动 → 停滞、熄火",
-      "d": "2026-12-23"
+      "col": "veto a bill 否决法案 · exercise a veto 行使否决权 · veto power 否决权 · presidential veto 总统否决",
+      "ex": "Trump hinted he leans toward vetoing the chip bill, a move that would reshape funding for the sector.",
+      "exZh": "特朗普暗示倾向于否决芯片法案，此举将重塑该行业的资金安排。",
+      "ex2": "The committee can veto any merger that threatens competition in the local market.",
+      "ex2Zh": "委员会可否决任何威胁本地市场竞争的合并交易。",
+      "t": "一财主播说，特朗普暗示倾向于 veto 芯片法案，若成真将改变相关产业资金流向。\n职场里 veto 也指一票否决：经理对预算有 veto power，团队提案就得先过这一关。",
+      "root": "词根 vet(禁止，拉丁 veto 我禁止，同源 veto 本身) + 后缀 -o(第一人称动词词尾) → 我说不行 → 否决、否决权",
+      "d": "2026-12-24"
     },
     {
-      "w": "repatriate",
-      "ph": "/ˌriːˈpætrieɪt/",
-      "m": "v. 汇回（利润、资金）；遣返",
-      "c": "econ",
-      "pos": "v.",
-      "en": "to send money or profits back to one's home country; also to return a person to their country of origin",
-      "defs": [
-        {
-          "cn": "汇回（利润/资金）",
-          "en": "to bring overseas profits or capital back home",
-          "pos": "v."
-        },
-        {
-          "cn": "遣返（人员）",
-          "en": "to send a person back to their home country",
-          "pos": "v."
-        },
-        {
-          "cn": "（文物）归还",
-          "en": "to return cultural objects to their country of origin",
-          "pos": "v."
-        }
-      ],
-      "col": "repatriate profits 汇回利润 · repatriate capital 资金回流 · repatriate workers 遣返工人 · repatriation of earnings 收益汇回",
-      "ex": "Multinationals may repatriate more overseas earnings if the proposed tax changes take effect.",
-      "exZh": "若拟议的税收调整生效，跨国公司可能汇回更多海外收益。",
-      "ex2": "The firm helped repatriate dozens of employees stranded abroad after the travel ban.",
-      "ex2Zh": "该公司协助遣返了数十名因旅行禁令滞留海外的员工。",
-      "t": "在美股费城半导体指数大跌4%的背景下，投资者关注跨国企业是否会把海外利润 repatriate 回本土，资金回流方向直接影响汇率与股价。\n职场延伸：HR 口中的 repatriation 指“外派员工回国安置”，与 finance 的“利润汇回”同源不同义。",
-      "root": "前缀 re-(回，拉丁，同源 return 返回) + 词根 patri(父亲、祖国，拉丁，同源 patriot 爱国者、patriotic 爱国的) + 后缀 -ate(动词，拉丁) → 送回祖国 → 汇回、遣返",
-      "d": "2026-12-23"
-    },
-    {
-      "w": "overweight",
-      "ph": "/ˌəʊvəˈweɪt/",
-      "m": "adj./n. 超配（评级高于中性）；超重",
+      "w": "outbound",
+      "ph": "/ˈaʊtbaʊnd/",
+      "m": "adj. 出境的；向外输出的",
       "c": "econ",
       "pos": "adj.",
-      "en": "in finance, a rating meaning an investor should hold more of a stock or sector than the benchmark; also above normal weight",
+      "en": "travelling or moving away from a home country; relating to outward investment or shipments",
       "defs": [
         {
-          "cn": "超配（投资评级）",
-          "en": "a rating to hold more than the benchmark weight",
+          "cn": "出境的；向外输出的",
+          "en": "moving or directed away from a home base",
           "pos": "adj."
         },
         {
-          "cn": "超重的（体重）",
-          "en": "weighing more than is healthy or normal",
+          "cn": "对外投资的",
+          "en": "relating to investment flowing abroad",
           "pos": "adj."
         },
         {
-          "cn": "超配头寸",
-          "en": "an allocation above the benchmark level",
-          "pos": "n."
+          "cn": "出境方向",
+          "en": "describing travel or freight leaving a country",
+          "pos": "adj."
         }
       ],
-      "col": "overweight rating 超配评级 · overweight position 超配头寸 · overweight in tech 在科技股上超配 · upgrade to overweight 上调至超配",
-      "ex": "Brokers turned overweight on Hong Kong tech after the Hang Seng Index rose more than 2%.",
-      "exZh": "在恒生指数涨超2%后，券商对港股科技板块转为超配。",
-      "ex2": "Fund managers are overweight in energy as oil prices climbed sharply.",
-      "ex2Zh": "随着油价显著上涨，基金经理在能源板块上超配。",
-      "t": "恒生指数与恒生科技指数均涨超2%，多家券商随即把港股科技股上调至 overweight，与美股费城半导体指数大跌4%形成鲜明反差。\n对比记忆：overweight 超配 ↔ underweight 低配，neutral 中性；健康语境里 overweight 则是“超重”，同一个词两种人生。",
-      "root": "前缀 over-(超过，古英语，同源 overdo 过度) + 词根 weight(重量，古英语，同源 weigh 称重) → 分量超过标准 → 超重、超配",
-      "d": "2026-12-23"
+      "col": "outbound investment 对外投资 · outbound tourism 出境游 · outbound freight 出境货运 · outbound flight 出境航班",
+      "ex": "Experts said injecting capital into Dreame was a cost-effective outbound choice for JD, helping its global expansion.",
+      "exZh": "专家称注资追觅是京东出海的性价比之选，助力其全球化布局。",
+      "ex2": "Outbound shipments from the port rose 6% last month as overseas orders picked up.",
+      "ex2Zh": "随着海外订单回升，该港口上月出境货运量增长6%。",
+      "t": "专家称注资追觅是京东出海性价比之选，这笔 outbound 投资被视为全球化布局的一步。\n出境游、出境货运也用 outbound，与 inbound 入境相对，方向感要记牢。",
+      "root": "前缀 out-(向外，古英语，同源 outside 外面) + 词根 bound(前往、方向，古英语 bindan 系缚→bound 去往) → 向外去 → 出境的",
+      "d": "2026-12-24"
     },
     {
-      "w": "mandate",
-      "ph": "/ˈmændeɪt/",
-      "m": "n./v. 指令；授权；强制要求",
-      "c": "politics",
-      "pos": "n.",
-      "en": "an official order or authority to do something; to require something by rule, esp. in policy and regulation",
-      "defs": [
-        {
-          "cn": "指令；授权",
-          "en": "official authority or an order to act",
-          "pos": "n."
-        },
-        {
-          "cn": "强制要求",
-          "en": "to require something by law or rule",
-          "pos": "v."
-        },
-        {
-          "cn": "（选举）民意授权",
-          "en": "a voter-granted authority to govern",
-          "pos": "n."
-        }
-      ],
-      "col": "policy mandate 政策指令 · regulatory mandate 监管授权 · mandate disclosure 强制披露 · a clear mandate 明确的授权",
-      "ex": "The regulator issued a mandate requiring banks to disclose climate-related risks.",
-      "exZh": "监管机构发布指令，要求银行披露气候相关风险。",
-      "ex2": "The new government claimed a clear mandate to cut spending after the election.",
-      "ex2Zh": "新政府称选举后获得了削减开支的明确授权。",
-      "t": "发改委发文支持民企重大项目，这类 policy mandate 往往直接决定资金与审批节奏；同时监管层对数据披露的强制要求也在加码。\n职场记忆：老板说 this is a mandate, not a suggestion（这是指令，不是建议），语气比 request 强硬得多。",
-      "root": "词根 man(=manus 手，拉丁，同源 manual 手工的、manage 管理) + 词根 dat(=dare 给，拉丁，同源 data 数据、donate 捐赠) → 交到手上 → 授权、指令",
-      "d": "2026-12-23"
-    },
-    {
-      "w": "disruption",
-      "ph": "/dɪsˈrʌpʃn/",
-      "m": "n. 颠覆；中断；业务受阻",
+      "w": "morale",
+      "ph": "/məˈrɑːl/",
+      "m": "n. 士气；斗志",
       "c": "work",
       "pos": "n.",
-      "en": "a major change that upsets an industry or market; also an interruption to normal operations or services",
+      "en": "the confidence and enthusiasm of a group, especially employees or teams, in a workplace context",
       "defs": [
         {
-          "cn": "颠覆（行业）",
-          "en": "radical change that reshapes an industry",
+          "cn": "士气；斗志",
+          "en": "confidence and enthusiasm of a group or team",
           "pos": "n."
         },
         {
-          "cn": "中断；受阻",
-          "en": "an interruption to normal service or workflow",
+          "cn": "团队士气",
+          "en": "the spirit of employees in an organization",
           "pos": "n."
         },
         {
-          "cn": "（供应链）扰动",
-          "en": "a disturbance to supply chains or logistics",
+          "cn": "精神状态",
+          "en": "the general mental state of a group",
           "pos": "n."
         }
       ],
-      "col": "digital disruption 数字化颠覆 · supply chain disruption 供应链中断 · service disruption 服务中断 · cause disruption 造成中断",
-      "ex": "The AI rollout is causing disruption across entry-level roles in finance and media.",
-      "exZh": "AI的推广正在金融和媒体行业的初级岗位上造成冲击。",
-      "ex2": "Cold snap warnings raised fears of power and transport disruption in northern China.",
-      "ex2Zh": "寒潮预警引发了对中国北方电力和交通中断的担忧。",
-      "t": "寒潮蓝色预警称局地降温超14℃，北方大部和江南东部将现强降温，交通与电力部门提前备战，以防出现 service disruption。\n职场语境：disruption 常被用来描述技术对岗位的冲击，与 disruption 形容词 disruptive（颠覆性的）成对记忆。",
-      "root": "前缀 dis-(分开、打乱，拉丁，同源 dismiss 解散) + 词根 rupt(断裂，拉丁，同源 rupture 破裂、erupt 爆发) + 后缀 -ion(名词) → 打断、撕裂 → 中断、颠覆",
-      "d": "2026-12-23"
+      "col": "boost morale 提振士气 · low morale 士气低落 · staff morale 员工士气 · morale hit 士气受挫",
+      "ex": "After the restructuring, managers held weekly check-ins to lift morale among the remaining staff.",
+      "exZh": "重组后，管理者每周开会以提振留任员工的士气。",
+      "ex2": "The actor's remarks about on-set chaos sparked debate about morale in the entertainment industry.",
+      "ex2Zh": "该演员关于片场混乱的言论引发了对娱乐圈士气的讨论。",
+      "t": "李乃文谈演员不对词为何变猜人游戏，行业乱象引反思，片场 morale 成为讨论焦点。\n职场里 morale 常与 budget 挂钩：预算紧时先砍团建，士气反而先受伤。",
+      "root": "词根 mor(道德、风气，拉丁 mos/moris 习俗) + 后缀 -ale(形容词、名词化，拉丁) → 群体的风气 → 士气、斗志",
+      "d": "2026-12-24"
+    },
+    {
+      "w": "synthetic",
+      "ph": "/sɪnˈθetɪk/",
+      "m": "adj. 合成的；人造的；综合的",
+      "c": "tech",
+      "pos": "adj.",
+      "en": "made by chemical or artificial process rather than natural; also relating to combined or generated content",
+      "defs": [
+        {
+          "cn": "合成的；人造的",
+          "en": "made artificially rather than naturally",
+          "pos": "adj."
+        },
+        {
+          "cn": "AI生成的",
+          "en": "generated or produced by artificial intelligence",
+          "pos": "adj."
+        },
+        {
+          "cn": "综合的",
+          "en": "formed by combining different elements",
+          "pos": "adj."
+        }
+      ],
+      "col": "synthetic data 合成数据 · synthetic image 合成图像 · synthetic material 合成材料 · synthetic content 合成内容",
+      "ex": "Multiple users posted synthetic images of themselves with a singer, prompting her studio to issue a statement.",
+      "exZh": "多人晒出与某歌手的合成合照，促使工作室发表声明。",
+      "ex2": "ST Huayi plans to shoot an AI film with a total investment of no more than 20 million yuan.",
+      "ex2Zh": "ST华谊拟投拍一部AI电影，总投资不超过2000万元。",
+      "t": "多人晒AI合成的与王心凌亲密合照，工作室声明指其虚构不当互动，synthetic 内容监管再被讨论。\nST华谊拟投拍AI电影《狄仁杰之持械入唐》，总投资不超2000万元，合成制作正进入商业片。",
+      "root": "前缀 syn-(共同、一起，希腊，同源 synthesis 综合) + 词根 thet(放置，希腊 tithenai 放) + 后缀 -ic(形容词，希腊) → 放在一起 → 合成的",
+      "d": "2026-12-24"
+    },
+    {
+      "w": "catalyst",
+      "ph": "/ˈkætəlɪst/",
+      "m": "n. 催化剂；促成因素",
+      "c": "econ",
+      "pos": "n.",
+      "en": "something that speeds up a change or event, especially in markets or policy; a substance that speeds a reaction",
+      "defs": [
+        {
+          "cn": "催化剂；促成因素",
+          "en": "a factor that speeds up change or an event",
+          "pos": "n."
+        },
+        {
+          "cn": "市场催化因素",
+          "en": "a market event that triggers a price move",
+          "pos": "n."
+        },
+        {
+          "cn": "化学催化剂",
+          "en": "a substance that speeds a chemical reaction",
+          "pos": "n."
+        }
+      ],
+      "col": "growth catalyst 增长催化剂 · market catalyst 市场催化因素 · serve as a catalyst 充当催化剂 · policy catalyst 政策催化",
+      "ex": "Analysts called the chip-stock rebound a short-term catalyst, though they warned it may not last.",
+      "exZh": "分析师称芯片股反弹是短期催化因素，但警告其未必持续。",
+      "ex2": "The new investment projects for private firms could act as a catalyst for local manufacturing.",
+      "ex2Zh": "向民营企业推介的新投资项目或成为本地制造业的催化剂。",
+      "t": "美股存储芯片股反弹、英伟达涨逾4%，被视作短线 catalyst，但分析师提醒未必持久。\n发改委向民企推介46个投资项目，政策被看作民间投资的 catalyst，关键看落地速度。",
+      "root": "前缀 cata-(向下、彻底，希腊，同源 catalogue 目录) + 词根 lys(松开、分解，希腊 lysis 分解) + 后缀 -st(施动者) → 使分解加速者 → 催化剂",
+      "d": "2026-12-24"
     }
   ],
   "preview": {
-    "hook": "今天的头条从一张分裂的盘面说起：恒生指数与恒生科技指数均涨超2%，券商立刻把港股科技股调成 [overweight|overweight]，而美股费城半导体指数却大跌4%。政策端，发改委发文支持民企重大项目，这纸 [mandate|mandate] 被资金读成实打实的信号；贸易端，中国、欧盟和日本一致反对美国一项 [restrict|restrict] 芯片出口的法案，担心供应链被割裂。联合国秘书长遴选则陷入 [stall|stall]，安理会只能推荐过渡负责人。企业动作同样密集：京东集团向追觅科技来了一笔 cash [injection|injection]，小鹏L4级无人驾驶出租车向公众开放，成为国内首次大规模 [rollout|rollout]。跨国公司在盘算要不要把海外利润 [repatriate|repatriate]，职场里 AI 引发的 [disruption|disruption] 正悄悄改写初级岗位的招聘逻辑。",
+    "hook": "今天的故事从中美经贸磋商说起：双方同意 [defer|defer] 吉隆坡联合安排，谈判窗口被拉长；美股存储芯片股 [rebound|rebound]，英伟达涨逾4%，被称作短线 [catalyst|catalyst]。华盛顿那边，特朗普暗示倾向 [veto|veto] 芯片法案；企业端，注资追觅被视为京东 [outbound|outbound] 布局的性价比之选，发改委向民企推介46个投资项目。人事与内容也在变化：联合国大会任命波拉德为代理秘书长，这位 [nominee|nominee] 任期贯穿过渡期；AI [synthetic|synthetic]亲密合照引发声明，ST华谊拟投拍AI电影。回到办公室，片场乱象让 [morale|morale] 成为热词，政策与市场信号正一起改写新一年的节奏。",
     "impact": ""
   }
 }

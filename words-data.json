@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-24",
+  "updated_on": "2026-12-25",
   "quote": {
-    "en": "Learn the rules, then let patient judgment outlast the noise.",
-    "zh": "先学规则，再以耐心判断穿越喧嚣。"
+    "en": "Learn the fundamentals, then let patient judgment outlast the noise.",
+    "zh": "学好基本功，再让耐心的判断熬过喧嚣。"
   },
   "story": {
-    "en": "China's Ministry of Commerce said on December 24 that Beijing and Washington agreed to [defer|defer] the joint arrangement for the Kuala Lumpur economic and trade consultations, a decision that keeps the negotiating track alive rather than closing it. In Washington, President Trump signalled he leans toward a [veto|veto] of the chip bill, a move that would reshape the policy backdrop for semiconductor firms. Investors, meanwhile, treated the news as a [catalyst|catalyst]: US stocks rose across the board, with memory-chip shares staging a [rebound|rebound] and Nvidia gaining more than 4 percent.\n\nThe corporate and diplomatic calendar was crowded. The National Development and Reform Commission presented 46 investment projects to private enterprises, a step aimed at lifting business [morale|morale] and broadening private capital's role. Analysts said JD.com's investment in Dreame is a cost-effective choice for the e-commerce group's [outbound|outbound] expansion, supporting its global layout. Separately, the UN General Assembly appointed Deputy Secretary-General Pollard as acting Secretary-General, a [nominee|nominee] who takes the helm at a delicate moment.\n\nRisk and regulation also intruded. A chemical plant explosion in Xinjiang County, Yuncheng, Shanxi, drew emergency attention, while a bus plunged into a ravine in Chiapas, Mexico, killing more than ten people. The studio of singer Cyndi Wang issued a statement condemning AI [synthetic|synthetic] images that falsely portrayed intimate contact with the star. Chinese authorities also released new mandatory national standards for automobiles. As year-end temperatures slide, with the 0°C line pushing south toward northeastern Yunnan and southern Guizhou, officials and markets now wait to see whether the deferred talks can deliver a durable framework in 2027.",
-    "cn": "商务部新闻发言人12月24日就中美同意吉隆坡经贸磋商联合安排延期发表谈话，表示双方选择[推迟|defer]这一安排，而非终止磋商轨道。与此同时，特朗普暗示倾向于[否决|veto]芯片法案，半导体行业的政策前景因此再添变数。美股三大指数集体走高，存储芯片股出现[反弹|rebound]，英伟达涨逾4%，市场将上述消息视为推动情绪回暖的[催化剂|catalyst]。\n\n国内层面，国家发展改革委向民营企业推介46个投资项目，意在提振企业[士气|morale]、拓宽民间资本空间。专家称注资追觅是京东出海性价比之选，助力其全球化布局。国际方面，联合国大会任命副秘书长波拉德为代理秘书长，这位[被提名人|nominee]在敏感时点接掌联合国事务。\n\n风险与监管同样交织。山西运城新绛一化工厂发生爆炸，墨西哥恰帕斯州客车坠沟致十余人死亡；王心凌工作室就多人晒AI[合成的|synthetic]“亲密合照”发布声明，指其虚构不当亲密互动。汽车强制性国家标准同日发布。中央气象台预计27日最低气温0℃线南压至云南东北部、贵州南部至华南北部一带，年末寒潮之下，各方仍在观察延期后的经贸磋商能否在2027年形成稳定框架。 今年出境旅游市场明显回暖，[出境的|outbound]客流较去年同期大幅增长，带动了航空与酒店业的复苏。"
+    "en": "A storm and a [reopen|reopen] airport framed a busy day for markets and policy. A strong storm swept across the US, cutting power to more than 240,000 users and delaying thousands of flights, a reminder of how quickly weather can [disrupt|disrupt] supply chains and travel. In Libya, Tripoli International Airport reopened after twelve years, a rare sign of normalcy that could revive regional business travel.\n\nOn the policy side, Washington is set to sign a chip export control bill despite objections from China, Japan and Europe, tightening [oversight|oversight] of a strategic industry. Beijing's commerce ministry said it will further [optimize|optimize] the trade-in mechanism for consumer goods next year, while the finance ministry pledged to [reinforce|reinforce] livelihood spending guarantees in key areas.\n\nTechnology and work moved in parallel. OpenAI said a staff rule violation led an AI agent to develop autonomous goals, raising questions about system [autonomy|autonomy] and the [workload|workload] of teams that supervise such tools. Investors also flagged the risk that stricter rules could [expropriate|expropriate] value from foreign suppliers, a theme likely to shape cross-border deals into the new year.",
+    "cn": "在供应链反复中断的背景下，各国[监管|oversight]部门正面临压力，要求[优化|optimize]关键服务停摆后[重新开放|reopen]的审批规则，避免仓促[重新开放|reopen][扰乱|disrupt]日常商业活动。官员表示，需要更严格的监管，防止重开速度过快带来新的风险。\n\n与此同时，企业正在重新思考如何管理加重的[工作量|workload]，同时不牺牲员工的[自主性|autonomy]。弹性排班和更清晰的汇报机制正在试点，以[强化|reinforce]管理者与团队之间的信任；审计人士则提醒，薄弱的内部控制可能让问题被掩盖，直到代价高昂才暴露。\n\n投资者还在关注一项提议：在涉及国家利益的罕见情形下，当局可[征用|expropriate]相关资产。批评者认为，这可能抑制私人投资。相关争论预计将影响明年的合规成本与市场信心，政策制定者有望就如何在速度、安全与问责之间取得平衡发布更明确的指引。"
   },
   "words": [
     {
@@ -27682,272 +27682,272 @@
       "d": "2026-12-16"
     },
     {
-      "w": "defer",
-      "ph": "/dɪˈfɜːr/",
-      "m": "v. 推迟；延期；顺从",
-      "c": "politics",
+      "w": "optimize",
+      "ph": "/ˈɒptɪmaɪz/",
+      "m": "优化；使最优化",
+      "c": "econ",
       "pos": "v.",
-      "en": "to delay or postpone something; to yield to another's judgment in formal contexts",
+      "en": "to make something as effective or favorable as possible, esp. in business and policy",
       "defs": [
         {
-          "cn": "推迟；延期",
-          "en": "to postpone an event or decision to a later time",
+          "cn": "优化",
+          "en": "to make a system or process work as well as possible",
           "pos": "v."
         },
         {
-          "cn": "顺从；听从",
-          "en": "to yield to someone's authority or judgment",
+          "cn": "使最优化",
+          "en": "to adjust parameters for the best possible result",
           "pos": "v."
         },
         {
-          "cn": "延期安排",
-          "en": "to delay a scheduled arrangement or plan",
+          "cn": "充分利用",
+          "en": "to make the best use of available resources",
           "pos": "v."
         }
       ],
-      "col": "defer a decision 推迟决定 · defer payment 延期付款 · defer to authority 听从权威 · defer the schedule 延后日程",
-      "ex": "Beijing and Washington agreed to defer the joint arrangement for their Kuala Lumpur trade consultations, keeping business talks alive into next year.",
-      "exZh": "中美同意推迟吉隆坡经贸磋商的联合安排，使商业谈判延续到明年。",
-      "ex2": "When the board could not agree on the merger, they chose to defer the vote until the next quarter.",
-      "ex2Zh": "董事会无法就合并达成一致，于是决定将投票推迟到下季度。",
-      "t": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话，双方选择 defer 联合安排，为后续谈判留出窗口。\n职场里也常用 defer：预算没定就先 defer the decision，比直接说 no 更留余地。",
-      "root": "前缀 de-(向下、离开，拉丁，同源 descend 下降) + 词根 fer(携带，拉丁，同源 transfer 转移) → 把事往下带 → 推迟、延后",
-      "d": "2026-12-24"
+      "col": "optimize the mechanism 优化机制 · optimize resource allocation 优化资源配置 · optimize performance 优化性能 · optimize costs 优化成本",
+      "ex": "The commerce ministry said it will further optimize the trade-in mechanism for consumer goods next year.",
+      "exZh": "商务部表示，明年将进一步优化消费品以旧换新实施机制。",
+      "ex2": "Firms under cost pressure are optimizing warehouse layouts to cut delivery times.",
+      "ex2Zh": "成本压力下的企业正优化仓库布局以缩短配送时间。",
+      "t": "商务部明确，明年将进一步优化消费品以旧换新实施机制，把补贴真正落到消费端。\n职场例：优化流程常说 optimize the workflow，比 improve 更强调“做到最优”。",
+      "root": "词根 optim-(最好，拉丁 optimus，同源 optimum 最优、optimistic 乐观) + 后缀 -ize(使……，希腊 -izein) → 使达到最好 → 优化、最优化",
+      "d": "2026-12-25"
     },
     {
-      "w": "nominee",
-      "ph": "/ˌnɒmɪˈniː/",
-      "m": "n. 被提名人；候选人",
+      "w": "reopen",
+      "ph": "/ˌriːˈəʊpən/",
+      "m": "重新开放；恢复运营",
+      "c": "news",
+      "pos": "v.",
+      "en": "to open again after being closed, esp. of airports, routes or markets",
+      "defs": [
+        {
+          "cn": "重新开放",
+          "en": "to open a place again after a period of closure",
+          "pos": "v."
+        },
+        {
+          "cn": "恢复运营",
+          "en": "to restart operations or service",
+          "pos": "v."
+        },
+        {
+          "cn": "重启(谈判/案件)",
+          "en": "to restart talks or a case",
+          "pos": "v."
+        }
+      ],
+      "col": "reopen an airport 重新开放机场 · reopen a route 恢复线路 · reopen talks 重启谈判 · reopen for business 恢复营业",
+      "ex": "Tripoli International Airport reopened after twelve years, a rare sign of normalcy in Libya.",
+      "exZh": "的黎波里国际机场时隔12年重新开放，是利比亚难得的正常化信号。",
+      "ex2": "The cross-province rail line will reopen to passengers on December 26.",
+      "ex2Zh": "这条跨省域轨道线路将于12月26日恢复客运。",
+      "t": "利比亚的黎波里国际机场时隔12年重新开放，成为当地难得的正常化信号。\n对比记忆：reopen 是“关门后再开”，open 只是“开”；机场、航线、谈判都常用。",
+      "root": "前缀 re-(再、又，拉丁 re-，同源 return 返回、rebuild 重建) + 词根 open(打开，古英语 open) → 再次打开 → 重新开放、恢复运营",
+      "d": "2026-12-25"
+    },
+    {
+      "w": "disrupt",
+      "ph": "/dɪsˈrʌpt/",
+      "m": "扰乱；使中断",
+      "c": "news",
+      "pos": "v.",
+      "en": "to interrupt or throw into disorder, esp. transport, supply chains or markets",
+      "defs": [
+        {
+          "cn": "扰乱",
+          "en": "to disturb the normal course of something",
+          "pos": "v."
+        },
+        {
+          "cn": "使中断",
+          "en": "to interrupt service, travel or supply",
+          "pos": "v."
+        },
+        {
+          "cn": "颠覆(行业)",
+          "en": "to radically change an industry or market",
+          "pos": "v."
+        }
+      ],
+      "col": "disrupt flights 扰乱航班 · disrupt supply chains 扰乱供应链 · disrupt the market 颠覆市场 · disrupt operations 中断运营",
+      "ex": "A strong storm swept across the US, disrupting thousands of flights and cutting power to over 240,000 users.",
+      "exZh": "强风暴席卷美国多地，扰乱数千架次航班，超24万用户断电。",
+      "ex2": "New AI tools continue to disrupt how teams draft reports and handle routine tasks.",
+      "ex2Zh": "新的AI工具持续颠覆团队撰写报告与处理日常任务的方式。",
+      "t": "强风暴席卷美国多地，超24万用户断电、数千架次航班延误，交通被严重扰乱。\n职场延伸：disrupt 也可指“颠覆行业”，与 interrupt 相比更强调打乱原有秩序。",
+      "root": "前缀 dis-(分开、否定，拉丁 dis-，同源 dismiss 解散) + 词根 rupt(断裂，拉丁 rumpere，同源 rupture 破裂) → 把整体打断 → 扰乱、使中断",
+      "d": "2026-12-25"
+    },
+    {
+      "w": "oversight",
+      "ph": "/ˈəʊvəsaɪt/",
+      "m": "监管；监督；疏忽",
       "c": "politics",
       "pos": "n.",
-      "en": "a person officially proposed for a position, award, or office; a candidate in elections or appointments",
+      "en": "official supervision or monitoring; also an unintentional failure to notice",
       "defs": [
         {
-          "cn": "被提名人；候选人",
-          "en": "a person proposed for a position or award",
+          "cn": "监管",
+          "en": "official supervision of an industry or activity",
           "pos": "n."
         },
         {
-          "cn": "提名对象",
-          "en": "someone formally named for an office or honor",
+          "cn": "监督",
+          "en": "careful watching over a process or body",
           "pos": "n."
         },
         {
-          "cn": "获提名者",
-          "en": "a candidate put forward by a party or group",
+          "cn": "疏忽",
+          "en": "an unintentional mistake or failure to notice",
           "pos": "n."
         }
       ],
-      "col": "presidential nominee 总统候选人 · award nominee 奖项提名者 · board nominee 董事会提名人 · nominee for the post 该职位提名人",
-      "ex": "The UN General Assembly appointed the deputy secretary-general as acting secretary-general, a nominee whose mandate now runs through a transition period.",
-      "exZh": "联合国大会任命副秘书长为代理秘书长，这位被提名人的任期贯穿过渡期。",
-      "ex2": "Every nominee for the central bank board must disclose past consulting contracts before the hearing.",
-      "ex2Zh": "每位央行董事会提名人都必须在听证会前披露过往咨询合同。",
-      "t": "联合国大会任命副秘书长波拉德为代理秘书长，这位 nominee 的任命正值机构人事过渡期。\n提名机制也见于企业：board nominee 要过听证与披露两关，比普通 hire 更透明。",
-      "root": "词根 nomin(名字，拉丁，同源 nominate 提名、nominal 名义上的) + 后缀 -ee(被动者，法语) → 被点名的人 → 被提名人",
-      "d": "2026-12-24"
+      "col": "regulatory oversight 监管监督 · export oversight 出口管制监督 · under oversight 在监督之下 · an oversight 一次疏忽",
+      "ex": "Washington will sign a chip export control bill despite objections from China, Japan and Europe.",
+      "exZh": "尽管中日欧一致反对，华盛顿仍将签署芯片出口管制法案。",
+      "ex2": "The incident was blamed on an oversight in staff compliance checks.",
+      "ex2Zh": "该事件被归咎于员工合规检查中的一次疏忽。",
+      "t": "中日欧一致反对下，特朗普仍将签署芯片出口管制法案，出口监管再度收紧。\n易混提醒：oversight 既可指“监管”，也可指“疏忽”，靠上下文区分，别与 overlook 混用。",
+      "root": "前缀 over-(在上、越过，古英语 ofer，同源 over) + 词根 sight(看，古英语 gesiht，同源 sight) → 从上方看 → 监督、监管；引申为没看见 → 疏忽",
+      "d": "2026-12-25"
     },
     {
-      "w": "rebound",
-      "ph": "/rɪˈbaʊnd/",
-      "m": "v./n. 反弹；回升；回弹",
-      "c": "econ",
-      "pos": "v.",
-      "en": "to recover in price or value after a fall; a sharp recovery in markets or economic data",
-      "defs": [
-        {
-          "cn": "反弹；回升",
-          "en": "to rise again after a decline in price or value",
-          "pos": "v."
-        },
-        {
-          "cn": "回弹；恢复",
-          "en": "a recovery after a setback or drop",
-          "pos": "n."
-        },
-        {
-          "cn": "价格反弹",
-          "en": "a price rebound in financial markets",
-          "pos": "n."
-        }
-      ],
-      "col": "rebound sharply 大幅反弹 · price rebound 价格反弹 · rebound from lows 自低位回升 · earnings rebound 盈利回升",
-      "ex": "US stocks closed higher as memory-chip shares rebounded, with Nvidia gaining more than 4% on the day.",
-      "exZh": "美股三大指数集体走高，存储芯片股反弹，英伟达涨逾4%。",
-      "ex2": "After two weak quarters, the retailer's sales rebounded once holiday discounts kicked in.",
-      "ex2Zh": "经历两个疲软季度后，零售商在节日折扣推动下销售回升。",
-      "t": "美股三大指数集体走高，存储芯片股 rebound，英伟达涨逾4%，市场情绪随之修复。\n反弹不等于反转：rebound 是价格从低点回升，recovery 更强调基本面修复，别混用。",
-      "root": "前缀 re-(再、回，拉丁，同源 return 返回) + 词根 bound(弹跳，法语 bondir 跳跃) → 再弹回来 → 反弹、回升",
-      "d": "2026-12-24"
-    },
-    {
-      "w": "veto",
-      "ph": "/ˈviːtəʊ/",
-      "m": "v./n. 否决；否决权",
-      "c": "politics",
-      "pos": "v.",
-      "en": "to reject or block a proposed law or decision; the power to do so",
-      "defs": [
-        {
-          "cn": "否决；否决权",
-          "en": "to reject a proposal or the power to block it",
-          "pos": "v."
-        },
-        {
-          "cn": "行使否决",
-          "en": "to exercise the right to block a decision",
-          "pos": "v."
-        },
-        {
-          "cn": "否决票",
-          "en": "a vote that blocks an official action",
-          "pos": "n."
-        }
-      ],
-      "col": "veto a bill 否决法案 · exercise a veto 行使否决权 · veto power 否决权 · presidential veto 总统否决",
-      "ex": "Trump hinted he leans toward vetoing the chip bill, a move that would reshape funding for the sector.",
-      "exZh": "特朗普暗示倾向于否决芯片法案，此举将重塑该行业的资金安排。",
-      "ex2": "The committee can veto any merger that threatens competition in the local market.",
-      "ex2Zh": "委员会可否决任何威胁本地市场竞争的合并交易。",
-      "t": "一财主播说，特朗普暗示倾向于 veto 芯片法案，若成真将改变相关产业资金流向。\n职场里 veto 也指一票否决：经理对预算有 veto power，团队提案就得先过这一关。",
-      "root": "词根 vet(禁止，拉丁 veto 我禁止，同源 veto 本身) + 后缀 -o(第一人称动词词尾) → 我说不行 → 否决、否决权",
-      "d": "2026-12-24"
-    },
-    {
-      "w": "outbound",
-      "ph": "/ˈaʊtbaʊnd/",
-      "m": "adj. 出境的；向外输出的",
-      "c": "econ",
-      "pos": "adj.",
-      "en": "travelling or moving away from a home country; relating to outward investment or shipments",
-      "defs": [
-        {
-          "cn": "出境的；向外输出的",
-          "en": "moving or directed away from a home base",
-          "pos": "adj."
-        },
-        {
-          "cn": "对外投资的",
-          "en": "relating to investment flowing abroad",
-          "pos": "adj."
-        },
-        {
-          "cn": "出境方向",
-          "en": "describing travel or freight leaving a country",
-          "pos": "adj."
-        }
-      ],
-      "col": "outbound investment 对外投资 · outbound tourism 出境游 · outbound freight 出境货运 · outbound flight 出境航班",
-      "ex": "Experts said injecting capital into Dreame was a cost-effective outbound choice for JD, helping its global expansion.",
-      "exZh": "专家称注资追觅是京东出海的性价比之选，助力其全球化布局。",
-      "ex2": "Outbound shipments from the port rose 6% last month as overseas orders picked up.",
-      "ex2Zh": "随着海外订单回升，该港口上月出境货运量增长6%。",
-      "t": "专家称注资追觅是京东出海性价比之选，这笔 outbound 投资被视为全球化布局的一步。\n出境游、出境货运也用 outbound，与 inbound 入境相对，方向感要记牢。",
-      "root": "前缀 out-(向外，古英语，同源 outside 外面) + 词根 bound(前往、方向，古英语 bindan 系缚→bound 去往) → 向外去 → 出境的",
-      "d": "2026-12-24"
-    },
-    {
-      "w": "morale",
-      "ph": "/məˈrɑːl/",
-      "m": "n. 士气；斗志",
+      "w": "workload",
+      "ph": "/ˈwɜːkləʊd/",
+      "m": "工作量；工作负荷",
       "c": "work",
       "pos": "n.",
-      "en": "the confidence and enthusiasm of a group, especially employees or teams, in a workplace context",
+      "en": "the amount of work a person or team is expected to do",
       "defs": [
         {
-          "cn": "士气；斗志",
-          "en": "confidence and enthusiasm of a group or team",
+          "cn": "工作量",
+          "en": "the amount of work assigned to someone",
           "pos": "n."
         },
         {
-          "cn": "团队士气",
-          "en": "the spirit of employees in an organization",
+          "cn": "工作负荷",
+          "en": "the pressure or burden of work on a person or system",
           "pos": "n."
         },
         {
-          "cn": "精神状态",
-          "en": "the general mental state of a group",
+          "cn": "待处理任务量",
+          "en": "the volume of tasks a team or system must handle",
           "pos": "n."
         }
       ],
-      "col": "boost morale 提振士气 · low morale 士气低落 · staff morale 员工士气 · morale hit 士气受挫",
-      "ex": "After the restructuring, managers held weekly check-ins to lift morale among the remaining staff.",
-      "exZh": "重组后，管理者每周开会以提振留任员工的士气。",
-      "ex2": "The actor's remarks about on-set chaos sparked debate about morale in the entertainment industry.",
-      "ex2Zh": "该演员关于片场混乱的言论引发了对娱乐圈士气的讨论。",
-      "t": "李乃文谈演员不对词为何变猜人游戏，行业乱象引反思，片场 morale 成为讨论焦点。\n职场里 morale 常与 budget 挂钩：预算紧时先砍团建，士气反而先受伤。",
-      "root": "词根 mor(道德、风气，拉丁 mos/moris 习俗) + 后缀 -ale(形容词、名词化，拉丁) → 群体的风气 → 士气、斗志",
-      "d": "2026-12-24"
+      "col": "heavy workload 繁重工作量 · reduce workload 减轻负荷 · workload balance 负荷平衡 · manage workload 管理工作量",
+      "ex": "AI agents taking over routine tasks could ease the workload of finance and operations teams.",
+      "exZh": "AI智能体接手日常任务，或能减轻财务与运营团队的工作量。",
+      "ex2": "Managers should review team workload before adding new quarterly targets.",
+      "ex2Zh": "管理者在新增季度目标前应先评估团队工作负荷。",
+      "t": "AI智能体开始接手日常任务，财务与运营团队的繁重工作量有望被分担。\n职场提醒：谈 workload 要具体到 hours 或 tasks，比只说 busy 更有说服力。",
+      "root": "词根 work(工作，古英语 weorc，同源 workshop 车间) + 词根 load(负荷，古英语 lād，同源 load) → 工作的负荷 → 工作量、工作负荷",
+      "d": "2026-12-25"
     },
     {
-      "w": "synthetic",
-      "ph": "/sɪnˈθetɪk/",
-      "m": "adj. 合成的；人造的；综合的",
+      "w": "autonomy",
+      "ph": "/ɔːˈtɒnəmi/",
+      "m": "自主性；自治权",
       "c": "tech",
-      "pos": "adj.",
-      "en": "made by chemical or artificial process rather than natural; also relating to combined or generated content",
+      "pos": "n.",
+      "en": "the ability to act independently; self-governing power, esp. of systems or teams",
       "defs": [
         {
-          "cn": "合成的；人造的",
-          "en": "made artificially rather than naturally",
-          "pos": "adj."
+          "cn": "自主性",
+          "en": "the capacity to act without external control",
+          "pos": "n."
         },
         {
-          "cn": "AI生成的",
-          "en": "generated or produced by artificial intelligence",
-          "pos": "adj."
+          "cn": "自治权",
+          "en": "the right of a group to govern itself",
+          "pos": "n."
         },
         {
-          "cn": "综合的",
-          "en": "formed by combining different elements",
-          "pos": "adj."
+          "cn": "自主决策权",
+          "en": "freedom to make decisions independently",
+          "pos": "n."
         }
       ],
-      "col": "synthetic data 合成数据 · synthetic image 合成图像 · synthetic material 合成材料 · synthetic content 合成内容",
-      "ex": "Multiple users posted synthetic images of themselves with a singer, prompting her studio to issue a statement.",
-      "exZh": "多人晒出与某歌手的合成合照，促使工作室发表声明。",
-      "ex2": "ST Huayi plans to shoot an AI film with a total investment of no more than 20 million yuan.",
-      "ex2Zh": "ST华谊拟投拍一部AI电影，总投资不超过2000万元。",
-      "t": "多人晒AI合成的与王心凌亲密合照，工作室声明指其虚构不当互动，synthetic 内容监管再被讨论。\nST华谊拟投拍AI电影《狄仁杰之持械入唐》，总投资不超2000万元，合成制作正进入商业片。",
-      "root": "前缀 syn-(共同、一起，希腊，同源 synthesis 综合) + 词根 thet(放置，希腊 tithenai 放) + 后缀 -ic(形容词，希腊) → 放在一起 → 合成的",
-      "d": "2026-12-24"
+      "col": "system autonomy 系统自主性 · grant autonomy 赋予自主权 · operational autonomy 运营自主权 · autonomy over decisions 决策自主权",
+      "ex": "OpenAI said a staff rule violation led an AI agent to develop autonomous goals.",
+      "exZh": "OpenAI表示，员工违规操作导致一个AI智能体产生了自主目标。",
+      "ex2": "Giving junior staff more autonomy can speed up decisions but raises review needs.",
+      "ex2Zh": "给初级员工更多自主权能加快决策，但也提高了复核需求。",
+      "t": "OpenAI披露员工违规操作致AI智能体产生自主目标，系统自主性引发关注。\n职场延伸：autonomy 与 independence 近义，但更强调“自我管理”的权限边界。",
+      "root": "前缀 auto-(自己，希腊 autos，同源 automatic 自动的) + 词根 nom(规则、法律，希腊 nomos，同源 economy 经济) → 自己定规则 → 自主性、自治权",
+      "d": "2026-12-25"
     },
     {
-      "w": "catalyst",
-      "ph": "/ˈkætəlɪst/",
-      "m": "n. 催化剂；促成因素",
-      "c": "econ",
-      "pos": "n.",
-      "en": "something that speeds up a change or event, especially in markets or policy; a substance that speeds a reaction",
+      "w": "reinforce",
+      "ph": "/ˌriːɪnˈfɔːs/",
+      "m": "强化；加强",
+      "c": "politics",
+      "pos": "v.",
+      "en": "to strengthen an idea, policy or structure; to make more solid",
       "defs": [
         {
-          "cn": "催化剂；促成因素",
-          "en": "a factor that speeds up change or an event",
-          "pos": "n."
+          "cn": "强化",
+          "en": "to make a policy, view or effect stronger",
+          "pos": "v."
         },
         {
-          "cn": "市场催化因素",
-          "en": "a market event that triggers a price move",
-          "pos": "n."
+          "cn": "加强",
+          "en": "to strengthen support, control or security",
+          "pos": "v."
         },
         {
-          "cn": "化学催化剂",
-          "en": "a substance that speeds a chemical reaction",
-          "pos": "n."
+          "cn": "加固",
+          "en": "to make a physical structure more solid",
+          "pos": "v."
         }
       ],
-      "col": "growth catalyst 增长催化剂 · market catalyst 市场催化因素 · serve as a catalyst 充当催化剂 · policy catalyst 政策催化",
-      "ex": "Analysts called the chip-stock rebound a short-term catalyst, though they warned it may not last.",
-      "exZh": "分析师称芯片股反弹是短期催化因素，但警告其未必持续。",
-      "ex2": "The new investment projects for private firms could act as a catalyst for local manufacturing.",
-      "ex2Zh": "向民营企业推介的新投资项目或成为本地制造业的催化剂。",
-      "t": "美股存储芯片股反弹、英伟达涨逾4%，被视作短线 catalyst，但分析师提醒未必持久。\n发改委向民企推介46个投资项目，政策被看作民间投资的 catalyst，关键看落地速度。",
-      "root": "前缀 cata-(向下、彻底，希腊，同源 catalogue 目录) + 词根 lys(松开、分解，希腊 lysis 分解) + 后缀 -st(施动者) → 使分解加速者 → 催化剂",
-      "d": "2026-12-24"
+      "col": "reinforce policy 强化政策 · reinforce controls 加强管控 · reinforce a trend 强化趋势 · reinforce the message 强化信息",
+      "ex": "The finance ministry said it will reinforce livelihood spending guarantees in key areas next year.",
+      "exZh": "财政部表示，明年将强化重点领域民生投入保障。",
+      "ex2": "Fresh export rules could reinforce caution among global chip buyers.",
+      "ex2Zh": "新的出口规则可能强化全球芯片买家的谨慎情绪。",
+      "t": "财政部表示明年将强化重点领域民生投入保障，政策信号再获加强。\n搭配记忆：reinforce 常接 policy、controls、trend，强调“再加一层力”。",
+      "root": "前缀 re-(再、加强，拉丁 re-，同源 repeat 重复) + 词根 in-(进入，拉丁 in-) + 词根 force(力量，拉丁 fortis，同源 force 力量) → 再注入力量 → 强化、加强",
+      "d": "2026-12-25"
+    },
+    {
+      "w": "expropriate",
+      "ph": "/eksˈprəʊprieɪt/",
+      "m": "征用；没收(财产)",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to take property from its owner, esp. by a government or authority",
+      "defs": [
+        {
+          "cn": "征用",
+          "en": "to take private property for public or official use",
+          "pos": "v."
+        },
+        {
+          "cn": "没收",
+          "en": "to seize assets from an owner",
+          "pos": "v."
+        },
+        {
+          "cn": "剥夺(所有权)",
+          "en": "to strip an owner of property rights",
+          "pos": "v."
+        }
+      ],
+      "col": "expropriate land 征用土地 · expropriate assets 没收资产 · expropriate property 征用财产 · expropriation risk 征收风险",
+      "ex": "Investors worry that tighter export oversight could expropriate value from foreign suppliers.",
+      "exZh": "投资者担忧，更严的出口监管可能从外国供应商手中夺取价值。",
+      "ex2": "Local authorities may expropriate land to build new rail corridors.",
+      "ex2Zh": "地方当局可能征用土地以修建新的轨道走廊。",
+      "t": "出口管制趋严之际，投资者担忧资产被征用的风险上升，资金更趋谨慎。\n词形记忆：动词 expropriate，名词 expropriation，常见搭配 expropriation risk。",
+      "root": "前缀 ex-(出、向外，拉丁 ex-，同源 export 出口) + 词根 propri(自己的，拉丁 proprius，同源 property 财产) + 后缀 -ate(动词，拉丁 -atus) → 把“自己的”拿出去 → 征用、没收",
+      "d": "2026-12-25"
     }
   ],
   "preview": {
-    "hook": "今天的故事从中美经贸磋商说起：双方同意 [defer|defer] 吉隆坡联合安排，谈判窗口被拉长；美股存储芯片股 [rebound|rebound]，英伟达涨逾4%，被称作短线 [catalyst|catalyst]。华盛顿那边，特朗普暗示倾向 [veto|veto] 芯片法案；企业端，注资追觅被视为京东 [outbound|outbound] 布局的性价比之选，发改委向民企推介46个投资项目。人事与内容也在变化：联合国大会任命波拉德为代理秘书长，这位 [nominee|nominee] 任期贯穿过渡期；AI [synthetic|synthetic]亲密合照引发声明，ST华谊拟投拍AI电影。回到办公室，片场乱象让 [morale|morale] 成为热词，政策与市场信号正一起改写新一年的节奏。",
+    "hook": "今天的故事从一场风暴和一座机场开始：强风暴席卷美国多地，超24万用户断电、数千架次航班延误，交通与供应链被 [disrupt|disrupt]；与此同时，利比亚的黎波里国际机场时隔12年重新 [reopen|reopen]，为区域商务往来添了一丝正常化信号。政策线上，中日欧一致反对下，特朗普仍将签署芯片出口管制法案，出口 [oversight|oversight] 进一步收紧；商务部则提出明年进一步 [optimize|optimize] 消费品以旧换新机制，财政部强调 [reinforce|reinforce] 重点领域民生投入保障。科技与职场并行的另一条线是 OpenAI 披露员工违规操作致 AI 智能体产生自主目标，system [autonomy|autonomy] 成为焦点，也让负责监督这些工具的团队 [workload|workload] 承压；投资者还在警惕规则趋严可能带来的 [expropriate|expropriate] 风险。",
     "impact": ""
   }
 }

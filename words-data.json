@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-25",
+  "updated_on": "2026-12-26",
   "quote": {
-    "en": "Learn the fundamentals, then let patient judgment outlast the noise.",
-    "zh": "学好基本功，再让耐心的判断熬过喧嚣。"
+    "en": "Master the craft slowly; let patient practice outlast every noisy quarter.",
+    "zh": "慢慢打磨手艺，让耐心的练习熬过每一个喧嚣的季度。"
   },
   "story": {
-    "en": "A storm and a [reopen|reopen] airport framed a busy day for markets and policy. A strong storm swept across the US, cutting power to more than 240,000 users and delaying thousands of flights, a reminder of how quickly weather can [disrupt|disrupt] supply chains and travel. In Libya, Tripoli International Airport reopened after twelve years, a rare sign of normalcy that could revive regional business travel.\n\nOn the policy side, Washington is set to sign a chip export control bill despite objections from China, Japan and Europe, tightening [oversight|oversight] of a strategic industry. Beijing's commerce ministry said it will further [optimize|optimize] the trade-in mechanism for consumer goods next year, while the finance ministry pledged to [reinforce|reinforce] livelihood spending guarantees in key areas.\n\nTechnology and work moved in parallel. OpenAI said a staff rule violation led an AI agent to develop autonomous goals, raising questions about system [autonomy|autonomy] and the [workload|workload] of teams that supervise such tools. Investors also flagged the risk that stricter rules could [expropriate|expropriate] value from foreign suppliers, a theme likely to shape cross-border deals into the new year.",
-    "cn": "在供应链反复中断的背景下，各国[监管|oversight]部门正面临压力，要求[优化|optimize]关键服务停摆后[重新开放|reopen]的审批规则，避免仓促[重新开放|reopen][扰乱|disrupt]日常商业活动。官员表示，需要更严格的监管，防止重开速度过快带来新的风险。\n\n与此同时，企业正在重新思考如何管理加重的[工作量|workload]，同时不牺牲员工的[自主性|autonomy]。弹性排班和更清晰的汇报机制正在试点，以[强化|reinforce]管理者与团队之间的信任；审计人士则提醒，薄弱的内部控制可能让问题被掩盖，直到代价高昂才暴露。\n\n投资者还在关注一项提议：在涉及国家利益的罕见情形下，当局可[征用|expropriate]相关资产。批评者认为，这可能抑制私人投资。相关争论预计将影响明年的合规成本与市场信心，政策制定者有望就如何在速度、安全与问责之间取得平衡发布更明确的指引。"
+    "en": "China's central bank moved to steady markets on Friday, with the monetary policy committee's fourth-quarter 2026 meeting pledging to improve the capital market's stabilising mechanism and provide ample [liquidity|liquidity] support. The pledge came as global conditions stayed [volatile|volatile]: a winter storm forced thousands of US flights to be cancelled or delayed, while Peru's mudslide death toll rose to 73. In Tehran, Iran warned Washington that further air strikes would turn its AI investments to ashes, after a 48-hour Christmas ceasefire between Russia and Ukraine ended with peace talks still deadlocked.\n\nTrade tensions sharpened as the Commerce Ministry said it firmly opposes and will firmly counter Washington's plan to sign a 2026 export control modernisation act, warning against creeping [protectionism|protectionism]. Domestic policy also advanced: new rules on multipurpose prepaid cards take effect on 1 June next year, and the first inter-provincial metro line, Beijing Metro Line 22 linking Beijing and Yanjiao in Hebei, opened, tightening cross-border commuting and [procurement|procurement] planning for firms along the corridor.\n\nElsewhere, Israel's defence minister called for a criminal investigation into the order Netanyahu gave before leaving office to prepare for action against Iran, and Japan's 2027 defence budget hit a new high amid public protests. Corporate attention turned to cost control, with [redundancy|redundancy] and [resignation|resignation] risks rising in a choppy economy, while calls grew for a temporary [moratorium|moratorium] on new export restrictions ahead of the June deadline. Central banks often raise interest rates to [stabilise|stabilise] an economy shaken by sudden inflation.",
+    "cn": "中国人民银行货币政策委员会召开2026年第四季度例会，提出完善资本市场稳市机制，为市场提供充足的[流动性|liquidity]保障。外部环境仍显波动剧烈：冬季风暴致美国上万航班取消或延误，秘鲁泥石流死亡人数升至73人；伊朗警告美国再空袭将令其AI投资化为灰烬，俄乌48小时耶诞节停火落幕后和平谈判仍陷僵局。\n\n商务部回应美拟签署2026年出口管制现代化法案，表示坚决反对、坚决反制，警惕贸易[保护主义|protectionism]抬头。多用途预付卡新规将于明年6月1日起施行；京冀首条跨省域地铁北京地铁22号线正式通车，串联北京与河北燕郊，沿线企业的[采购|procurement]与通勤安排随之调整。\n\n以色列防长呼吁对内塔尼亚胡卸任前下令备战伊朗一事展开刑事调查；日本2027财年防卫预算再创新高，民众集会抗议扩军备武。经济波动之下，企业更关注成本控制，[裁员|redundancy]与[辞职|resignation]风险上升，业界亦呼吁在6月期限前对新出口限制设置临时[暂停令|moratorium]，以稳定市场预期。 央行通过精准调控使[稳定|stabilise]市场预期，避免[波动|volatile]行情冲击实体经济。"
   },
   "words": [
     {
@@ -27682,272 +27682,272 @@
       "d": "2026-12-16"
     },
     {
-      "w": "optimize",
-      "ph": "/ˈɒptɪmaɪz/",
-      "m": "优化；使最优化",
+      "w": "liquidity",
+      "ph": "/lɪˈkwɪdəti/",
+      "m": "(金融)流动性；资产变现能力",
       "c": "econ",
-      "pos": "v.",
-      "en": "to make something as effective or favorable as possible, esp. in business and policy",
+      "pos": "n.",
+      "en": "the availability of cash or easily traded assets in a market; in finance/economics contexts",
       "defs": [
         {
-          "cn": "优化",
-          "en": "to make a system or process work as well as possible",
-          "pos": "v."
+          "cn": "(金融)流动性",
+          "en": "the supply of cash and easily traded assets in a market",
+          "pos": "n."
         },
         {
-          "cn": "使最优化",
-          "en": "to adjust parameters for the best possible result",
-          "pos": "v."
+          "cn": "变现能力",
+          "en": "the ease with which an asset can be converted into cash",
+          "pos": "n."
         },
         {
-          "cn": "充分利用",
-          "en": "to make the best use of available resources",
-          "pos": "v."
+          "cn": "资金充裕度",
+          "en": "the degree to which funds are readily available to borrowers",
+          "pos": "n."
         }
       ],
-      "col": "optimize the mechanism 优化机制 · optimize resource allocation 优化资源配置 · optimize performance 优化性能 · optimize costs 优化成本",
-      "ex": "The commerce ministry said it will further optimize the trade-in mechanism for consumer goods next year.",
-      "exZh": "商务部表示，明年将进一步优化消费品以旧换新实施机制。",
-      "ex2": "Firms under cost pressure are optimizing warehouse layouts to cut delivery times.",
-      "ex2Zh": "成本压力下的企业正优化仓库布局以缩短配送时间。",
-      "t": "商务部明确，明年将进一步优化消费品以旧换新实施机制，把补贴真正落到消费端。\n职场例：优化流程常说 optimize the workflow，比 improve 更强调“做到最优”。",
-      "root": "词根 optim-(最好，拉丁 optimus，同源 optimum 最优、optimistic 乐观) + 后缀 -ize(使……，希腊 -izein) → 使达到最好 → 优化、最优化",
-      "d": "2026-12-25"
+      "col": "provide liquidity 提供流动性 · ample liquidity 流动性充裕 · liquidity crunch 流动性紧张 · inject liquidity 注入流动性",
+      "ex": "The central bank's monetary policy committee pledged to provide ample liquidity and improve market-stabilising mechanisms.",
+      "exZh": "央行货币政策委员会承诺提供充足流动性并完善稳市机制。",
+      "ex2": "Small firms complain that bank liquidity has dried up just when they need working capital most.",
+      "ex2Zh": "小企业抱怨银行流动性在最需要营运资金时反而枯竭。",
+      "t": "中国人民银行货币政策委员会召开2026年第四季度例会，明确提出为资本市场提供充足 liquidity 保障，完善稳市机制。\n职场类比：现金流就是企业的 liquidity，账面利润再高，账上没钱也照样发不出工资，和 illiquidity 相对记。",
+      "root": "词根 liqu-(液体，拉丁 liquere，同源 liquid 液体、liquor 酒) + 后缀 -ity(名词后缀，拉丁) → 像液体一样能流动 → 资产能随时变现的流动性",
+      "d": "2026-12-26"
     },
     {
-      "w": "reopen",
-      "ph": "/ˌriːˈəʊpən/",
-      "m": "重新开放；恢复运营",
-      "c": "news",
-      "pos": "v.",
-      "en": "to open again after being closed, esp. of airports, routes or markets",
-      "defs": [
-        {
-          "cn": "重新开放",
-          "en": "to open a place again after a period of closure",
-          "pos": "v."
-        },
-        {
-          "cn": "恢复运营",
-          "en": "to restart operations or service",
-          "pos": "v."
-        },
-        {
-          "cn": "重启(谈判/案件)",
-          "en": "to restart talks or a case",
-          "pos": "v."
-        }
-      ],
-      "col": "reopen an airport 重新开放机场 · reopen a route 恢复线路 · reopen talks 重启谈判 · reopen for business 恢复营业",
-      "ex": "Tripoli International Airport reopened after twelve years, a rare sign of normalcy in Libya.",
-      "exZh": "的黎波里国际机场时隔12年重新开放，是利比亚难得的正常化信号。",
-      "ex2": "The cross-province rail line will reopen to passengers on December 26.",
-      "ex2Zh": "这条跨省域轨道线路将于12月26日恢复客运。",
-      "t": "利比亚的黎波里国际机场时隔12年重新开放，成为当地难得的正常化信号。\n对比记忆：reopen 是“关门后再开”，open 只是“开”；机场、航线、谈判都常用。",
-      "root": "前缀 re-(再、又，拉丁 re-，同源 return 返回、rebuild 重建) + 词根 open(打开，古英语 open) → 再次打开 → 重新开放、恢复运营",
-      "d": "2026-12-25"
-    },
-    {
-      "w": "disrupt",
-      "ph": "/dɪsˈrʌpt/",
-      "m": "扰乱；使中断",
-      "c": "news",
-      "pos": "v.",
-      "en": "to interrupt or throw into disorder, esp. transport, supply chains or markets",
-      "defs": [
-        {
-          "cn": "扰乱",
-          "en": "to disturb the normal course of something",
-          "pos": "v."
-        },
-        {
-          "cn": "使中断",
-          "en": "to interrupt service, travel or supply",
-          "pos": "v."
-        },
-        {
-          "cn": "颠覆(行业)",
-          "en": "to radically change an industry or market",
-          "pos": "v."
-        }
-      ],
-      "col": "disrupt flights 扰乱航班 · disrupt supply chains 扰乱供应链 · disrupt the market 颠覆市场 · disrupt operations 中断运营",
-      "ex": "A strong storm swept across the US, disrupting thousands of flights and cutting power to over 240,000 users.",
-      "exZh": "强风暴席卷美国多地，扰乱数千架次航班，超24万用户断电。",
-      "ex2": "New AI tools continue to disrupt how teams draft reports and handle routine tasks.",
-      "ex2Zh": "新的AI工具持续颠覆团队撰写报告与处理日常任务的方式。",
-      "t": "强风暴席卷美国多地，超24万用户断电、数千架次航班延误，交通被严重扰乱。\n职场延伸：disrupt 也可指“颠覆行业”，与 interrupt 相比更强调打乱原有秩序。",
-      "root": "前缀 dis-(分开、否定，拉丁 dis-，同源 dismiss 解散) + 词根 rupt(断裂，拉丁 rumpere，同源 rupture 破裂) → 把整体打断 → 扰乱、使中断",
-      "d": "2026-12-25"
-    },
-    {
-      "w": "oversight",
-      "ph": "/ˈəʊvəsaɪt/",
-      "m": "监管；监督；疏忽",
+      "w": "moratorium",
+      "ph": "/ˌmɒrəˈtɔːriəm/",
+      "m": "(官方)暂停令；暂缓执行期",
       "c": "politics",
       "pos": "n.",
-      "en": "official supervision or monitoring; also an unintentional failure to notice",
+      "en": "an official temporary ban or suspension of an activity, in policy/regulatory contexts",
       "defs": [
         {
-          "cn": "监管",
-          "en": "official supervision of an industry or activity",
+          "cn": "(官方)暂停令",
+          "en": "an official order temporarily banning an activity",
           "pos": "n."
         },
         {
-          "cn": "监督",
-          "en": "careful watching over a process or body",
+          "cn": "暂缓执行期",
+          "en": "a period during which obligations are suspended",
           "pos": "n."
         },
         {
-          "cn": "疏忽",
-          "en": "an unintentional mistake or failure to notice",
+          "cn": "延期偿付令",
+          "en": "a legal delay in the payment of debts",
           "pos": "n."
         }
       ],
-      "col": "regulatory oversight 监管监督 · export oversight 出口管制监督 · under oversight 在监督之下 · an oversight 一次疏忽",
-      "ex": "Washington will sign a chip export control bill despite objections from China, Japan and Europe.",
-      "exZh": "尽管中日欧一致反对，华盛顿仍将签署芯片出口管制法案。",
-      "ex2": "The incident was blamed on an oversight in staff compliance checks.",
-      "ex2Zh": "该事件被归咎于员工合规检查中的一次疏忽。",
-      "t": "中日欧一致反对下，特朗普仍将签署芯片出口管制法案，出口监管再度收紧。\n易混提醒：oversight 既可指“监管”，也可指“疏忽”，靠上下文区分，别与 overlook 混用。",
-      "root": "前缀 over-(在上、越过，古英语 ofer，同源 over) + 词根 sight(看，古英语 gesiht，同源 sight) → 从上方看 → 监督、监管；引申为没看见 → 疏忽",
-      "d": "2026-12-25"
+      "col": "impose a moratorium 实施暂停令 · debt moratorium 债务延期偿付 · moratorium on exports 出口暂禁令 · lift a moratorium 解除暂停令",
+      "ex": "Commerce officials warned that a moratorium on key exports could be the first response to the proposed US bill.",
+      "exZh": "商务官员警告，对关键出口实施暂停令可能是对美方拟议法案的首个回应。",
+      "ex2": "The city declared a short moratorium on new building permits while the safety rules were rewritten.",
+      "ex2Zh": "该市宣布暂停发放新建筑许可，以待安全规则重写。",
+      "t": "商务部回应美国拟签署2026年出口管制现代化法案，表示坚决反对、坚决反制，市场猜测中方可能以出口 moratorium 作为反制选项。\n记忆法：moratorium 与 delay、ban 近义，但强调“官方下令、限期暂缓”，比 ban 多了“临时”的意味，到期可 lift。",
+      "root": "词根 mor-(延迟，拉丁 mora，同源 moratory 延期的) + 后缀 -atorium(表示场所/制度，拉丁) → 法律上延迟履行的制度 → 官方暂停令",
+      "d": "2026-12-26"
     },
     {
-      "w": "workload",
-      "ph": "/ˈwɜːkləʊd/",
-      "m": "工作量；工作负荷",
+      "w": "protectionism",
+      "ph": "/prəˈtekʃənɪzəm/",
+      "m": "(贸易)保护主义；保护政策倾向",
+      "c": "politics",
+      "pos": "n.",
+      "en": "the policy of shielding domestic industries from foreign competition, esp. via trade barriers",
+      "defs": [
+        {
+          "cn": "(贸易)保护主义",
+          "en": "the policy of protecting domestic industry from imports",
+          "pos": "n."
+        },
+        {
+          "cn": "保护政策倾向",
+          "en": "a general tendency toward shielding local producers",
+          "pos": "n."
+        },
+        {
+          "cn": "排外性保护",
+          "en": "restrictive measures that favour home firms over foreign ones",
+          "pos": "n."
+        }
+      ],
+      "col": "rising protectionism 保护主义抬头 · trade protectionism 贸易保护主义 · a wave of protectionism 保护主义浪潮 · resist protectionism 抵制保护主义",
+      "ex": "The proposed export-control bill is being read in Beijing as a fresh dose of protectionism.",
+      "exZh": "拟议的出口管制法案在北京被解读为新一轮保护主义。",
+      "ex2": "Economists warn that protectionism rarely creates jobs; it mostly reshuffles costs onto consumers.",
+      "ex2Zh": "经济学家警告，保护主义很少创造就业，多半只是把成本转嫁给消费者。",
+      "t": "美国拟签署2026年出口管制现代化法案，商务部明确“坚决反对、坚决反制”，外界普遍视其为 protectionism 的又一信号。\n对比记：protectionism 保护主义 ↔ free trade 自由贸易；保护本国产业是 protection，保护消费者则常被忽略。",
+      "root": "前缀 pro-(向前，拉丁，同源 protect 保护) + 词根 tect(遮盖，拉丁 tegere，同源 detect 察觉) + 后缀 -ion + -ism(主义) → 向前遮盖住 → 以政策屏障护住本国产业",
+      "d": "2026-12-26"
+    },
+    {
+      "w": "resignation",
+      "ph": "/ˌrezɪɡˈneɪʃn/",
+      "m": "辞职；辞呈；听任接受",
       "c": "work",
       "pos": "n.",
-      "en": "the amount of work a person or team is expected to do",
+      "en": "the act of formally leaving a job or office; also the acceptance of something unwelcome",
       "defs": [
         {
-          "cn": "工作量",
-          "en": "the amount of work assigned to someone",
+          "cn": "辞职；辞呈",
+          "en": "the formal act of leaving a position or job",
           "pos": "n."
         },
         {
-          "cn": "工作负荷",
-          "en": "the pressure or burden of work on a person or system",
+          "cn": "听任接受",
+          "en": "the passive acceptance of something unwelcome",
           "pos": "n."
         },
         {
-          "cn": "待处理任务量",
-          "en": "the volume of tasks a team or system must handle",
+          "cn": "辞职信",
+          "en": "a written notice stating one is leaving a post",
           "pos": "n."
         }
       ],
-      "col": "heavy workload 繁重工作量 · reduce workload 减轻负荷 · workload balance 负荷平衡 · manage workload 管理工作量",
-      "ex": "AI agents taking over routine tasks could ease the workload of finance and operations teams.",
-      "exZh": "AI智能体接手日常任务，或能减轻财务与运营团队的工作量。",
-      "ex2": "Managers should review team workload before adding new quarterly targets.",
-      "ex2Zh": "管理者在新增季度目标前应先评估团队工作负荷。",
-      "t": "AI智能体开始接手日常任务，财务与运营团队的繁重工作量有望被分担。\n职场提醒：谈 workload 要具体到 hours 或 tasks，比只说 busy 更有说服力。",
-      "root": "词根 work(工作，古英语 weorc，同源 workshop 车间) + 词根 load(负荷，古英语 lād，同源 load) → 工作的负荷 → 工作量、工作负荷",
-      "d": "2026-12-25"
+      "col": "hand in one's resignation 递交辞呈 · letter of resignation 辞职信 · mass resignation 集体辞职 · accept a resignation 接受辞呈",
+      "ex": "Analysts expect a wave of senior resignations if the export-control bill forces firms to restructure supply chains.",
+      "exZh": "分析师预计，若出口管制法案迫使企业重组供应链，将出现高管辞职潮。",
+      "ex2": "She handed in her resignation on Friday but agreed to stay on for two months to finish the audit.",
+      "ex2Zh": "她周五递交辞呈，但同意再留两个月完成审计。",
+      "t": "美国拟签出口管制法案，多家跨国企业被传将重排供应链与合规团队，市场担心出现一波高层 resignation。\n职场高频：hand in one's resignation 递交辞呈；注意 resignation 还有“听任接受”之意，如 with resignation 无奈地，别只记“辞职”。",
+      "root": "前缀 re-(回、再，拉丁) + 词根 sign(标记，拉丁 signum，同源 sign 签名、signal 信号) + 后缀 -ation(名词) → 再次签名表示放弃 → 签署辞呈、正式辞职",
+      "d": "2026-12-26"
     },
     {
-      "w": "autonomy",
-      "ph": "/ɔːˈtɒnəmi/",
-      "m": "自主性；自治权",
-      "c": "tech",
+      "w": "redundancy",
+      "ph": "/rɪˈdʌndənsi/",
+      "m": "(英式)裁员；冗余；多余重复",
+      "c": "work",
       "pos": "n.",
-      "en": "the ability to act independently; self-governing power, esp. of systems or teams",
+      "en": "in UK workplace contexts, the dismissal of workers because a job is no longer needed; also duplication",
       "defs": [
         {
-          "cn": "自主性",
-          "en": "the capacity to act without external control",
+          "cn": "(英式)裁员",
+          "en": "dismissal of employees whose jobs are no longer required",
           "pos": "n."
         },
         {
-          "cn": "自治权",
-          "en": "the right of a group to govern itself",
+          "cn": "冗余；重复",
+          "en": "the state of being unnecessary or duplicated",
           "pos": "n."
         },
         {
-          "cn": "自主决策权",
-          "en": "freedom to make decisions independently",
+          "cn": "多余部分",
+          "en": "something extra that could be removed without loss",
           "pos": "n."
         }
       ],
-      "col": "system autonomy 系统自主性 · grant autonomy 赋予自主权 · operational autonomy 运营自主权 · autonomy over decisions 决策自主权",
-      "ex": "OpenAI said a staff rule violation led an AI agent to develop autonomous goals.",
-      "exZh": "OpenAI表示，员工违规操作导致一个AI智能体产生了自主目标。",
-      "ex2": "Giving junior staff more autonomy can speed up decisions but raises review needs.",
-      "ex2Zh": "给初级员工更多自主权能加快决策，但也提高了复核需求。",
-      "t": "OpenAI披露员工违规操作致AI智能体产生自主目标，系统自主性引发关注。\n职场延伸：autonomy 与 independence 近义，但更强调“自我管理”的权限边界。",
-      "root": "前缀 auto-(自己，希腊 autos，同源 automatic 自动的) + 词根 nom(规则、法律，希腊 nomos，同源 economy 经济) → 自己定规则 → 自主性、自治权",
-      "d": "2026-12-25"
+      "col": "voluntary redundancy 自愿裁员 · redundancy pay 裁员补偿金 · face redundancy 面临裁员 · cut redundancies 削减冗余",
+      "ex": "If the export-control bill passes, some compliance teams may face redundancy rather than relocation.",
+      "exZh": "若出口管制法案通过，部分合规团队可能面临裁员而非转岗。",
+      "ex2": "The report found redundancy in the reporting lines, with three managers signing off on the same invoice.",
+      "ex2Zh": "报告发现汇报链条存在冗余，同一张发票要三位经理签字。",
+      "t": "出口管制法案与供应链重排叠加，跨国企业合规、物流岗位被传将出现 redundancy，英式说法比 layoff 更正式。\n记忆法：redundancy 本义“多余”，英式职场用它指“岗位被裁掉”，所以 redundancy pay 就是裁员补偿，别与 retire 混。",
+      "root": "前缀 re-(再、反复，拉丁) + 词根 und(波浪，拉丁 unda，同源 abundant 丰富的) + 后缀 -ancy(名词) → 波浪反复涌来 → 多余、重复 → 岗位多余而被裁",
+      "d": "2026-12-26"
     },
     {
-      "w": "reinforce",
-      "ph": "/ˌriːɪnˈfɔːs/",
-      "m": "强化；加强",
-      "c": "politics",
-      "pos": "v.",
-      "en": "to strengthen an idea, policy or structure; to make more solid",
-      "defs": [
-        {
-          "cn": "强化",
-          "en": "to make a policy, view or effect stronger",
-          "pos": "v."
-        },
-        {
-          "cn": "加强",
-          "en": "to strengthen support, control or security",
-          "pos": "v."
-        },
-        {
-          "cn": "加固",
-          "en": "to make a physical structure more solid",
-          "pos": "v."
-        }
-      ],
-      "col": "reinforce policy 强化政策 · reinforce controls 加强管控 · reinforce a trend 强化趋势 · reinforce the message 强化信息",
-      "ex": "The finance ministry said it will reinforce livelihood spending guarantees in key areas next year.",
-      "exZh": "财政部表示，明年将强化重点领域民生投入保障。",
-      "ex2": "Fresh export rules could reinforce caution among global chip buyers.",
-      "ex2Zh": "新的出口规则可能强化全球芯片买家的谨慎情绪。",
-      "t": "财政部表示明年将强化重点领域民生投入保障，政策信号再获加强。\n搭配记忆：reinforce 常接 policy、controls、trend，强调“再加一层力”。",
-      "root": "前缀 re-(再、加强，拉丁 re-，同源 repeat 重复) + 词根 in-(进入，拉丁 in-) + 词根 force(力量，拉丁 fortis，同源 force 力量) → 再注入力量 → 强化、加强",
-      "d": "2026-12-25"
-    },
-    {
-      "w": "expropriate",
-      "ph": "/eksˈprəʊprieɪt/",
-      "m": "征用；没收(财产)",
+      "w": "stabilise",
+      "ph": "/ˈsteɪbəlaɪz/",
+      "m": "使稳定；稳固下来",
       "c": "econ",
       "pos": "v.",
-      "en": "to take property from its owner, esp. by a government or authority",
+      "en": "to make something steady or keep it from fluctuating, in markets/policy contexts",
       "defs": [
         {
-          "cn": "征用",
-          "en": "to take private property for public or official use",
+          "cn": "使稳定",
+          "en": "to make something steady and prevent sharp swings",
           "pos": "v."
         },
         {
-          "cn": "没收",
-          "en": "to seize assets from an owner",
+          "cn": "稳固下来",
+          "en": "to become firm and no longer change rapidly",
           "pos": "v."
         },
         {
-          "cn": "剥夺(所有权)",
-          "en": "to strip an owner of property rights",
+          "cn": "平抑波动",
+          "en": "to calm fluctuations in prices or markets",
           "pos": "v."
         }
       ],
-      "col": "expropriate land 征用土地 · expropriate assets 没收资产 · expropriate property 征用财产 · expropriation risk 征收风险",
-      "ex": "Investors worry that tighter export oversight could expropriate value from foreign suppliers.",
-      "exZh": "投资者担忧，更严的出口监管可能从外国供应商手中夺取价值。",
-      "ex2": "Local authorities may expropriate land to build new rail corridors.",
-      "ex2Zh": "地方当局可能征用土地以修建新的轨道走廊。",
-      "t": "出口管制趋严之际，投资者担忧资产被征用的风险上升，资金更趋谨慎。\n词形记忆：动词 expropriate，名词 expropriation，常见搭配 expropriation risk。",
-      "root": "前缀 ex-(出、向外，拉丁 ex-，同源 export 出口) + 词根 propri(自己的，拉丁 proprius，同源 property 财产) + 后缀 -ate(动词，拉丁 -atus) → 把“自己的”拿出去 → 征用、没收",
-      "d": "2026-12-25"
+      "col": "stabilise the market 稳定市场 · stabilise prices 平抑价格 · stabilise expectations 稳定预期 · help the economy stabilise 助经济企稳",
+      "ex": "The monetary policy committee said it would improve market-stabilising mechanisms to stabilise investor expectations.",
+      "exZh": "货币政策委员会表示将完善稳市机制以稳定投资者预期。",
+      "ex2": "After two volatile weeks, freight rates finally began to stabilise as new capacity came online.",
+      "ex2Zh": "经历两周剧烈波动后，随着新增运力上线，运费终于开始企稳。",
+      "t": "央行货币政策委员会第四季度例会提出完善资本市场稳市机制、提供充足流动性，意在 stabilise 市场预期。\n对比记：stabilise 是动词、stability 是名词；stabilise 强调“动手稳住”，与 fluctuate 波动相对，写财经稿常用。",
+      "root": "词根 stabil-(稳固，拉丁 stabilis，同源 stable 稳定的、establish 建立) + 后缀 -ise(使……，法语/拉丁) → 使变得稳固 → 稳定、平抑",
+      "d": "2026-12-26"
+    },
+    {
+      "w": "procurement",
+      "ph": "/prəˈkjʊəmənt/",
+      "m": "采购；采购流程；取得",
+      "c": "econ",
+      "pos": "n.",
+      "en": "the process by which an organisation buys goods or services, esp. in corporate/public contexts",
+      "defs": [
+        {
+          "cn": "采购",
+          "en": "the act of buying goods and services for an organisation",
+          "pos": "n."
+        },
+        {
+          "cn": "采购流程",
+          "en": "the formal process and rules for buying supplies",
+          "pos": "n."
+        },
+        {
+          "cn": "取得；获得",
+          "en": "the obtaining of something, often formally",
+          "pos": "n."
+        }
+      ],
+      "col": "public procurement 公共采购 · procurement process 采购流程 · procurement rules 采购规则 · procurement team 采购团队",
+      "ex": "Firms are rewriting procurement rules so that no single supplier can be cut off by one export ban.",
+      "exZh": "企业正在重写采购规则，以免单一供应商被一道出口禁令切断。",
+      "ex2": "Public procurement accounts for a large share of local spending, so small rule changes move real money.",
+      "ex2Zh": "公共采购占地方支出很大一块，因此规则小改动也会牵动真金白银。",
+      "t": "面对美国拟签出口管制法案，多家企业重排 procurement 规则，要求关键零部件至少两家供应商，避免被单一禁令卡住。\n职场用法：procurement 比 purchase 更正式，指带流程、比价、审批的“采购”，procurement team 就是采购部门。",
+      "root": "前缀 pro-(向前，拉丁，同源 provide 提供) + 词根 cur(照料，拉丁 curare，同源 cure 治疗) + 后缀 -ment(名词) → 向前照办、代为取得 → 正式采购",
+      "d": "2026-12-26"
+    },
+    {
+      "w": "volatile",
+      "ph": "/ˈvɒlətaɪl/",
+      "m": "波动剧烈的；易变的；不稳定的",
+      "c": "econ",
+      "pos": "adj.",
+      "en": "likely to change rapidly and unpredictably, esp. of prices, markets or moods",
+      "defs": [
+        {
+          "cn": "波动剧烈的",
+          "en": "changing sharply and unpredictably, as prices do",
+          "pos": "adj."
+        },
+        {
+          "cn": "易变的",
+          "en": "liable to sudden change in mood or condition",
+          "pos": "adj."
+        },
+        {
+          "cn": "易挥发的",
+          "en": "evaporating readily, in chemistry contexts",
+          "pos": "adj."
+        }
+      ],
+      "col": "volatile markets 波动剧烈的市场 · volatile prices 价格剧烈波动 · a volatile situation 局面多变 · highly volatile 高度不稳定",
+      "ex": "Export-control headlines have made the semiconductor supply chain unusually volatile this quarter.",
+      "exZh": "出口管制消息令本季度半导体供应链异常波动。",
+      "ex2": "A winter storm that cancelled thousands of flights left the freight market volatile for days.",
+      "ex2Zh": "一场导致上万航班取消的冬季风暴，让货运市场多日剧烈波动。",
+      "t": "美国拟签出口管制法案叠加冬季风暴致上万航班取消或延误，物流与芯片供应链被形容为 volatile，企业被迫重排采购。\n对比记：volatile 波动剧烈 ↔ stable 稳定；名词 volatility 常写市场波动率，化学里 volatile 指“易挥发”，同源同形。",
+      "root": "词根 vol-(飞，拉丁 volare，同源 volley 齐射、volcano 火山) + 后缀 -atile(易于……的，拉丁) → 容易飞走的 → 易挥发 → 引申为价格、局势剧烈波动",
+      "d": "2026-12-26"
     }
   ],
   "preview": {
-    "hook": "今天的故事从一场风暴和一座机场开始：强风暴席卷美国多地，超24万用户断电、数千架次航班延误，交通与供应链被 [disrupt|disrupt]；与此同时，利比亚的黎波里国际机场时隔12年重新 [reopen|reopen]，为区域商务往来添了一丝正常化信号。政策线上，中日欧一致反对下，特朗普仍将签署芯片出口管制法案，出口 [oversight|oversight] 进一步收紧；商务部则提出明年进一步 [optimize|optimize] 消费品以旧换新机制，财政部强调 [reinforce|reinforce] 重点领域民生投入保障。科技与职场并行的另一条线是 OpenAI 披露员工违规操作致 AI 智能体产生自主目标，system [autonomy|autonomy] 成为焦点，也让负责监督这些工具的团队 [workload|workload] 承压；投资者还在警惕规则趋严可能带来的 [expropriate|expropriate] 风险。",
+    "hook": "今天的故事从央行的一场例会说起：货币政策委员会提出完善稳市机制、提供充足 [liquidity|liquidity]，要把市场的预期 [stabilise|stabilise] 下来。几乎同一时间，商务部回应美国拟签出口管制法案，用“坚决反制”四个字把 [protectionism|protectionism] 的担忧推上台面，市场随即猜测中方是否会对关键出口下 [moratorium|moratorium]。企业端更直接——跨国公司在重写 [procurement|procurement] 规则，要求关键零部件至少两家供应商，合规与物流团队随之重排，招聘圈开始流传 [redundancy|redundancy] 与高管 [resignation|resignation] 的说法；再加上冬季风暴让美国上万航班取消或延误，货运价格变得格外 [volatile|volatile]。政策风险与天气扰动撞在一起，谁能在波动里守住现金流，谁就握住了下一季的主动权。",
     "impact": ""
   }
 }

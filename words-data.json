@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-27",
+  "updated_on": "2026-12-28",
   "quote": {
-    "en": "Learn the trade patiently; let steady practice outlast every noisy quarter.",
-    "zh": "耐心学好一门手艺，让稳健的练习熬过每一个喧嚣的季度。"
+    "en": "Steady hands build value when markets shake.",
+    "zh": "市场震荡之时，稳健者方能积累价值。"
   },
   "story": {
-    "en": "China's industrial [profit|profit] rose 14.8 percent year on year in January-November 2026, the National Statistics Bureau reported, while a 1,000-tonne green electricity-to-[methanol|methanol] shipment from Liaoyuan, Jilin, is set to be exported to Europe. The export plan, flagged in Xinhua coverage, signals how energy-transition products are reshaping trade flows and could face [tariff|tariff] scrutiny in destination markets.\n\nOn the corporate side, Moutai clarified the \"horse-racing\" rules of its consignment sales system, lifting the top-tier [commission|commission] for channel partners to 8 percent, The Paper reported. Meanwhile, Beijing Subway Line 22, the first cross-provincial metro between Beijing and Hebei, officially opened, a change that should shorten the daily [commute|commute] for residents along the corridor.\n\nIn space, China successfully launched the Geely Constellation 07 [satellite|satellite] group, Xinhua said. Separately, Hubei's football association reported to police a forged event [memorandum|memorandum], raising questions about document integrity in regional sport. For distributors, the Moutai rule change may lift [turnover|turnover] and staff retention as margins improve, though higher incentives also raise cost pressure ahead of the year-end sales season.",
-    "cn": "国家统计局数据显示，2026年1—11月份全国规模以上工业企业[利润|profit]同比增长14.8%。吉林辽源1000吨绿色电制[甲醇|methanol]将出口欧洲，新华社报道显示，能源转型产品正重塑贸易流向，进入海外市场时可能面临[关税|tariff]审查。\n\n企业层面，茅台明确代售制“赛马”规则，渠道商[佣金|commission]最高档提至8%。京冀首条跨省域地铁北京地铁22号线正式通车运营，沿线居民日常[通勤|commute]有望缩短。\n\n航天方面，我国成功发射吉利星座07组[卫星|satellite]。湖北足协就伪造赛事[备忘录|memorandum]报案，涉及一份赛事[备忘录|memorandum]，引发对区域体育文件真实性的关注。对经销商而言，茅台规则调整有望提升[营业额|turnover]与人员稳定性，但更高激励也带来年末销售季的成本压力。"
+    "en": "Hong Kong stocks opened lower on Monday, with the Hang Seng Index down 0.19% and the Hang Seng Tech Index down 0.37%, as investors weighed a [volatile|volatile] global backdrop. Gold slipped below $3,600 while international oil rebounded, with Brent climbing above $88, a shift that could reshape [tariff|tariff] and trade calculations across energy-importing economies.\n\nOn the [regulatory|regulatory] front, the third review draft of the Financial Law further standardizes marketing of financial products, a regulatory move that may tighten how institutions present risk to retail buyers and affect [liquidity|liquidity] in certain product segments. Meanwhile, China's National Data Administration said average daily token calls exceeded 1,200 trillion by end-November, underscoring how firms [deploy|deploy] computing capacity at scale.\n\nGeopolitically, Sudan accused Ethiopia of \"aggression\" and recalled its ambassador, while a U.S. warship was spotted near Cuba, keeping [sanction|sanction] risks on the radar. For companies, the combination of tighter rules and uneven markets puts pressure on [headcount|headcount] planning and talent [retention|retention]. With the New Year holiday approaching and nearly 20 films queuing for release, attention now turns to whether policy clarity can steady sentiment into 2027.",
+    "cn": "港股今日开评走低，恒生指数跌0.19%，恒生科技指数跌0.37%，市场情绪受国际大宗商品剧烈波动影响。黄金跌破3600美元，国际油价拉升反弹，布油涨破88美元，能源价格变化牵动各国关税与贸易成本的计算。\n\n监管层面，金融法草案三审稿进一步规范金融产品营销行为，这一监管举措或收紧机构向零售投资者揭示风险的方式，并影响相关产品板块的流动性。国家数据局表示，截至11月底我国日均词元调用量已超过1200万亿，显示企业正大规模[部署|deploy]算力资源。\n\n地缘方面，苏丹指控埃塞俄比亚实施“侵略”并召回驻埃塞大使，美军军舰被拍摄到出现在古巴近海，制裁风险仍在视野之内。对企业而言，规则趋严与市场分化叠加，给[（企业）员工总数|headcount]规划与人才留任带来压力。跨年档、元旦档近20部影片陆续上映，岁末观影选择丰富，市场关注政策清晰度能否稳定2027年预期。 面对[关税|tariff]上调与[制裁|sanction]风险，银行在[波动|volatile]市场中更重视[流动性|liquidity]管理，并配合[监管|regulatory]要求提升客户[留存|retention]率。"
   },
   "words": [
     {
@@ -27684,265 +27684,270 @@
     {
       "w": "tariff",
       "ph": "/ˈtærɪf/",
-      "m": "(n.)关税；税率表",
+      "m": "（贸易）关税；税率表",
       "c": "politics",
       "pos": "n.",
-      "en": "a tax imposed on imported goods; a government schedule of such duties",
+      "en": "a tax on imported goods; a schedule of rates, esp. in trade policy",
       "defs": [
         {
-          "cn": "关税",
-          "en": "a tax charged on imported or exported goods",
+          "cn": "（贸易）关税",
+          "en": "a tax imposed on imported or exported goods",
           "pos": "n."
         },
         {
-          "cn": "税率表；收费表",
-          "en": "an official list of rates charged for services",
+          "cn": "税率表；费率表",
+          "en": "a published schedule of charges or rates",
           "pos": "n."
         },
         {
           "cn": "对…征收关税",
-          "en": "to impose a duty on goods entering a country",
+          "en": "to impose a tariff on goods",
           "pos": "v."
         }
       ],
-      "col": "impose a tariff 加征关税 · tariff barrier 关税壁垒 · tariff schedule 税率表 · retaliatory tariff 报复性关税",
-      "ex": "Trade negotiators warned that a new tariff on machinery could raise costs for factories already squeezed by weak demand.",
-      "exZh": "贸易谈判代表警告，对机械加征新关税可能推高本已受需求疲软挤压的工厂成本。",
-      "ex2": "The port authority published an updated tariff for container handling, effective next quarter.",
-      "ex2Zh": "港务局公布了更新后的集装箱装卸收费标准，下季度生效。",
-      "t": "欧盟与美国的贸易谈判代表本周仍在就钢铝关税清单拉锯，双方都担心加征 tariff 会推高制造业成本。\n职场可记：tariff 是“对进口货收的钱”，和 fee（服务费）、duty（税）区分开，想象海关关口那道闸。",
-      "root": "词源为阿拉伯语 ta'rif（通知、费率表），经意大利语 tariffa 进入英语；同源词 tariffa（意语费率表）；由“公布费率”演变为“进出口关税、收费表”。",
-      "d": "2026-12-27"
+      "col": "impose a tariff 征收关税 · tariff barrier 关税壁垒 · tariff schedule 税率表 · retaliatory tariff 报复性关税",
+      "ex": "Trade negotiators warned that a new tariff on imported steel could raise costs for manufacturers.",
+      "exZh": "贸易谈判代表警告，对进口钢材征收新关税可能推高制造商成本。",
+      "ex2": "The utility published a revised tariff for electricity users starting next quarter.",
+      "ex2Zh": "该公用事业公司公布了下一季度起生效的电价费率表。",
+      "t": "贸易谈判进入关键周，各方围绕新一轮 tariff 的税率与豁免清单反复拉锯，钢铁与汽车零部件成为焦点。\n职场类比：公司内部预算表也可叫 tariff，一份清晰的费率表能让谈判少走弯路。",
+      "root": "词源为阿拉伯语 tarifa（费率表，同源 tariff 本身），经意大利语 tariffa 进入英语 → 从“价目表”演变为“关税税率”。",
+      "d": "2026-12-28"
     },
     {
-      "w": "profit",
-      "ph": "/ˈprɒfɪt/",
-      "m": "(n.)利润；收益 (v.)获利",
+      "w": "sanction",
+      "ph": "/ˈsæŋkʃn/",
+      "m": "（经济）制裁；批准，认可",
+      "c": "politics",
+      "pos": "n.",
+      "en": "an official penalty, esp. a trade or financial restriction; official approval",
+      "defs": [
+        {
+          "cn": "（经济）制裁",
+          "en": "an official penalty restricting trade or finance",
+          "pos": "n."
+        },
+        {
+          "cn": "批准；认可",
+          "en": "official permission or approval for an action",
+          "pos": "n."
+        },
+        {
+          "cn": "对…实施制裁",
+          "en": "to impose a penalty or restriction on",
+          "pos": "v."
+        }
+      ],
+      "col": "impose sanctions 实施制裁 · lift sanctions 解除制裁 · economic sanction 经济制裁 · sanction a deal 批准协议",
+      "ex": "Regulators moved to sanction two banks for failing to screen transactions properly.",
+      "exZh": "监管机构对两家未能妥善筛查交易的银行实施制裁。",
+      "ex2": "The board refused to sanction the merger until the compliance review was complete.",
+      "ex2Zh": "董事会拒绝在合规审查完成前批准这项合并。",
+      "t": "新一轮经济 sanction 名单公布后，跨境支付与航运保险首当其冲，相关企业紧急调整结算路径。\n记忆点：sanction 一词两面——既可指“制裁”，也可指“批准”，靠语境分辨。",
+      "root": "词根 sanct-(神圣，拉丁 sanctus，同源 sacred/sanctuary) + 后缀 -ion(名词) → 使神圣化、赋予效力 → 批准；引申为官方强制措施即制裁。",
+      "d": "2026-12-28"
+    },
+    {
+      "w": "liquidity",
+      "ph": "/lɪˈkwɪdəti/",
+      "m": "（市场）流动性；变现能力",
       "c": "econ",
       "pos": "n.",
-      "en": "money gained after costs are deducted; to make a financial gain",
+      "en": "the ease of buying or selling assets without moving prices; cash available",
       "defs": [
         {
-          "cn": "利润；收益",
-          "en": "the money left after costs are subtracted from revenue",
+          "cn": "（市场）流动性",
+          "en": "the ease of trading assets without affecting prices",
           "pos": "n."
         },
         {
-          "cn": "获利；得益",
-          "en": "to gain an advantage or financial benefit",
-          "pos": "v."
+          "cn": "变现能力；现金状况",
+          "en": "the ability of a firm to meet short-term obligations",
+          "pos": "n."
         },
         {
-          "cn": "益处",
-          "en": "an advantage gained from doing something",
+          "cn": "资金充裕度",
+          "en": "the amount of cash or cash-like funds available",
           "pos": "n."
         }
       ],
-      "col": "gross profit 毛利 · profit margin 利润率 · turn a profit 实现盈利 · profit growth 利润增长",
-      "ex": "Official data showed industrial profits above designated size rising 14.8 percent in the first eleven months of the year.",
-      "exZh": "官方数据显示，今年前11个月规模以上工业企业利润增长14.8%。",
-      "ex2": "The distributor agreed to a consignment model that lets it profit from commissions rather than inventory risk.",
-      "ex2Zh": "该经销商同意采用代售模式，靠佣金而非库存风险获利。",
-      "t": "国家统计局公布，2026年1—11月全国规模以上工业企业利润同比增长14.8%，制造业盈利修复成为稳增长的重要支撑。\n职场例句：项目复盘时别说“我们赚了”，说 profit margin 提升了几个点，更专业。",
-      "root": "前缀 pro-(向前，拉丁 pro，同源 proceed 前进) + 词根 fit(=fac 做，拉丁 facere，同源 factory 工厂) → 向前做出成果 → 收益、利润。",
-      "d": "2026-12-27"
+      "col": "liquidity crunch 流动性紧张 · ample liquidity 流动性充裕 · liquidity risk 流动性风险 · inject liquidity 注入流动性",
+      "ex": "Central banks injected liquidity as year-end funding demand tightened across money markets.",
+      "exZh": "随着年末资金需求趋紧，各国央行向货币市场注入流动性。",
+      "ex2": "The treasurer flagged a liquidity gap before the quarterly bond payment came due.",
+      "ex2Zh": "财务主管在季度债券到期前提示了流动性缺口。",
+      "t": "年末资金面趋紧，市场对 liquidity 的关注度陡升，短端利率与回购成交量成为观察窗口。\n类比：家庭应急现金就像个人流动性，关键时刻能避免被迫低价卖出资产。",
+      "root": "词根 liqu-(液体，拉丁 liquidus，同源 liquid/liquidate) + 后缀 -ity(性质) → 像液体一样可流动 → 资产易变现即流动性。",
+      "d": "2026-12-28"
     },
     {
-      "w": "commission",
-      "ph": "/kəˈmɪʃən/",
-      "m": "(n.)佣金；委员会 (v.)委托",
+      "w": "volatile",
+      "ph": "/ˈvɒlətaɪl/",
+      "m": "（市场）波动剧烈的；易变的",
       "c": "econ",
-      "pos": "n.",
-      "en": "a fee paid to an agent for selling goods; a formal group given authority; to order work",
+      "pos": "adj.",
+      "en": "liable to change rapidly and unpredictably, esp. of prices or markets",
       "defs": [
         {
-          "cn": "佣金；提成",
-          "en": "a percentage paid to a sales agent for a sale",
-          "pos": "n."
+          "cn": "（市场）波动剧烈的",
+          "en": "changing sharply and unpredictably, esp. prices",
+          "pos": "adj."
         },
         {
-          "cn": "委员会",
-          "en": "an official group appointed to investigate or manage",
-          "pos": "n."
+          "cn": "易变的；反复无常的",
+          "en": "liable to sudden change in mood or state",
+          "pos": "adj."
         },
         {
-          "cn": "委托；正式委任",
-          "en": "to formally order or authorize a piece of work",
-          "pos": "v."
-        }
-      ],
-      "col": "sales commission 销售提成 · commission rate 佣金比例 · regulatory commission 监管委员会 · on commission 按提成",
-      "ex": "The liquor maker raised its top-tier distributor commission to 8 percent under a new race-style sales rule.",
-      "exZh": "这家白酒企业在新“赛马”规则下把渠道商最高档佣金提至8%。",
-      "ex2": "The competition commission opened a review of the merger, delaying the deal's timetable.",
-      "ex2Zh": "竞争委员会对该并购启动审查，推迟了交易时间表。",
-      "t": "茅台明确代售制“赛马”规则，渠道商佣金最高档提至8%，把利润分配与销售表现直接挂钩。\n记法：commission 既是“提成”也是“委员会”，共同点是“被授权去办一件事”。",
-      "root": "前缀 com-(共同，拉丁 com，同源 combine 结合) + 词根 miss(=mit 送、派，拉丁 mittere，同源 mission 使命) → 共同托付派出 → 委托、佣金、委员会。",
-      "d": "2026-12-27"
-    },
-    {
-      "w": "satellite",
-      "ph": "/ˈsætəlaɪt/",
-      "m": "(n.)卫星；人造卫星",
-      "c": "tech",
-      "pos": "n.",
-      "en": "an object sent into orbit around a planet; a smaller body orbiting a larger one",
-      "defs": [
-        {
-          "cn": "人造卫星",
-          "en": "a man-made device placed in orbit for communication or observation",
-          "pos": "n."
-        },
-        {
-          "cn": "卫星；卫星城",
-          "en": "a natural orbiting body, or a dependent town or state",
-          "pos": "n."
-        },
-        {
-          "cn": "附属的",
-          "en": "attached to and dependent on a larger entity",
+          "cn": "易挥发的",
+          "en": "evaporating readily at normal temperatures",
           "pos": "adj."
         }
       ],
-      "col": "launch a satellite 发射卫星 · satellite constellation 卫星星座 · satellite network 卫星网络 · satellite office 分支机构",
-      "ex": "China successfully launched the Geely constellation's seventh batch of satellites, expanding its low-orbit network.",
-      "exZh": "中国成功发射吉利星座第七组卫星，扩展低轨网络。",
-      "ex2": "The bank set up a satellite office near the industrial park to serve smaller exporters.",
-      "ex2Zh": "该银行在产业园附近设立分支办事处服务小型出口商。",
-      "t": "我国成功发射吉利星座07组卫星，低轨通信与导航网络继续扩容，商业航天供应链随之受益。\n记法：satellite 源自“随从”之意，从“随行的人”到“绕行的星”，画面感很强。",
-      "root": "词根 satell(=随从，拉丁 satelles 侍卫，同源 satellite 卫星) + 后缀 -ite(表示…者) → 随行侍卫 → 环绕运行的星体、附属机构。",
-      "d": "2026-12-27"
+      "col": "volatile market 波动市场 · highly volatile 高度波动 · volatile prices 价格剧烈波动 · volatile mood 情绪易变",
+      "ex": "Gold and oil turned volatile as traders weighed year-end data against policy signals.",
+      "exZh": "交易员权衡年末数据与政策信号之际，黄金与油价波动加剧。",
+      "ex2": "In a volatile team climate, clear priorities help people stay focused on delivery.",
+      "ex2Zh": "在易变的团队氛围中，明确的优先级有助于成员专注交付。",
+      "t": "贵金属与原油今日走势 volatile，黄金跌破3600美元后反弹，布油涨破88美元，短线资金进出频繁。\n职场用法：volatile 也可形容情绪或需求，如 volatile demand（需求起伏大），与 stable 相对。",
+      "root": "词根 vol-(飞，拉丁 volare，同源 volley/volant) + 后缀 -atile(易于…的) → 容易飞走的 → 易挥发、易变、波动剧烈。",
+      "d": "2026-12-28"
     },
     {
-      "w": "methanol",
-      "ph": "/ˈmeθənɒl/",
-      "m": "(n.)甲醇",
+      "w": "regulatory",
+      "ph": "/ˈreɡjələtɔːri/",
+      "m": "监管的；监管机构的",
       "c": "econ",
-      "pos": "n.",
-      "en": "a light liquid alcohol used as fuel and industrial feedstock",
+      "pos": "adj.",
+      "en": "relating to rules and official controls imposed by a regulator",
       "defs": [
         {
-          "cn": "甲醇",
-          "en": "a simple alcohol used as a fuel or chemical feedstock",
-          "pos": "n."
+          "cn": "监管的",
+          "en": "concerning official rules and oversight",
+          "pos": "adj."
         },
         {
-          "cn": "绿色甲醇",
-          "en": "methanol produced from renewable electricity and hydrogen",
-          "pos": "n."
+          "cn": "监管机构的",
+          "en": "belonging to a body that enforces rules",
+          "pos": "adj."
+        },
+        {
+          "cn": "合规审查的",
+          "en": "relating to compliance review processes",
+          "pos": "adj."
         }
       ],
-      "col": "green methanol 绿色甲醇 · methanol fuel 甲醇燃料 · export methanol 出口甲醇 · methanol plant 甲醇装置",
-      "ex": "A Jilin plant plans to export 1,000 tonnes of green methanol made with renewable electricity to Europe.",
-      "exZh": "吉林一家工厂计划向欧洲出口1000吨绿色电制甲醇。",
-      "ex2": "Shipping firms are testing methanol as a lower-emission alternative to conventional bunker fuel.",
-      "ex2Zh": "航运公司正测试甲醇作为传统船用燃料的低碳替代品。",
-      "t": "吉林辽源1000吨绿色电制甲醇将出口欧洲，把风电光伏的电“装进液体”卖到海外，绿色燃料贸易成新赛道。\n记法：meth- 是“甲基”，-ol 是“醇”，和 ethanol（乙醇）成对记最省力。",
-      "root": "词根 meth-(甲基，希腊 methy 酒、蜜，同源 methane 甲烷) + 后缀 -ol(醇类，拉丁 oleum 油，同源 alcohol 酒精) → 甲基的醇 → 甲醇。",
-      "d": "2026-12-27"
+      "col": "regulatory framework 监管框架 · regulatory approval 监管批准 · regulatory risk 监管风险 · regulatory body 监管机构",
+      "ex": "Draft rules on financial product marketing moved closer to passage under the new regulatory review.",
+      "exZh": "在新的监管审查下，金融产品营销规则草案更接近通过。",
+      "ex2": "A regulatory filing disclosed that the firm would restructure its overseas sales unit.",
+      "ex2Zh": "一份监管备案披露该公司将重组其海外销售部门。",
+      "t": "金融法草案三审稿进一步规范金融产品营销行为，regulatory 细节成为行业关注焦点，销售话术与披露口径面临调整。\n职场提示：regulatory 与 compliance 常连用，前者指规则属性，后者指企业执行动作。",
+      "root": "词根 reg-(统治、规则，拉丁 regula，同源 regular/regulate) + 后缀 -atory(…的) → 与规则相关的 → 监管的。",
+      "d": "2026-12-28"
     },
     {
-      "w": "memorandum",
-      "ph": "/ˌmeməˈrændəm/",
-      "m": "(n.)备忘录；谅解文件",
-      "c": "politics",
-      "pos": "n.",
-      "en": "a written note or informal document recording terms, often between parties",
-      "defs": [
-        {
-          "cn": "备忘录",
-          "en": "a short written record or note for future reference",
-          "pos": "n."
-        },
-        {
-          "cn": "谅解备忘录",
-          "en": "an informal document stating agreed terms between parties",
-          "pos": "n."
-        },
-        {
-          "cn": "公文；便笺",
-          "en": "an official internal note circulated in an organization",
-          "pos": "n."
-        }
-      ],
-      "col": "sign a memorandum 签署备忘录 · memorandum of understanding 谅解备忘录 · internal memorandum 内部备忘录 · draft memorandum 备忘录草案",
-      "ex": "Energy officials exchanged a memorandum on stable supply cooperation, easing worries about winter fuel prices.",
-      "exZh": "能源官员交换了稳定供应合作备忘录，缓解了冬季燃料价格担忧。",
-      "ex2": "The manager circulated a memorandum reminding staff of the new travel reimbursement rules.",
-      "ex2Zh": "经理下发备忘录，提醒员工遵守新的差旅报销规定。",
-      "t": "围绕世界能源格局稳定，相关方以 memorandum 形式推进供应协作，为冬季燃料价格预期降温。\n职场高频：memo 是 memorandum 的口语缩写，写 memo 时第一句就说清“要对方做什么”。",
-      "root": "前缀 memor-(记忆，拉丁 memor 记性好的，同源 memory 记忆) + 后缀 -andum(须被…的，拉丁 -ndus) → 须被记住之事 → 备忘录。",
-      "d": "2026-12-27"
-    },
-    {
-      "w": "commute",
-      "ph": "/kəˈmjuːt/",
-      "m": "(v.)通勤；减刑 (n.)通勤路程",
+      "w": "headcount",
+      "ph": "/ˈhedkaʊnt/",
+      "m": "（企业）员工总数；编制人数",
       "c": "work",
+      "pos": "n.",
+      "en": "the total number of employees in an organization; staffing level",
+      "defs": [
+        {
+          "cn": "员工总数",
+          "en": "the total number of people employed",
+          "pos": "n."
+        },
+        {
+          "cn": "编制人数",
+          "en": "an approved staffing level or budgeted positions",
+          "pos": "n."
+        },
+        {
+          "cn": "清点人数",
+          "en": "a count of people present",
+          "pos": "n."
+        }
+      ],
+      "col": "headcount freeze 冻结招聘 · reduce headcount 缩减人员 · headcount budget 人员预算 · headcount approval 编制审批",
+      "ex": "The firm kept its headcount flat while shifting hiring toward data and risk roles.",
+      "exZh": "该公司保持员工总数不变，同时把招聘重心转向数据与风控岗位。",
+      "ex2": "Any new headcount must be approved by the regional director before the quarter ends.",
+      "ex2Zh": "任何新增编制都须在季度结束前由区域总监批准。",
+      "t": "多家企业年末冻结 headcount，把有限编制转向数据与风控岗位，招聘节奏明显放缓。\n职场表达：headcount 常与 freeze、reduce 搭配，比 employee number 更偏管理口径。",
+      "root": "复合词 head(头，古英语 heafod，同源 header) + count(计数，拉丁 computare，同源 count) → 数人头 → 员工总数、编制。",
+      "d": "2026-12-28"
+    },
+    {
+      "w": "retention",
+      "ph": "/rɪˈtenʃn/",
+      "m": "（人才）留任；保留，留存",
+      "c": "work",
+      "pos": "n.",
+      "en": "the ability to keep employees or customers; the act of keeping something",
+      "defs": [
+        {
+          "cn": "（人才）留任",
+          "en": "the ability to keep employees in the organization",
+          "pos": "n."
+        },
+        {
+          "cn": "保留；留存",
+          "en": "the act of keeping or holding something",
+          "pos": "n."
+        },
+        {
+          "cn": "记忆力；保持力",
+          "en": "the capacity to remember or hold information",
+          "pos": "n."
+        }
+      ],
+      "col": "talent retention 人才留任 · retention rate 留存率 · customer retention 客户留存 · retention bonus 留任奖金",
+      "ex": "Managers introduced flexible schedules to improve retention among mid-career staff.",
+      "exZh": "管理者推出弹性排班，以提升中年员工的留任率。",
+      "ex2": "Data retention rules require the firm to delete records after seven years.",
+      "ex2Zh": "数据留存规则要求公司在七年后删除相关记录。",
+      "t": "在 headcount 收紧的背景下，retention 成为人力资源部门的核心指标，留任奖金与弹性排班被频繁使用。\n对比记忆：retention 强调“留住”，attrition 强调“流失”，一正一反成对记。",
+      "root": "前缀 re-(回、再，拉丁 re-) + 词根 ten-(握住，拉丁 tenere，同源 retain/tenant) + 后缀 -tion → 再次握住 → 保留、留任。",
+      "d": "2026-12-28"
+    },
+    {
+      "w": "deploy",
+      "ph": "/dɪˈplɔɪ/",
+      "m": "部署；有效运用（资源、工具）",
+      "c": "tech",
       "pos": "v.",
-      "en": "to travel regularly between home and work; to reduce a punishment",
+      "en": "to put resources, tools, or systems into effective use; to position for action",
       "defs": [
         {
-          "cn": "通勤",
-          "en": "to travel regularly between home and workplace",
+          "cn": "部署（系统/资源）",
+          "en": "to put systems or resources into use",
           "pos": "v."
         },
         {
-          "cn": "减刑；减轻",
-          "en": "to reduce a sentence or a payment to a lesser amount",
+          "cn": "有效运用",
+          "en": "to use something effectively for a purpose",
           "pos": "v."
         },
         {
-          "cn": "通勤路程",
-          "en": "the regular journey between home and work",
-          "pos": "n."
+          "cn": "调度；展开",
+          "en": "to position people or forces for action",
+          "pos": "v."
         }
       ],
-      "col": "daily commute 日常通勤 · commute by rail 乘轨道通勤 · long commute 长距离通勤 · reverse commute 反向通勤",
-      "ex": "The new cross-province metro line opened, cutting the commute for thousands of Beijing-Hebei workers.",
-      "exZh": "京冀首条跨省地铁开通，缩短了数千名京冀通勤者的路程。",
-      "ex2": "Analysts expect the central bank to commute part of the penalty into a warning.",
-      "ex2Zh": "分析师预计央行会将部分处罚减轻为警告。",
-      "t": "北京地铁22号线正式通车运营，作为京冀首条跨省域地铁，把大量跨省上班族的 commute 从两小时压到几十分钟。\n职场记法：commute 是“每天往返”，和 telecommute（远程办公）成对记，正好对应混合办公趋势。",
-      "root": "前缀 com-(共同，拉丁 com，同源 combine 结合) + 词根 mut(=改变、交换，拉丁 mutare，同源 mutual 相互的) → 来回交换位置 → 通勤、减刑。",
-      "d": "2026-12-27"
-    },
-    {
-      "w": "turnover",
-      "ph": "/ˈtɜːnəʊvə(r)/",
-      "m": "(n.)营业额；人员流动率",
-      "c": "work",
-      "pos": "n.",
-      "en": "total sales in a period; the rate at which staff leave and are replaced",
-      "defs": [
-        {
-          "cn": "营业额；销售额",
-          "en": "the total amount of business done in a period",
-          "pos": "n."
-        },
-        {
-          "cn": "人员流动率",
-          "en": "the proportion of employees leaving and being replaced",
-          "pos": "n."
-        },
-        {
-          "cn": "库存周转",
-          "en": "the rate at which stock is sold and replaced",
-          "pos": "n."
-        }
-      ],
-      "col": "staff turnover 员工流动率 · annual turnover 年营业额 · high turnover 高流动率 · inventory turnover 库存周转",
-      "ex": "High staff turnover in logistics pushed firms to raise pay and shorten shift hours.",
-      "exZh": "物流业员工流动率高，迫使企业提高薪酬并缩短班次时长。",
-      "ex2": "The retailer's turnover rose on strong holiday demand, though margins stayed thin.",
-      "ex2Zh": "零售商营业额因节日需求强劲而上升，但利润率仍偏薄。",
-      "t": "制造业利润回升的同时，一线岗位 turnover 仍偏高，企业不得不在薪酬与排班上做调整。\n记法：turnover 有“转手”之意——货转手是营业额，人转手就是流动率，一词两用。",
-      "root": "动词短语 turn over(翻转、转手，古英语 turnian 转，同源 turn 转动 + over 越过) + 后缀 -er → 转手量 → 营业额、人员流动率。",
-      "d": "2026-12-27"
+      "col": "deploy capital 配置资本 · deploy AI tools 部署AI工具 · deploy resources 调配资源 · full deployment 全面部署",
+      "ex": "Banks are deploying AI tools to screen transactions and cut compliance costs.",
+      "exZh": "银行正部署AI工具筛查交易并降低合规成本。",
+      "ex2": "The team will deploy extra staff to handle the year-end settlement peak.",
+      "ex2Zh": "团队将调配额外人手应对年末结算高峰。",
+      "t": "国家数据局称截至11月底日均词元调用量已超1200万亿，企业加速 deploy AI 工具以优化流程。\n职场用法：deploy 比 use 更强调“有计划地投放”，常见于资本、人力与技术场景。",
+      "root": "前缀 de-(展开、离开，拉丁 de-) + 词根 ploy(折叠，拉丁 plicare，同源 employ/reply) → 把折叠的东西展开 → 部署、调度。",
+      "d": "2026-12-28"
     }
   ],
   "preview": {
-    "hook": "今天的故事从一组数字讲起：1—11月全国规模以上工业企业 [profit|profit] 同比增长14.8%，制造端终于喘了口气。但成本端的压力没走远——跨大西洋的 [tariff|tariff] 清单谈判仍在拉锯，双方都担心加税抬高工厂成本。企业这边动作更快：茅台把渠道商 [commission|commission] 最高档提到8%，用“赛马”规则逼出销售；吉林辽源则准备把1000吨绿色 [methanol|methanol] 卖到欧洲。政策层面，能源供应协作以 [memorandum|memorandum] 的形式推进，给冬季燃料价格降温。技术与日常也在改写：吉利星座第七组 [satellite|satellite] 成功入轨，北京地铁22号线作为京冀首条跨省地铁通车，把跨省 [commute|commute] 压短；可物流和制造一线的 [turnover|turnover] 依然偏高，企业只好在薪酬和排班上找答案。",
+    "hook": "今天的故事从年末盘面讲起：港股小幅走低，黄金跌破3600美元、布油反弹破88美元，交易员说这样的 [volatile|volatile] 行情里 [liquidity|liquidity] 明显变薄。政策线上，金融法草案三审稿收紧对金融产品营销的 [regulatory|regulatory] 要求，贸易谈判则围绕新一轮 [tariff|tariff] 与 economic [sanction|sanction] 名单继续拉锯。压力落到职场，多家企业冻结 [headcount|headcount]，把预算转向数据与风控，人力资源部门靠留任奖金守住 [retention|retention]；与此同时，日均词元调用量突破1200万亿的消息，正推动企业加快 [deploy|deploy] AI 工具。",
     "impact": ""
   }
 }

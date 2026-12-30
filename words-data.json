@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-29",
+  "updated_on": "2026-12-30",
   "quote": {
-    "en": "Adjust your course with each new signal, and let persistence finish the journey.",
-    "zh": "每遇新信号就调整航向，让坚持走完剩下的路。"
+    "en": "Move resources early, learn fast, and let discipline outlast the volatility.",
+    "zh": "及早调配资源，快速学习，让纪律跑赢波动。"
   },
   "story": {
-    "en": "A year-end review of China's 2026 economy, published by Securities Times, found that policy support has begun to show results while domestic demand potential still awaits release. The Ministry of Finance's ten priority tasks for 2027, detailed by Eastmoney, point to expanding domestic demand, improving livelihoods and resolving debt, a package that markets read as a fresh [stimulus|stimulus] signal. Analysts say Beijing must [recalibrate|recalibrate] its fiscal toolkit as global conditions turn [volatile|volatile]; the Wall Street Journal noted that in an unusual 2026 gold has behaved more like an equity than a safe-haven asset.\n\nTrade and logistics offered a second thread. The Wall Street Journal reported that Trump warned the chips bill would make a Chinese attack on Taiwan \"inevitable,\" a remark that keeps the [tariff|tariff] and export-control debate alive. Meanwhile, Cuba's restricted airspace led American Airlines to suspend flights to and from Venezuela, and Iran said a US letter seeking direct talks, complete with a WhatsApp number, was groundwork for renewed military action rather than a genuine opening — a reading that could invite further [sanction|sanction] pressure. Domestically, renewed railway timetables and new lines, reported by Qiushi, underscore the [resilience|resilience] of cross-regional mobility.\n\nOn the corporate side, [procurement|procurement] and technology spending kept moving. Moore Threads unveiled its MTT C256 super-node for AI factory computing, with compute reaching 610 PFLOPS, a platform firms may [deploy|deploy] to cut reliance on imported hardware. Cybersecurity names stayed active, with Tianrongxin up four sessions and Qi'anxin briefly limit-up, while commodity futures traded mostly lower at midday. For 2027, the question is whether procurement budgets and public investment can turn policy support into durable demand.",
-    "cn": "在全球通胀降温但并不均衡的背景下，各国政府正重新审视[关税|tariff]政策，试图在抑制价格压力与维持增长之间找到平衡。财政与货币部门也在努力[重新校准|recalibrate]政策组合，避免在需求尚未稳固时过早收紧。由于官方表态与数据发布频繁，市场情绪依然波动剧烈，投资者对每一个信号都保持高度敏感。\n\n财政层面，新一轮[刺激措施|stimulus]正在讨论之中，重点支持居民消费与中小企业，但官员强调方案必须精准而非全面铺开。贸易主管部门同时评估现有[制裁|sanction]框架对供应链的影响，因为限制措施可能推高进口成本并增加跨境物流的复杂性。公共[采购|procurement]规则也受到关注，政府希望在本地采购要求与公开竞争、透明度之间取得平衡。\n\n分析人士认为，关键在于制度[韧性|resilience]，即在冲击面前不放弃改革的能力。决策者预计将[部署|deploy]定向纾困、更清晰的信息披露规则以及贸易与货币部门之间更紧密的协调。未来数月将检验政府能否果断行动并稳住预期，也检验企业能否在下一轮政策调整到来前及时调整供应链策略。"
+    "en": "As 2026 closes, Chinese households are watching Beijing's fiscal measures closely. Six major banks have spelled out detailed rules for a fiscal [subsidy|subsidy] on personal consumer loans, and a 2027 national subsidy policy was announced — with appliances, mobile phones and fuel vehicles exiting the programme. Together these measures are meant to steady demand and support the consumer [workforce|workforce] tied to retail and manufacturing.\n\nIn commodities, the domestic futures market opened lower, with liquefied gas falling more than 3% — a reminder that energy prices remain [volatile|volatile]. Meanwhile, the Payment & Clearing Association urged companies to patch security flaws quickly after AI-driven attacks on several bank-enterprise direct-connection accounts, highlighting how critical [liquidity|liquidity] and payment security are to the wider system. On trade, analysts note that any shift in [tariff|tariff] policy or [sanction|sanction] rules can quickly force firms to [reallocate|reallocate] supply chains and [procurement|procurement] budgets across regions.\n\nLooking ahead, the president will deliver a 2027 New Year address, and official media have described 2027 as an important year in national political life. With the national subsidy policy reset and financial-security warnings fresh, investors will be watching how fiscal support, energy volatility and trade rules interact in the year ahead.",
+    "cn": "2026年收官之际，财政与消费政策密集落地。六大行明确了个人消费贷财政贴息细则，2027年国补政策同步公布，家电、手机与燃油车退出[补贴|subsidy]范围。这些举措意在稳住需求，为零售与制造环节的[劳动力|workforce]提供支撑。\n\n商品市场方面，国内期货早盘开盘液化气跌超3%，显示能源价格依然波动剧烈。支付清算协会就AI攻击多家银企直连账户作出回应，提示相关企业尽快修复安全漏洞，凸显[流动性|liquidity]与支付安全对金融体系的重要性。贸易层面，任何[关税|tariff]政策或[制裁|sanction]规则的调整，都可能迫使企业重新配置供应链与[采购|procurement]预算。\n\n展望来年，国家主席将发表二〇二七年新年贺词，官方媒体称2027年是党和国家政治生活中的重要一年。国补政策重置、金融安全警示犹在，市场将密切关注财政支持、能源波动与贸易规则之间的互动。 面对[易变的|volatile]市场行情，公司决定[重新分配|reallocate]资金以降低风险。"
   },
   "words": [
     {
@@ -27682,272 +27682,272 @@
       "d": "2026-12-16"
     },
     {
+      "w": "subsidy",
+      "ph": "/ˈsʌbsədi/",
+      "m": "(n.)补贴；补助金",
+      "c": "econ",
+      "pos": "n.",
+      "en": "money paid by a government to reduce the cost of a product or support an industry or household",
+      "defs": [
+        {
+          "cn": "补贴；补助金",
+          "en": "financial aid from a government to lower costs",
+          "pos": "n."
+        },
+        {
+          "cn": "政府扶持资金",
+          "en": "state support for an industry or group",
+          "pos": "n."
+        },
+        {
+          "cn": "（政策）贴息",
+          "en": "interest payments covered by the state",
+          "pos": "n."
+        }
+      ],
+      "col": "consumer loan subsidy 消费贷贴息 · government subsidy 政府补贴 · subsidy policy 补贴政策 · cut a subsidy 削减补贴",
+      "ex": "Six major state banks have clarified the detailed rules for a consumer loan interest subsidy, extending and optimizing the policy.",
+      "exZh": "六大行明确了个人消费贷财政贴息细则，政策得以延长优化。",
+      "ex2": "The new 2027 subsidy list removes home appliances, phones and fuel cars from the support scheme.",
+      "ex2Zh": "2027年新补贴名单将家电、手机和燃油车移出支持范围。",
+      "t": "今日六大行明确个人消费贷财政贴息细则，政策延长优化，消费端的 subsidy 继续托底；同时2027年国补名单公布，家电、手机、燃油车退出补贴，资金转向新方向。\n职场记忆：政府给行业的钱叫 subsidy，企业给员工的补助常说 allowance，别混。",
+      "root": "前缀 sub-(在下，拉丁 sub，同源 submarine 潜艇) + 词根 sid(=sed 坐，拉丁 sedere，同源 sediment 沉淀) → 坐在下面垫着 → 暗中托底的钱 → 补贴",
+      "d": "2026-12-30"
+    },
+    {
       "w": "tariff",
       "ph": "/ˈtærɪf/",
-      "m": "关税；税率表",
+      "m": "(n.)关税；收费表",
       "c": "politics",
       "pos": "n.",
-      "en": "a tax charged on imported goods; a schedule of rates, esp. in trade policy",
+      "en": "a tax charged on imported or exported goods; a schedule of rates in trade and economics",
       "defs": [
         {
           "cn": "关税",
-          "en": "a tax imposed on imported goods by a government",
+          "en": "a tax levied on imported or exported goods",
           "pos": "n."
         },
         {
-          "cn": "税率表",
-          "en": "a published schedule of rates or charges",
+          "cn": "收费表；费率",
+          "en": "a published list of prices or rates",
           "pos": "n."
         },
         {
-          "cn": "征收关税",
-          "en": "to levy a tax on imported goods",
-          "pos": "v."
-        }
-      ],
-      "col": "impose a tariff 加征关税 · tariff barrier 关税壁垒 · retaliatory tariff 报复性关税 · tariff schedule 税率表",
-      "ex": "Washington's new chip tariff warning has pushed Asian exporters to reprice their 2027 order books.",
-      "exZh": "华盛顿新的芯片关税警告已迫使亚洲出口商重新为2027年订单定价。",
-      "ex2": "Negotiators spent the night haggling over a tariff schedule that could reshape bilateral trade.",
-      "ex2Zh": "谈判代表整夜就一份可能重塑双边贸易的税率表讨价还价。",
-      "t": "特朗普警告芯片法案将让中国进攻台湾“不可避免”，市场随即担心新一轮 tariff 会落在半导体供应链上。\n记忆法：tariff 是政府对进口货收的“过路费”，和 quota（配额）常成对出现。",
-      "root": "源自阿拉伯语 ta'rīf（通知、价目表），经意大利语 tariffa 进入英语；同源词 tariffa（意语价目表）→ 从“公布的价格表”演变为“进口税率”",
-      "d": "2026-12-29"
-    },
-    {
-      "w": "stimulus",
-      "ph": "/ˈstɪmjələs/",
-      "m": "刺激措施；刺激物",
-      "c": "econ",
-      "pos": "n.",
-      "en": "government spending or policy designed to boost economic activity; something that provokes a response",
-      "defs": [
-        {
-          "cn": "刺激措施",
-          "en": "policy or spending meant to boost economic demand",
-          "pos": "n."
-        },
-        {
-          "cn": "刺激物",
-          "en": "something that provokes or accelerates a reaction",
-          "pos": "n."
-        },
-        {
-          "cn": "财政刺激",
-          "en": "fiscal support injected into an economy",
+          "cn": "（引申）贸易壁垒",
+          "en": "a barrier to trade via import duties",
           "pos": "n."
         }
       ],
-      "col": "fiscal stimulus 财政刺激 · stimulus package 刺激方案 · demand stimulus 需求刺激 · monetary stimulus 货币刺激",
-      "ex": "Beijing's 2027 fiscal stimulus plan targets domestic demand and debt relief for local governments.",
-      "exZh": "北京2027年财政刺激计划聚焦扩内需与地方化债。",
-      "ex2": "A fresh stimulus from the central bank lifted bond prices before the auction closed.",
-      "ex2Zh": "央行新一轮刺激在拍卖结束前推高了债券价格。",
-      "t": "财政部2027年十项重点工作明确扩内需、惠民生、化债，市场解读为新一轮 fiscal stimulus 的信号。\n对比记忆：stimulus 是主动“打鸡血”，austerity 是主动“勒紧裤腰带”。",
-      "root": "前缀 sti-(刺、驱，拉丁 stimulare，同源 stimulate 刺激) + 后缀 -ulus(小词后缀，拉丁) → 用刺棒驱赶 → 刺激、刺激物",
-      "d": "2026-12-29"
+      "col": "impose a tariff 加征关税 · tariff barrier 关税壁垒 · raise tariffs 提高关税 · tariff schedule 关税表",
+      "ex": "Trade negotiators warned that new tariff measures could slow shipments across major export routes.",
+      "exZh": "贸易谈判代表警告，新关税措施可能拖慢主要出口线路的货运。",
+      "ex2": "The customs office published an updated tariff schedule for imported machinery.",
+      "ex2Zh": "海关发布了进口机械的最新关税表。",
+      "t": "今日财经与外交线索交织：美国涉军名单移除长鑫存储，被视为科技贸易摩擦局部降温的信号；而各国围绕 tariff 的博弈仍在影响出口与供应链。\n对比记：tariff 是国家收的关税，duty 也多指关税，但 tariff 更强调成体系的税率表。",
+      "root": "源自阿拉伯语 ta'rif(通知、费率表，同源 tarif)，经意大利语 tariffa 入英语 → 公布的费率表 → 关税表 → 关税",
+      "d": "2026-12-30"
     },
     {
-      "w": "recalibrate",
-      "ph": "/ˌriːˈkælɪbreɪt/",
-      "m": "重新校准；重新调整",
+      "w": "workforce",
+      "ph": "/ˈwɜːkfɔːs/",
+      "m": "(n.)劳动力；全体员工",
       "c": "work",
-      "pos": "v.",
-      "en": "to adjust a plan, expectation, or instrument again to fit new conditions, esp. in business contexts",
+      "pos": "n.",
+      "en": "all the people who work in a company, industry or country, seen as a group",
       "defs": [
         {
-          "cn": "重新校准",
-          "en": "to adjust an instrument or measure again for accuracy",
-          "pos": "v."
+          "cn": "劳动力；全体员工",
+          "en": "all the people available to work in an area",
+          "pos": "n."
         },
         {
-          "cn": "重新调整",
-          "en": "to revise expectations or strategy to fit new data",
-          "pos": "v."
+          "cn": "（企业）员工队伍",
+          "en": "the staff of a company or organization",
+          "pos": "n."
         },
         {
-          "cn": "重新标定",
-          "en": "to reset a benchmark or target after conditions change",
-          "pos": "v."
+          "cn": "劳动人口",
+          "en": "the working-age population of a country",
+          "pos": "n."
         }
       ],
-      "col": "recalibrate expectations 重新调整预期 · recalibrate strategy 重新校准战略 · recalibrate forecasts 重设预测 · recalibrate the model 重新标定模型",
-      "ex": "Traders had to recalibrate their rate-cut bets after the gold market behaved more like equities.",
-      "exZh": "黄金走势更像股票后，交易员不得不重新调整降息押注。",
-      "ex2": "Managers recalibrate team targets every quarter when input costs shift.",
-      "ex2Zh": "每当投入成本变化，管理者每季度都会重新调整团队目标。",
-      "t": "华尔街日报指出2026年黄金更像股票而非避险资产，机构被迫 recalibrate 其资产配置模型。\n职场用法：数据一变就 recalibrate your expectations，比 change 更有依据、更有分寸。",
-      "root": "前缀 re-(再，拉丁，同源 return/revise) + 词根 calibr-(口径、卡尺，阿拉伯语 qālib 模具，同源 caliber 口径) + 后缀 -ate(动词后缀，拉丁) → 再次量口径 → 重新校准",
-      "d": "2026-12-29"
+      "col": "skilled workforce 技能型劳动力 · workforce planning 人力规划 · shrink the workforce 缩减员工 · workforce shortage 用工短缺",
+      "ex": "Companies are retraining their workforce as AI tools spread across offices and factories.",
+      "exZh": "随着AI工具在办公室和工厂普及，企业正在重新培训员工队伍。",
+      "ex2": "An aging workforce is pushing firms to raise wages and rethink hiring.",
+      "ex2Zh": "劳动力老龄化正促使企业提高工资并重新考虑招聘。",
+      "t": "今日AI主题刷屏：影视创作者讨论AI时代的“护城河”，支付清算协会提示AI攻击多家银企直连账户，科技正在重塑 workforce 的技能结构。\n职场例句：Our workforce must upgrade skills before the new system goes live——先升级队伍，再上线系统。",
+      "root": "复合词 work(工作，古英语 weorc，同源 workshop 车间) + force(力量，法语 force，同源 enforce 强制执行) → 工作的力量 → 劳动力、全体员工",
+      "d": "2026-12-30"
     },
     {
       "w": "sanction",
       "ph": "/ˈsæŋkʃn/",
-      "m": "制裁；批准",
+      "m": "(n.)制裁；批准 (v.)批准；制裁",
       "c": "politics",
       "pos": "n.",
-      "en": "a penalty imposed by a government to pressure another country; also official approval",
+      "en": "an official punishment, often trade or financial restrictions; also official approval, in political and legal contexts",
       "defs": [
         {
           "cn": "制裁",
-          "en": "a punitive measure imposed on a country or entity",
+          "en": "an official penalty, often restricting trade",
           "pos": "n."
         },
         {
-          "cn": "批准",
-          "en": "official permission or authorization",
+          "cn": "批准；认可",
+          "en": "official permission or approval",
           "pos": "n."
         },
         {
-          "cn": "实施制裁",
-          "en": "to impose penalties on a country or firm",
+          "cn": "对…实施制裁",
+          "en": "to impose penalties on a country or entity",
           "pos": "v."
         }
       ],
-      "col": "impose sanctions 实施制裁 · lift sanctions 解除制裁 · economic sanction 经济制裁 · sanction a deal 批准协议",
-      "ex": "Fresh sanctions on shipping routes have made insurers nervous about Caribbean cargo.",
-      "exZh": "航运路线的新制裁令保险商对加勒比货运感到紧张。",
-      "ex2": "The board refused to sanction the merger until the regulator cleared it.",
-      "ex2Zh": "在监管机构放行之前，董事会拒绝批准这桩合并。",
-      "t": "从委内瑞拉到古巴，美国动作频频，古巴空域受限、美航暂停往返委内瑞拉航班，市场担心 sanction 扩大化。\n一词两义：sanction 既是“制裁”也是“批准”，靠上下文分辨，别混。",
-      "root": "词根 sanct-(神圣，拉丁 sanctus，同源 sacred 神圣的、sanctuary 圣所) + 后缀 -ion(名词后缀，拉丁) → 使神圣化、颁布法令 → 批准；后引申为“以法令施压”→ 制裁",
-      "d": "2026-12-29"
+      "col": "impose sanctions 实施制裁 · lift sanctions 解除制裁 · trade sanctions 贸易制裁 · sanction a policy 批准政策",
+      "ex": "Analysts said the latest sanction package could reshape energy and shipping flows in the region.",
+      "exZh": "分析师称最新制裁方案可能重塑该地区的能源与航运流向。",
+      "ex2": "The board refused to sanction the merger until compliance checks were complete.",
+      "ex2Zh": "董事会在合规审查完成前拒绝批准这桩合并。",
+      "t": "今日外交与贸易新闻密集：美国涉军名单移除长鑫存储，被解读为对华 tech 限制的松动；同时围绕制裁与出口管制的讨论仍在牵动半导体供应链。\n一词两义要分清：sanction 作名词既可指“制裁”(负面)，也可指“批准”(正面)，靠语境判断。",
+      "root": "词根 sanct(神圣，拉丁 sanctus，同源 sanctuary 圣所) + 后缀 -ion(名词，拉丁) → 使神圣化 → 颁布法令批准 → 引申为制裁",
+      "d": "2026-12-30"
     },
     {
       "w": "volatile",
       "ph": "/ˈvɒlətaɪl/",
-      "m": "波动剧烈的；易变的",
+      "m": "(adj.)波动剧烈的；易变的",
       "c": "econ",
       "pos": "adj.",
-      "en": "liable to change rapidly and unpredictably, esp. of prices, markets, or situations",
+      "en": "changing quickly and unpredictably, especially of prices, markets or moods",
       "defs": [
         {
-          "cn": "波动剧烈的",
-          "en": "changing rapidly and unpredictably, as prices do",
+          "cn": "波动剧烈的；易变的",
+          "en": "changing rapidly and unpredictably",
           "pos": "adj."
         },
         {
-          "cn": "易变的",
-          "en": "unstable in mood, condition, or behavior",
+          "cn": "（市场）剧烈震荡的",
+          "en": "of markets, sharply fluctuating",
           "pos": "adj."
         },
         {
           "cn": "易挥发的",
-          "en": "evaporating easily, in chemistry",
+          "en": "of a substance, easily evaporating",
           "pos": "adj."
         }
       ],
-      "col": "volatile market 波动剧烈的市场 · volatile prices 价格剧烈波动 · highly volatile 高度不稳定 · volatile session 震荡交易日",
-      "ex": "Gold proved unusually volatile this year, trading more like a growth stock than a haven.",
-      "exZh": "今年黄金异常波动，交易起来更像成长股而非避险资产。",
-      "ex2": "Commodity futures were volatile at midday, with most contracts slipping lower.",
-      "ex2Zh": "商品期货午盘波动剧烈，多数合约走低。",
-      "t": "国内商品期市午盘多数下跌，华尔街日报称2026年黄金走势更像股票，volatile 成为全年关键词。\n对比：volatile 强调“剧烈跳动”，stable 强调“稳”，投资组合里两者要搭配。",
-      "root": "词根 vol-(飞，拉丁 volare，同源 volley 齐射、volant 飞行的) + 后缀 -atile(易于…的，拉丁) → 容易飞走的 → 易挥发、易变、波动剧烈",
-      "d": "2026-12-29"
+      "col": "volatile market 动荡市场 · highly volatile 高度波动 · volatile commodity 易波动商品 · volatile sentiment 情绪易变",
+      "ex": "Domestic commodity futures opened mixed, with liquefied gas falling more than 3% in a volatile session.",
+      "exZh": "国内商品期货早盘涨跌互现，液化气在震荡行情中跌超3%。",
+      "ex2": "Investors held cash as the volatile exchange rate made planning difficult.",
+      "ex2Zh": "汇率剧烈波动令规划困难，投资者选择持有现金。",
+      "t": "今日国内商品期货早盘开盘，液化气跌超3%，市场情绪明显 volatile；叠加支付清算协会提示AI攻击多家银企直连账户，金融安全风险让资金更趋谨慎。\n对比记：volatile 强调“起伏大”，stable 是其反义，投资组合里常并列出现。",
+      "root": "词根 vol(=volare 飞，拉丁，同源 velocity 速度) + 后缀 -atile(易于…的，拉丁) → 容易飞走的 → 易挥发的 → 引申为价格剧烈波动",
+      "d": "2026-12-30"
+    },
+    {
+      "w": "reallocate",
+      "ph": "/ˌriːˈæləkeɪt/",
+      "m": "(v.)重新分配；重新配置",
+      "c": "econ",
+      "pos": "v.",
+      "en": "to move resources, money or staff from one use or place to another",
+      "defs": [
+        {
+          "cn": "重新分配；重新配置",
+          "en": "to move resources to a different use",
+          "pos": "v."
+        },
+        {
+          "cn": "（资金）调拨",
+          "en": "to shift funds between accounts or sectors",
+          "pos": "v."
+        },
+        {
+          "cn": "（人员）重新调配",
+          "en": "to reassign staff to new roles",
+          "pos": "v."
+        }
+      ],
+      "col": "reallocate capital 重新配置资本 · reallocate resources 重新分配资源 · reallocate budget 重新调拨预算 · reallocate staff 重新调配人员",
+      "ex": "With the 2027 subsidy list changing, firms must reallocate budgets toward new product lines.",
+      "exZh": "随着2027年补贴名单变化，企业必须把预算重新配置到新产品线。",
+      "ex2": "Managers reallocated staff to cover the year-end sales peak.",
+      "ex2Zh": "经理重新调配人员以应对年底销售高峰。",
+      "t": "今日2027年国补政策公布，家电手机燃油车退出补贴，财政资金需要向新方向 reallocate；同时六大行细化消费贷贴息，信贷资源也在重新配置。\n职场用法：reallocate 比 change 更强调“把已有资源挪到别处”，写预算报告时更专业。",
+      "root": "前缀 re-(再次，拉丁 re，同源 return 返回) + 词根 alloc(=loc 地方，拉丁 locus，同源 local 本地) + 后缀 -ate(动词) → 再次放到某处 → 重新分配",
+      "d": "2026-12-30"
+    },
+    {
+      "w": "liquidity",
+      "ph": "/lɪˈkwɪdəti/",
+      "m": "(n.)流动性；变现能力",
+      "c": "econ",
+      "pos": "n.",
+      "en": "the ease of turning assets into cash, or the amount of cash and liquid assets available, in finance",
+      "defs": [
+        {
+          "cn": "流动性；变现能力",
+          "en": "how easily assets can be converted to cash",
+          "pos": "n."
+        },
+        {
+          "cn": "（市场）资金充裕度",
+          "en": "the supply of cash or liquid funds in a market",
+          "pos": "n."
+        },
+        {
+          "cn": "流动资金",
+          "en": "cash and near-cash assets held by a firm",
+          "pos": "n."
+        }
+      ],
+      "col": "liquidity crunch 流动性紧张 · ample liquidity 流动性充裕 · liquidity risk 流动性风险 · inject liquidity 注入流动性",
+      "ex": "Banks keep ample liquidity on hand as year-end funding demand rises.",
+      "exZh": "年底资金需求上升，银行保持充裕流动性。",
+      "ex2": "Small firms often struggle with liquidity when customers pay late.",
+      "ex2Zh": "客户拖欠付款时，小企业常面临流动性困难。",
+      "t": "今日国内商品期货早盘液化气跌超3%，市场波动加剧，交易员更关注 liquidity；支付清算协会提示AI攻击多家银企直连账户，也提醒机构守住资金安全与流动性底线。\n记忆：liquid 是液体，liquidity 就是“能像水一样流动的钱”，反义是 illiquid 缺乏流动性。",
+      "root": "词根 liqu(液体，拉丁 liquidus，同源 liquid 液体) + 后缀 -ity(性质，拉丁) → 像液体一样可流动 → 资产易变现 → 流动性",
+      "d": "2026-12-30"
     },
     {
       "w": "procurement",
       "ph": "/prəˈkjʊəmənt/",
-      "m": "采购；采购流程",
+      "m": "(n.)采购；采购流程",
       "c": "work",
       "pos": "n.",
-      "en": "the process of obtaining goods or services for an organization, esp. in business or government",
+      "en": "the process by which a company or government buys goods and services",
       "defs": [
         {
-          "cn": "采购",
-          "en": "the act of buying goods and services for an organization",
+          "cn": "采购；采购流程",
+          "en": "the process of buying goods and services",
           "pos": "n."
         },
         {
-          "cn": "采购流程",
-          "en": "the formal process and department handling purchasing",
+          "cn": "（企业）采购部门",
+          "en": "the department handling purchases",
           "pos": "n."
         },
         {
-          "cn": "获得",
-          "en": "the obtaining of something, formal usage",
+          "cn": "（政策）政府采购",
+          "en": "government purchasing of supplies",
           "pos": "n."
         }
       ],
-      "col": "procurement process 采购流程 · public procurement 公共采购 · procurement team 采购团队 · green procurement 绿色采购",
-      "ex": "The procurement team is renegotiating supplier contracts ahead of next year's budget.",
-      "exZh": "采购团队正在明年预算前重新谈判供应商合同。",
-      "ex2": "Public procurement rules now require stricter checks on imported components.",
-      "ex2Zh": "公共采购规则现在要求对进口零部件进行更严格审查。",
-      "t": "财政部2027年重点工作中，化债与扩内需都牵动公共 procurement，企业采购部门也在重谈合同。\n职场提示：procurement 是名词，动词用 procure，别写成“采购部 procurement department”重复。",
-      "root": "前缀 pro-(向前，拉丁，同源 proceed 前进) + 词根 cur-(关心、照料，拉丁 curare，同源 cure 治愈) + 后缀 -ment(名词后缀，拉丁) → 向前照管事务 → 采办、采购",
-      "d": "2026-12-29"
-    },
-    {
-      "w": "resilience",
-      "ph": "/rɪˈzɪliəns/",
-      "m": "韧性；恢复力",
-      "c": "econ",
-      "pos": "n.",
-      "en": "the capacity to recover quickly from shocks or to keep functioning under pressure, esp. in economics",
-      "defs": [
-        {
-          "cn": "韧性",
-          "en": "the ability to recover quickly from shocks or setbacks",
-          "pos": "n."
-        },
-        {
-          "cn": "恢复力",
-          "en": "capacity to bounce back after pressure or damage",
-          "pos": "n."
-        },
-        {
-          "cn": "抗压能力",
-          "en": "ability to keep functioning under stress",
-          "pos": "n."
-        }
-      ],
-      "col": "economic resilience 经济韧性 · supply-chain resilience 供应链韧性 · build resilience 增强韧性 · resilience to shocks 抗冲击能力",
-      "ex": "Policy support has shown its effect, but domestic demand still needs to release its resilience.",
-      "exZh": "政策托底已显成效，但内需潜力仍有待释放其韧性。",
-      "ex2": "Analysts praised the bank's resilience after a volatile quarter.",
-      "ex2Zh": "分析师称赞该行在波动季度后的韧性。",
-      "t": "证券时报回望2026年中国经济：政策托底显成效，内需潜力待释放，resilience 成为年度高频词。\n记忆：resilience 像弹簧，压下去还能弹回来；反义词是 fragility 脆弱。",
-      "root": "前缀 re-(回，拉丁，同源 return 返回) + 词根 sil-(跳，拉丁 salire，同源 salient 显著的) + 后缀 -ence(名词后缀，拉丁) → 跳回来 → 回弹力、韧性",
-      "d": "2026-12-29"
-    },
-    {
-      "w": "deploy",
-      "ph": "/dɪˈplɔɪ/",
-      "m": "部署；调配使用",
-      "c": "tech",
-      "pos": "v.",
-      "en": "to put resources, technology, or people into effective use, esp. in business and tech contexts",
-      "defs": [
-        {
-          "cn": "部署",
-          "en": "to position or put forces, tools, or systems into use",
-          "pos": "v."
-        },
-        {
-          "cn": "调配使用",
-          "en": "to bring resources into effective action",
-          "pos": "v."
-        },
-        {
-          "cn": "展开",
-          "en": "to spread out or arrange for action",
-          "pos": "v."
-        }
-      ],
-      "col": "deploy capital 配置资本 · deploy AI tools 部署AI工具 · deploy resources 调配资源 · deploy at scale 规模化部署",
-      "ex": "Moore Threads unveiled a super-node that can deploy 610 PFLOPS of computing power.",
-      "exZh": "摩尔线程发布超节点，可部署高达610 PFLOPS算力。",
-      "ex2": "Firms now deploy automation tools to speed up routine procurement work.",
-      "ex2Zh": "企业如今部署自动化工具以加快日常采购工作。",
-      "t": "摩尔线程发布MTT C256超节点，算力可达610 PFLOPS，AI工厂算力底座加速 deploy；网络安全概念股也反复活跃。\n职场联想：deploy 不只是“派兵”，更是把工具、预算、人力用到刀刃上。",
-      "root": "前缀 de-(展开、离开，拉丁，同源 detach 分离) + 词根 ploy-(折叠，拉丁 plicare，同源 apply 应用、imply 暗示) → 把折叠的东西展开 → 展开、部署",
-      "d": "2026-12-29"
+      "col": "procurement process 采购流程 · public procurement 政府采购 · procurement cost 采购成本 · procurement team 采购团队",
+      "ex": "The procurement team renegotiated supplier contracts before the year-end budget review.",
+      "exZh": "采购团队在年底预算审查前重新谈判了供应商合同。",
+      "ex2": "Digital procurement tools are cutting paperwork across large firms.",
+      "ex2Zh": "数字化采购工具正在大型企业减少纸质流程。",
+      "t": "今日IT早报提到中国AI向华为半导体集结，企业采购正围绕国产算力重新布局；同时2027年国补政策调整，也影响政府采购与供应链的 procurement 节奏。\n职场例句：Procurement must approve every new vendor——采购部门要审批每个新供应商。",
+      "root": "前缀 pro-(向前，拉丁 pro，同源 proceed 前进) + 词根 cur(=curare 照料，拉丁，同源 cure 治疗) + 后缀 -ment(名词) → 向前照料事务 → 经办采购 → 采购",
+      "d": "2026-12-30"
     }
   ],
   "preview": {
-    "hook": "今天的故事从一句警告开始：特朗普称芯片法案将让台海冲突“不可避免”，市场立刻担心新一轮 [tariff|tariff] 落在半导体供应链上；与此同时，北京2027年财政 [stimulus|stimulus] 计划明确扩内需、化债，给内需托底。资产端，黄金今年走势更像股票而非避险资产，[volatile|volatile] 成了全年关键词，商品期市午盘多数下跌；政策面，从委内瑞拉到古巴，美国动作频频，[sanction|sanction] 压力外溢到航运与保险。职场里，[procurement|procurement] 团队重谈供应商合同、[recalibrate|recalibrate] 季度目标，企业加速 [deploy|deploy] 自动化与AI算力底座。政策托底显成效，内需潜力待释放，真正的考题是 [resilience|resilience]——能不能把刺激变成持久需求。",
+    "hook": "今天的故事从年底政策与市场两条线展开：六大行明确个人消费贷财政贴息细则，消费端的 [subsidy|subsidy] 继续托底，而2027年国补名单把家电、手机、燃油车移出补贴，财政资金需要 [reallocate|reallocate] 到新方向。市场这边，国内商品期货早盘液化气跌超3%，行情明显 [volatile|volatile]，支付清算协会又提示AI攻击多家银企直连账户，机构一边守 [liquidity|liquidity] 一边补漏洞。产业与职场也在动：中国AI向华为半导体集结，美国涉军名单移除长鑫存储，企业[procurement|procurement]团队忙着重谈供应商合同，[workforce|workforce] 的技能升级被提上日程。[tariff|tariff]与[sanction|sanction]的讨论仍在影响出口和航运，资金在回报与安全之间权衡，谁能更早调整、守住纪律，谁就能在分化里拿到先手。",
     "impact": ""
   }
 }

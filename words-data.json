@@ -1,12 +1,12 @@
 {
-  "updated_on": "2026-12-31",
+  "updated_on": "2027-01-01",
   "quote": {
-    "en": "Sharpen your skills while the market sleeps; the next cycle will ask for them.",
-    "zh": "趁市场沉睡时打磨技能，下一轮周期自会来问你要。"
+    "en": "Upgrade your skills before the market upgrades its demands.",
+    "zh": "在市场提高要求之前，先升级自己的技能。"
   },
   "story": {
-    "en": "As 2026 closes, China's policy mix is leaning toward steadying demand. The People's Daily framed 2027 economic work as shaping a new pattern of opening-up amid a century of change, while the first batch of equipment-renewal projects for 2027 and consumer trade-in funds have been released. The six state-owned banks are actively implementing a fiscal interest [subsidize|subsidize] policy on personal consumer loans, a targeted move to [inject|inject] credit into household spending. Meanwhile, China Chengtong and China Guoxin have cumulatively added about 130 billion yuan in holdings, and gold prices fell 20 yuan per gram in a single day, with sales of some products surging.\n\nExternal risks remain [volatile|volatile]. The Foreign Ministry's year-end review of top international news sits alongside a Kremlin announcement of a temporary ceasefire across the line of contact during the New Year period, and a letter from Trump to the U.S. Congress on a military strike against Cuba. Spain's Air Europa extended its suspension of flights to Cuba. Any new U.S. [tariff|tariff] or [sanction|sanction] threat would test exporters' planning.\n\nDomestically, the focus is on the [stimulus|stimulus] already in motion: railway authorities launched New Year holiday transport, and firms are being urged to [upskill|upskill] workers rather than cut [headcount|headcount]. With Xi Jinping's New Year address due and the New Year gala held in Beijing, the message for 2027 is continuity, not retreat.",
-    "cn": "2026年收官之际，中国政策组合更偏向稳住需求。《人民日报》提出在百年变局中塑造对外开放新格局，做好2027年经济工作；2027年第一批设备更新项目清单和消费品以旧换新资金已下达。国有六大行积极落实个人消费贷款财政贴息政策，以财政手段[[补贴|subsidize]](补贴)居民消费，向家庭支出[[注入（资金）|inject]](注入)信贷。中国诚通、中国国新已累计增持约1300亿元；金饰克价一天降20元，部分产品销量大增。\n\n外部风险依然[[波动剧烈的|volatile]](波动剧烈)。新华社评出2026年国际十大新闻，俄国防部宣布新年期间特别军事行动全线临时停火，特朗普称已就军事打击古巴致函美国会，西班牙欧罗巴航空公司延长往返古巴航班停飞期限。任何新的美国[[关税|tariff]](关税)或[[制裁|sanction]](制裁)威胁，都将考验出口企业的规划能力。\n\n国内重心在于已启动的[[刺激措施|stimulus]](刺激措施)：全国铁路今日启动元旦假期运输，企业被鼓励[[提升技能|upskill]](提升技能)员工而非削减[[员工总数|headcount]](员工总数)。随着习近平将发表二〇二七年新年贺词、新年戏曲晚会在京举行，2027年传递的信号是延续而非后退。"
+    "en": "Oil prices surged more than 7%, with gold and silver also rising, while US stocks closed 2026 on a four-session losing streak as semiconductor and optical-communication shares stayed weak; a [tariff|tariff] move ignited copper mining stocks, and renewed Middle East tension pushed Brent above 7% higher. The [volatile|volatile] session came as the China Securities Regulatory Commission issued guidance on advance compensation in securities markets, and the National People's Congress Standing Committee adopted a decision amending the Law of the People's Bank of China. Separately, the Medical Security Law took effect today, a piece of [legislation|legislation] expected to reshape how patients use medical insurance, sharpening the need for [oversight|oversight] of fund use and provider conduct. On the diplomatic front, China's defense ministry urged the United States to immediately stop military action against Cuba, while the Chinese embassy confirmed all Chinese nationals in Cuba were safe; Cuban President Miguel Diaz-Canel said Havana is willing to resolve differences with Washington through mutually respectful dialogue. Analysts said firms facing tighter [sanction|sanction] risk and shifting trade rules may reassess [headcount|headcount] plans and [upskill|upskill] staff for compliance and energy-transition work, keeping markets cautious into the new year. Economists expect a sharp [surge|surge] in consumer spending once interest rates finally fall.",
+    "cn": "新年首日，油价暴涨超7%，金价银价集体大涨，美股四连阴告别2026，半导体与光通信持续低迷；[关税|tariff]消息引爆铜矿股，中东阴云再起推动布油涨超7%，市场波动剧烈。同日，证监会发布证券市场先行赔付指导意见，全国人大常委会通过修改《中国人民银行法》的决定。医疗保障法今天正式施行，这部[立法|legislation]将影响就医保障，也对基金使用和机构行为的[监管|oversight]提出更高要求。外交方面，中国国防部吁美国立即停止对古巴的军事行动，中国使馆确认在古巴中国同胞均安全；古巴国家主席表示愿与美方通过“相互尊重的对话”解决分歧。分析认为，面临[制裁|sanction]风险与贸易规则变化的企业或重新评估[员工总数|headcount]，并推动员工[提升技能|upskill]，以应对合规与能源转型需求。市场情绪在新年伊始趋于谨慎，油价与金价的[激增|surge]仍将是关注焦点。 国际油价近期走势[波动剧烈|volatile]，令不少依赖进口能源的企业在制定年度预算时格外谨慎。"
   },
   "words": [
     {
@@ -27682,144 +27682,177 @@
       "d": "2026-12-16"
     },
     {
-      "w": "subsidize",
-      "ph": "/ˈsʌbsɪdaɪz/",
-      "m": "v. 补贴；给予财政补助",
-      "c": "econ",
-      "pos": "v.",
-      "en": "to support a cost, loan or price with public money; common in fiscal-policy and consumer-credit contexts",
-      "defs": [
-        {
-          "cn": "补贴；资助",
-          "en": "to pay part of the cost of something, often with public funds",
-          "pos": "v."
-        },
-        {
-          "cn": "给…发贴息",
-          "en": "to cover the interest on a loan so borrowers pay less",
-          "pos": "v."
-        },
-        {
-          "cn": "补贴（名词用法）",
-          "en": "the money given this way, as in a state subsidy",
-          "pos": "n."
-        }
-      ],
-      "col": "subsidize consumer loans 补贴消费贷 · subsidize interest payments 贴息 · heavily subsidized 大力补贴的 · state-subsidized 国家补贴的",
-      "ex": "Six state-owned banks moved quickly to subsidize personal consumer loans after Beijing rolled out its fiscal interest-subsidy policy.",
-      "exZh": "财政贴息政策落地后，六大国有银行迅速落实个人消费贷款的贴息。",
-      "ex2": "Governments rarely subsidize demand for long without worrying about the bill that arrives later.",
-      "ex2Zh": "政府很少长期补贴需求而不担心日后到来的账单。",
-      "t": "六大国有银行积极落实个人消费贷款财政贴息政策，等于用财政资金 subsidize 居民的借贷成本，把降息的压力从银行搬到财政账本上。\n记忆锚：subsidy 补贴 ↔ levy 征税，一给一收，都是财政的两只手。",
-      "root": "前缀 sub-(在下、次级，拉丁，同源 submarine 潜水艇、subordinate 从属的) + 词根 sid(=sed 坐，拉丁，同源 reside 居住、sedentary 久坐的) + 后缀 -ize(使…，希腊→法语) → 坐在下面托住 → 从下方给钱托底 → 补贴",
-      "d": "2026-12-31"
-    },
-    {
-      "w": "inject",
-      "ph": "/ɪnˈdʒekt/",
-      "m": "v. 注入（资金）；投放",
-      "c": "econ",
-      "pos": "v.",
-      "en": "to put money, liquidity or resources into a market, company or economy; common in capital-market contexts",
-      "defs": [
-        {
-          "cn": "注入（资金）",
-          "en": "to put money or capital into a market, firm or economy",
-          "pos": "v."
-        },
-        {
-          "cn": "注射；注入",
-          "en": "to introduce a substance into the body or a system",
-          "pos": "v."
-        },
-        {
-          "cn": "增添（活力/信心）",
-          "en": "to add energy, confidence or momentum to something",
-          "pos": "v."
-        }
-      ],
-      "col": "inject capital 注入资本 · inject liquidity 注入流动性 · inject cash into the market 向市场投放现金 · a fresh injection of funds 新一轮注资",
-      "ex": "China Chengtong and China Guoxin have injected roughly 130 billion yuan through share purchases to steady the market.",
-      "exZh": "中国诚通、中国国新已通过增持累计注入约1300亿元以稳定市场。",
-      "ex2": "A single rate cut can inject confidence faster than any statement from a finance ministry.",
-      "ex2Zh": "一次降息注入的信心，往往比财政部的任何声明都快。",
-      "t": "牛市早报显示，中国诚通、中国国新已累计增持约1300亿元，这笔真金白银 inject 进A股，是典型的“国家队托底”信号。\n职场用法：inject new energy into the team 给团队注入新活力，比 motivate 更有画面感。",
-      "root": "前缀 in-(进入，拉丁，同源 include 包含、import 进口) + 词根 ject(=jac 投掷，拉丁，同源 project 投射、reject 拒绝) → 投进去 → 注入、注射",
-      "d": "2026-12-31"
-    },
-    {
       "w": "tariff",
       "ph": "/ˈtærɪf/",
-      "m": "n. 关税；税率表",
-      "c": "politics",
+      "m": "(n.)关税；税率表",
+      "c": "econ",
       "pos": "n.",
-      "en": "a tax on imported goods; common in trade-policy and diplomacy reporting",
+      "en": "a tax charged on imported goods; a schedule of such duties",
       "defs": [
         {
           "cn": "关税",
-          "en": "a tax charged on goods entering or leaving a country",
+          "en": "a tax levied on imported goods",
           "pos": "n."
         },
         {
-          "cn": "税率表；价目表",
-          "en": "an official list of rates or charges for services",
+          "cn": "税率表",
+          "en": "a published schedule of rates or charges",
           "pos": "n."
         },
         {
-          "cn": "加征关税（动词用法）",
-          "en": "to impose such a tax on imports",
+          "cn": "对…征税",
+          "en": "to impose a duty or tax on goods",
           "pos": "v."
         }
       ],
-      "col": "impose a tariff 加征关税 · tariff barrier 关税壁垒 · tariff schedule 税率表 · retaliatory tariffs 报复性关税",
-      "ex": "Trade negotiators spent the year arguing over tariff schedules while exporters quietly rerouted their supply chains.",
-      "exZh": "贸易谈判代表整年争论关税表，出口商则悄悄改道供应链。",
-      "ex2": "A tariff is a tax that consumers eventually pay, even when politicians call it leverage.",
-      "ex2Zh": "关税最终由消费者买单，即便政客把它叫作筹码。",
-      "t": "新华社评出2026年国际十大新闻，贸易与关税议题仍占重要篇幅；关税 tariff 既是谈判筹码，也是国内物价的隐形税。\n对比记：tariff 关税（货物跨境）↔ quota 配额（数量限制），一个收钱，一个限数。",
-      "root": "源自阿拉伯语 ta'rif(通知、费率表)，经意大利语 tariffa 进入英语 → 官方公布的费率表 → 关税、价目表",
-      "d": "2026-12-31"
+      "col": "impose a tariff 加征关税 · tariff barrier 关税壁垒 · tariff schedule 税率表 · retaliatory tariff 报复性关税",
+      "ex": "Fresh tariff measures pushed copper miners higher even as US equities ended the year on a four-day losing streak.",
+      "exZh": "新的关税措施推高铜矿股，尽管美股以四连阴告别2026年。",
+      "ex2": "Negotiators spent the week arguing over tariff schedules before the trade round resumed.",
+      "ex2Zh": "谈判代表用了一周争论税率表，随后贸易磋商重启。",
+      "t": "第一财经的年末盘面写得直白：美股四连阴告别2026，半导体与光通信持续低迷，而关税引爆铜矿股，布油涨超7%。关税在这里既是成本，也是资金寻找避险标的的信号。\n职场高频：谈供应商时别只说 price，说 tariff risk 更专业——它把政策不确定性算进了报价单。",
+      "root": "源自古法语 tarif（价目表）与意大利语 tariffa，再溯至阿拉伯语 ta'rīf（通告、定价表，同源 tariffication 关税化）→ 通告的价目 → 关税、税率表",
+      "d": "2027-01-01"
     },
     {
       "w": "sanction",
       "ph": "/ˈsæŋkʃn/",
-      "m": "n. 制裁；批准 v. 制裁",
+      "m": "(n.)制裁；批准 v.批准；处罚",
       "c": "politics",
-      "pos": "n.",
-      "en": "an official penalty imposed on a country or entity; also official approval; common in foreign-policy contexts",
+      "pos": "n./v.",
+      "en": "an official penalty imposed on a country or firm; formal approval; to penalize officially",
       "defs": [
         {
           "cn": "制裁",
-          "en": "an official penalty imposed on a country, firm or person",
+          "en": "an official penalty imposed on a country or entity",
           "pos": "n."
         },
         {
           "cn": "批准；认可",
-          "en": "official permission or approval for an action",
+          "en": "formal permission or approval for an action",
           "pos": "n."
         },
         {
-          "cn": "对…实施制裁",
-          "en": "to impose penalties on a country or entity",
+          "cn": "批准；处罚",
+          "en": "to approve officially or to penalize",
           "pos": "v."
         }
       ],
-      "col": "impose sanctions 实施制裁 · lift sanctions 解除制裁 · sanctions relief 制裁豁免 · targeted sanctions 定向制裁",
-      "ex": "Diplomats warned that any new sanction would ripple through shipping, insurance and commodity prices.",
-      "exZh": "外交官警告，任何新的制裁都会波及航运、保险和大宗商品价格。",
-      "ex2": "The word sanction hides a trap: it can mean approval or punishment, depending on the sentence.",
-      "ex2Zh": "sanction 一词暗藏陷阱：在同一句里它可以是批准，也可以是惩罚。",
-      "t": "中俄元首互致新年贺电之际，西方对俄制裁 sanction 的延长与否仍是能源与航运市场的关键变量，企业合规部门紧盯清单更新。\n一词两义：sanction 批准（法律文件）／制裁（外交手段），靠上下文分辨。",
-      "root": "词根 sanc(=sanct 神圣，拉丁，同源 sacred 神圣的、sanctuary 圣所) + 后缀 -tion(名词) → 使具有神圣效力 → 批准；引申为以法律名义施加的惩罚 → 制裁",
-      "d": "2026-12-31"
+      "col": "impose sanctions 实施制裁 · lift sanctions 解除制裁 · trade sanction 贸易制裁 · sanction a plan 批准计划",
+      "ex": "Diplomats in Havana said they were willing to resolve differences through dialogue, a shift that markets read as a possible easing of sanction pressure.",
+      "exZh": "哈瓦那外交人士称愿通过对话解决分歧，市场解读为制裁压力或可缓解。",
+      "ex2": "The board refused to sanction the budget until the audit results were published.",
+      "ex2Zh": "董事会拒绝批准预算，直到审计结果公布。",
+      "t": "古巴国家主席表示愿与美方通过“相互尊重的对话”解决分歧，中国使馆同时确认在古巴的中国同胞均安全；中国国防部则呼吁美方立即停止对古巴的军事行动。制裁与对话并行，正是时政新闻里最常见的拉锯。\n记法：sanction 一词两面——既是“制裁”也是“批准”，语境决定褒贬，别在合同里写错。",
+      "root": "词根 sanct-(神圣，拉丁 sanctus，同源 sacred 神圣的、sanctify 使神圣) + 后缀 -ion(名词) → 使神圣不可违 → 批准、法令 → 引申为制裁",
+      "d": "2027-01-01"
+    },
+    {
+      "w": "legislation",
+      "ph": "/ˌledʒɪsˈleɪʃn/",
+      "m": "(n.)立法；法规",
+      "c": "politics",
+      "pos": "n.",
+      "en": "a law or a body of laws enacted by a legislature; the act of making laws",
+      "defs": [
+        {
+          "cn": "立法",
+          "en": "the process of making laws by a legislature",
+          "pos": "n."
+        },
+        {
+          "cn": "法规",
+          "en": "laws considered collectively as a body",
+          "pos": "n."
+        },
+        {
+          "cn": "法案",
+          "en": "a specific proposed or enacted law",
+          "pos": "n."
+        }
+      ],
+      "col": "pass legislation 通过立法 · new legislation 新法规 · draft legislation 法案草案 · legislation on data 数据立法",
+      "ex": "The medical insurance law took effect on New Year's Day, legislation that will reshape how patients pay for hospital care.",
+      "exZh": "医疗保障法元旦正式施行，这部立法将重塑患者就医付费方式。",
+      "ex2": "Compliance teams flagged the new legislation as a top priority for the first quarter.",
+      "ex2Zh": "合规团队把新法规列为一季度首要事项。",
+      "t": "医疗保障法今天正式施行，官方解读称这部新法将直接影响你的就医保障；同一天，全国人大常委会公布修改《中国人民银行法》的决定，金融监管的立法节奏明显加快。\n职场用法：写报告时说 new legislation requires…比说 new rules 更有分量，也更容易被法务采纳。",
+      "root": "词根 legis(=lex 法律，拉丁，同源 legal 合法的) + 词根 lat(带来，拉丁 latus，同源 translate 转化) + 后缀 -ion → 把法律带出来 → 立法、法规",
+      "d": "2027-01-01"
+    },
+    {
+      "w": "surge",
+      "ph": "/sɜːdʒ/",
+      "m": "(v./n.)激增；猛涨；涌动",
+      "c": "econ",
+      "pos": "v./n.",
+      "en": "to rise suddenly and sharply, esp. in prices or demand; a sudden large increase",
+      "defs": [
+        {
+          "cn": "激增；猛涨",
+          "en": "to rise suddenly and by a large amount",
+          "pos": "v."
+        },
+        {
+          "cn": "激增；浪潮",
+          "en": "a sudden large increase or rush",
+          "pos": "n."
+        },
+        {
+          "cn": "涌动；汹涌",
+          "en": "to move forward in a strong wave",
+          "pos": "v."
+        }
+      ],
+      "col": "oil price surge 油价暴涨 · surge in demand 需求激增 · surge ahead 冲在前面 · a surge of buyers 买家涌入",
+      "ex": "Oil surged more than 7% while gold and silver jumped together, a rare triple rally across energy and precious metals.",
+      "exZh": "油价暴涨超7%，金价银价同步大涨，能源与贵金属罕见齐涨。",
+      "ex2": "Applications surged after the firm opened its graduate scheme to overseas candidates.",
+      "ex2Zh": "公司向海外候选人开放管培生项目后，申请量激增。",
+      "t": "京报网称油价金价银价集体大涨，油价暴涨超7%；第一财经同时提到中东阴云再起、布油涨超7%，避险与供给担忧一起把能源价格推了上去。\n对比记忆：surge 是短时猛涨，soar 更强调持续高飞，climb 则是平稳攀升——写行情别混用。",
+      "root": "前缀 sur-(向上、超过，拉丁 super，同源 surpass 超越) + 词根 g(=reg 引导、升起，拉丁 regere，同源 regal) → 向上涌起 → 激增、涌动",
+      "d": "2027-01-01"
+    },
+    {
+      "w": "oversight",
+      "ph": "/ˈəʊvəsaɪt/",
+      "m": "(n.)监管；监督；疏忽",
+      "c": "econ",
+      "pos": "n.",
+      "en": "official supervision of an industry or activity; also an unintentional failure to notice something",
+      "defs": [
+        {
+          "cn": "监管；监督",
+          "en": "official supervision of markets or institutions",
+          "pos": "n."
+        },
+        {
+          "cn": "疏忽；遗漏",
+          "en": "an unintentional failure to notice or do something",
+          "pos": "n."
+        },
+        {
+          "cn": "监管职责",
+          "en": "the responsibility for supervising an activity",
+          "pos": "n."
+        }
+      ],
+      "col": "regulatory oversight 监管监督 · market oversight 市场监管 · oversight committee 监督委员会 · by oversight 因疏忽",
+      "ex": "The securities regulator issued guidance on advance compensation in market fraud cases, tightening oversight of listed firms.",
+      "exZh": "证监会发布证券市场先行赔付指导意见，收紧对上市公司的监管。",
+      "ex2": "The missing signature was an oversight, not a deliberate breach of procedure.",
+      "ex2Zh": "漏签是疏忽，并非故意违反流程。",
+      "t": "证监会发布证券市场先行赔付指导意见，让投资者在造假案件中获得更快补偿；同一天央行法修改决定公布，监管框架在年末年初同步更新。\n易错点：oversight 既是“监管”也是“疏忽”，读新闻先看搭配——regulatory oversight 是监管，by oversight 才是疏忽。",
+      "root": "前缀 over-(在上、越过，古英语 ofer，同源 overrule 否决) + 词根 sight(看，古英语 gesiht，同源 sightseeing 观光) → 从上方看 → 监督、监管；看漏了 → 疏忽",
+      "d": "2027-01-01"
     },
     {
       "w": "headcount",
       "ph": "/ˈhedkaʊnt/",
-      "m": "n. 员工总数；编制人数",
+      "m": "(n.)员工总数；人员编制",
       "c": "work",
       "pos": "n.",
-      "en": "the total number of employees in an organization; common in HR and corporate-restructuring contexts",
+      "en": "the total number of employees in an organization; the number of people present",
       "defs": [
         {
           "cn": "员工总数",
@@ -27827,127 +27860,94 @@
           "pos": "n."
         },
         {
-          "cn": "编制；人员名额",
-          "en": "an approved number of positions or staff slots",
+          "cn": "人员编制",
+          "en": "an approved staffing level or quota",
           "pos": "n."
         },
         {
-          "cn": "清点人数",
-          "en": "the act of counting people present",
+          "cn": "到场人数",
+          "en": "the number of people present at an event",
           "pos": "n."
         }
       ],
-      "col": "freeze headcount 冻结招聘 · headcount reduction 裁员 · headcount budget 人员编制预算 · add headcount 增加编制",
-      "ex": "Several banks told managers to freeze headcount in 2027 while keeping spending on technology intact.",
-      "exZh": "多家银行要求管理层在2027年冻结人员编制，同时保持科技投入不变。",
-      "ex2": "Headcount is the number finance loves and HR defends; the two rarely agree.",
-      "ex2Zh": "headcount 是财务爱砍、人力爱守的数字，两边很少谈得拢。",
-      "t": "2027年第一批设备更新项目清单下达，制造业扩产却未必同步扩编：企业更愿意加设备、控 headcount，用自动化顶替新增岗位。\n职场高频：headcount freeze（冻编）比 layoff 温和，但员工一听就懂。",
-      "root": "head(头，古英语 heafod，同源 header 页眉) + count(计数，拉丁 computare，同源 compute 计算) → 数人头 → 员工总数、编制",
-      "d": "2026-12-31"
+      "col": "headcount freeze 编制冻结 · reduce headcount 裁员 · headcount budget 人员预算 · headcount approval 增员审批",
+      "ex": "Finance asked every department to justify new headcount before the January budget review.",
+      "exZh": "财务部要求各部门在一月预算评审前说明新增编制的理由。",
+      "ex2": "The stadium headcount was capped at capacity for the New Year's Day ceremony.",
+      "ex2Zh": "元旦仪式的到场人数被限制在场馆容量内。",
+      "t": "新年第一天，多家公司在预算会上把 headcount 冻结写进一季度计划：新增岗位要逐级审批，招聘节奏明显放慢，HR 与财务的对话从“招多少人”变成“为什么招”。\n职场用法：说 we have no headcount 比 we cannot hire 更委婉，也更像内部行话；谈编制时别用 staff number，显得外行。",
+      "root": "词根 head(头、首，古英语 heafod，同源 header 标题) + 词根 count(计数，拉丁 computare，同源 countdown 倒计时) → 数人头 → 员工总数、人员编制",
+      "d": "2027-01-01"
     },
     {
       "w": "upskill",
       "ph": "/ˈʌpskɪl/",
-      "m": "v. 提升技能；再培训",
+      "m": "(v.)提升技能；再培训",
       "c": "work",
       "pos": "v.",
-      "en": "to teach employees new or higher-level skills, often for new technology; common in HR and labour-market contexts",
+      "en": "to teach an employee additional or higher-level skills, esp. for new technology",
       "defs": [
         {
           "cn": "提升技能",
-          "en": "to train workers in new or higher-level skills",
+          "en": "to learn or teach higher-level skills",
           "pos": "v."
         },
         {
           "cn": "再培训",
-          "en": "to retrain staff so they can move to new roles",
+          "en": "to retrain staff for new roles or tools",
           "pos": "v."
         },
         {
-          "cn": "技能升级（名词）",
-          "en": "the process of upgrading workforce skills",
+          "cn": "技能升级",
+          "en": "the act of upgrading workforce capabilities",
           "pos": "n."
         }
       ],
-      "col": "upskill the workforce 提升员工技能 · upskilling programme 技能提升计划 · upskill staff 培训员工 · reskill and upskill 再培训与技能升级",
-      "ex": "Firms rolling out automation are being urged to upskill existing staff rather than simply cut positions.",
-      "exZh": "推进自动化的企业被呼吁提升现有员工技能，而不是简单裁员。",
-      "ex2": "She spent her weekends upskilling in data analysis so the next reorganisation would not catch her flat-footed.",
-      "ex2Zh": "她周末苦练数据分析，好让下一轮重组措手不及不了她。",
-      "t": "设备更新与以旧换新资金下达后，工厂换线速度快过招人速度，HR 的当务之急是 upskill 现有班组，让老员工接得住新设备。\n对比记：upskill 向上加技能 ↔ reskill 换赛道重学，一个是加高，一个是转向。",
-      "root": "前缀 up-(向上，古英语 up，同源 upgrade 升级) + skill(技能，古诺尔斯语 skil，同源 skilled 熟练的) → 把技能往上抬 → 提升技能、再培训",
-      "d": "2026-12-31"
-    },
-    {
-      "w": "stimulus",
-      "ph": "/ˈstɪmjələs/",
-      "m": "n. 刺激措施；刺激物",
-      "c": "econ",
-      "pos": "n.",
-      "en": "government spending or policy designed to boost demand; also something that triggers a response",
-      "defs": [
-        {
-          "cn": "刺激措施",
-          "en": "policy spending meant to boost economic demand",
-          "pos": "n."
-        },
-        {
-          "cn": "刺激物；诱因",
-          "en": "something that causes a reaction or response",
-          "pos": "n."
-        },
-        {
-          "cn": "财政刺激",
-          "en": "fiscal support such as subsidies or tax cuts",
-          "pos": "n."
-        }
-      ],
-      "col": "fiscal stimulus 财政刺激 · stimulus package 刺激方案 · provide stimulus 提供刺激 · stimulus effect 刺激效应",
-      "ex": "The consumer-loan interest subsidy and the trade-in funds together amount to a targeted stimulus for household spending.",
-      "exZh": "消费贷贴息与以旧换新资金合起来，构成针对居民支出的定向刺激。",
-      "ex2": "A stimulus works best when households actually believe the money will arrive on time.",
-      "ex2Zh": "刺激措施最有效的时候，是居民真相信钱会按时到账。",
-      "t": "个人消费贷款财政贴息叠加2027年第一批消费品以旧换新资金下达，被市场视为新一轮定向 stimulus，重点拉动汽车、家电等耐用品消费。\n搭配记：stimulus package 一揽子刺激；stimulate 动词，名词 stimulus 复数 stimuli。",
-      "root": "词根 stimul(=sting 刺，拉丁，同源 stimulate 刺激、stimulant 兴奋剂) + 后缀 -us(拉丁名词) → 用来刺一下的东西 → 刺激物 → 刺激措施",
-      "d": "2026-12-31"
+      "col": "upskill the workforce 提升员工技能 · upskill in AI 学习AI技能 · reskill and upskill 再培训与技能升级 · upskill programme 技能提升项目",
+      "ex": "With algorithms reshaping newsrooms, editors are urged to upskill rather than resist the tools.",
+      "exZh": "算法正在重塑编辑部，编辑被鼓励提升技能而非抵制工具。",
+      "ex2": "The plant will upskill 200 technicians before the new line starts in March.",
+      "ex2Zh": "工厂将在三月新线投产前为200名技术员做技能升级。",
+      "t": "南方网的新年献词写道：在算法的洪流中，守住碳基的方向——这句话在职场里的落点就是 upskill：与其担心被工具替代，不如先学会用工具。\n对比记忆：upskill 是往深处学，reskill 是换赛道重学，cross-skill 是横向补位，三者常一起出现在培训预算里。",
+      "root": "前缀 up-(向上，古英语 up，同源 upgrade 升级) + 词根 skill(技能，古诺尔斯语 skil，同源 skillful 熟练的) → 把技能往上提 → 提升技能、再培训",
+      "d": "2027-01-01"
     },
     {
       "w": "volatile",
       "ph": "/ˈvɒlətaɪl/",
-      "m": "adj. 波动剧烈的；易变的",
+      "m": "(adj.)波动剧烈的；不稳定的",
       "c": "econ",
       "pos": "adj.",
-      "en": "changing rapidly and unpredictably; common in market, price and political-risk contexts",
+      "en": "liable to change rapidly and unpredictably, esp. of prices or markets; easily evaporated",
       "defs": [
         {
           "cn": "波动剧烈的",
-          "en": "changing sharply and unpredictably, as prices do",
+          "en": "changing rapidly and unpredictably, esp. prices",
           "pos": "adj."
         },
         {
-          "cn": "易变的；反复无常的",
-          "en": "likely to change mood or situation suddenly",
+          "cn": "不稳定的",
+          "en": "unstable and prone to sudden shifts",
           "pos": "adj."
         },
         {
           "cn": "易挥发的",
-          "en": "evaporating easily, in chemistry",
+          "en": "easily evaporated, in chemistry",
           "pos": "adj."
         }
       ],
-      "col": "volatile market 波动剧烈的市场 · volatile prices 价格剧烈波动 · volatile situation 局势多变 · highly volatile 高度不稳定的",
-      "ex": "Gold jewellery prices fell by 20 yuan a gram in a single day, a reminder of how volatile retail gold can be.",
-      "exZh": "金饰克价一天降20元，提醒人们零售金价可以多么剧烈波动。",
-      "ex2": "In a volatile quarter, cash flow discipline matters more than any forecast.",
-      "ex2Zh": "在波动剧烈的季度里，现金流纪律比任何预测都重要。",
-      "t": "金饰克价一天降20元、相关产品销量大增，说明消费端对 volatile 的金价极其敏感；同一时间，增持资金则在为市场提供缓冲。\n对比记：volatile 波动剧烈 ↔ stable 稳定；名词 volatility 波动率，是期权定价的核心参数。",
-      "root": "词根 vol(=volare 飞，拉丁，同源 volley 齐射、volatile 原指鸟会飞) + 后缀 -atile(易于…的，拉丁) → 容易飞走的 → 易挥发 → 易变、波动剧烈",
-      "d": "2026-12-31"
+      "col": "volatile market 波动剧烈的市场 · volatile prices 价格剧烈波动 · highly volatile 高度不稳定 · volatile sentiment 情绪易变",
+      "ex": "Semiconductor and optical-communication shares stayed volatile through the final sessions of 2026.",
+      "exZh": "半导体与光通信板块在2026年最后几个交易日持续剧烈波动。",
+      "ex2": "Her mood turns volatile whenever the quarterly numbers slip.",
+      "ex2Zh": "每当季度数据下滑，她的情绪就变得很不稳定。",
+      "t": "美股四连阴告别2026，半导体光通信持续低迷，而油价单日暴涨超7%——同一张盘面上，volatile 同时描述了板块与商品，说明资金在年末年初极度敏感。\n职场延伸：说 a volatile quarter 比 a bad quarter 更中性，既承认波动，也不预设结论。",
+      "root": "词根 vol(飞，拉丁 volare，同源 volley 齐射、volant 飞行的) + 后缀 -atile(易于…的，拉丁 -atilis) → 容易飞走的 → 易挥发、易波动、不稳定",
+      "d": "2027-01-01"
     }
   ],
   "preview": {
-    "hook": "今天的故事从政策托底开始：六大国有银行火速落实消费贷贴息，用财政资金 [subsidize|subsidize] 居民的借贷成本，2027年首批设备更新与以旧换新资金同步下达，构成一轮定向 [stimulus|stimulus]；中国诚通、中国国新累计增持约1300亿元，把真金白银 [inject|inject] 进A股。消费端却不平静，金饰克价一天降20元、销量反增，[volatile|volatile] 的价格提醒人们 retail 情绪有多敏感。往外看，关税 [tariff|tariff] 清单与制裁 [sanction|sanction] 仍是全年的谈判筹码，任何变动都会顺着航运和保险传导。企业内部的反应更安静：银行冻结 [headcount|headcount] 却保住科技预算，管理层被要求 [upskill|upskill] 现有员工而非简单砍岗——政策给力、市场谨慎，这一年的收尾就藏在这种反差里。",
+    "hook": "今天的故事从一张分裂的盘面开始：油价单日 [surge|surge] 超7%，金价银价齐涨，美股却四连阴告别2026，半导体与光通信低迷，而一轮新的 [tariff|tariff] 让铜矿股逆势走强，[volatile|volatile] 成了交易员嘴里最高频的词。政策端同样密集——证监会发布先行赔付指导意见，收紧市场 [oversight|oversight]；央行法修改决定公布；医疗保障法元旦施行，new [legislation|legislation] 直接改写就医付费方式。外交线上，古巴国家主席称愿以相互尊重的对话解决分歧，市场把这当作 [sanction|sanction] 压力或可缓和的信号。回到办公室，一月预算评审前 [headcount|headcount] 被冻结，编辑和工程师都被要求 [upskill|upskill] 而不是抵制工具——先保住现金流，再升级技能，这轮波动里活下来的往往不是最聪明的，而是最先动手的那批人。",
     "impact": ""
   }
 }

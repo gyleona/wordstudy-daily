@@ -1,12 +1,12 @@
 {
-  "updated_on": "2027-01-01",
+  "updated_on": "2027-01-02",
   "quote": {
-    "en": "Upgrade your skills before the market upgrades its demands.",
-    "zh": "在市场提高要求之前，先升级自己的技能。"
+    "en": "Learn the rules, then let patient judgment outlast the noise.",
+    "zh": "先弄懂规则，再让耐心的判断熬过喧嚣。"
   },
   "story": {
-    "en": "Oil prices surged more than 7%, with gold and silver also rising, while US stocks closed 2026 on a four-session losing streak as semiconductor and optical-communication shares stayed weak; a [tariff|tariff] move ignited copper mining stocks, and renewed Middle East tension pushed Brent above 7% higher. The [volatile|volatile] session came as the China Securities Regulatory Commission issued guidance on advance compensation in securities markets, and the National People's Congress Standing Committee adopted a decision amending the Law of the People's Bank of China. Separately, the Medical Security Law took effect today, a piece of [legislation|legislation] expected to reshape how patients use medical insurance, sharpening the need for [oversight|oversight] of fund use and provider conduct. On the diplomatic front, China's defense ministry urged the United States to immediately stop military action against Cuba, while the Chinese embassy confirmed all Chinese nationals in Cuba were safe; Cuban President Miguel Diaz-Canel said Havana is willing to resolve differences with Washington through mutually respectful dialogue. Analysts said firms facing tighter [sanction|sanction] risk and shifting trade rules may reassess [headcount|headcount] plans and [upskill|upskill] staff for compliance and energy-transition work, keeping markets cautious into the new year. Economists expect a sharp [surge|surge] in consumer spending once interest rates finally fall.",
-    "cn": "新年首日，油价暴涨超7%，金价银价集体大涨，美股四连阴告别2026，半导体与光通信持续低迷；[关税|tariff]消息引爆铜矿股，中东阴云再起推动布油涨超7%，市场波动剧烈。同日，证监会发布证券市场先行赔付指导意见，全国人大常委会通过修改《中国人民银行法》的决定。医疗保障法今天正式施行，这部[立法|legislation]将影响就医保障，也对基金使用和机构行为的[监管|oversight]提出更高要求。外交方面，中国国防部吁美国立即停止对古巴的军事行动，中国使馆确认在古巴中国同胞均安全；古巴国家主席表示愿与美方通过“相互尊重的对话”解决分歧。分析认为，面临[制裁|sanction]风险与贸易规则变化的企业或重新评估[员工总数|headcount]，并推动员工[提升技能|upskill]，以应对合规与能源转型需求。市场情绪在新年伊始趋于谨慎，油价与金价的[激增|surge]仍将是关注焦点。 国际油价近期走势[波动剧烈|volatile]，令不少依赖进口能源的企业在制定年度预算时格外谨慎。"
+    "en": "Middle East tensions returned to the top of the agenda on January 2, 2027, as the United States and Israel again attacked Iran, Iran's military said it had struck US bases in the region with drones, and Israel reported that Iran had fired about 30 missiles. Brent crude futures rose more than 5% in off-exchange trading, a [volatile|volatile] move that unsettled markets. Trump said Iran is a barter economy and that economic [sanction|sanction] effects are not fast enough, while China's embassy issued an urgent reminder to citizens.\n\nEnergy risk quickly fed into trade and industrial policy. With oil prices swinging, a new [tariff|tariff] debate and supply-chain concerns are pushing firms to [reallocate|reallocate] production and [outsource|outsource] some operations to hold down costs. In Heilongjiang, a 2027 vehicle trade-in policy offers a [subsidy|subsidy] for new-energy passenger cars and pickups, a measure aimed at supporting [consumption|consumption] and the local [workforce|workforce]. Meanwhile, the China Chamber of Commerce for Import and Export of Machinery and Electronic Products said it will use legal channels if needed to protect automakers' rights.\n\nDomestic activity offered a contrasting picture: Shanghai recorded 2,918 marriage registrations on New Year's Day, a 30-year high, and Nanjing drew 173,000 people for New Year's Eve, up 13.4%. Yangtze Delta railways expected 2.48 million passengers and planned 137 extra trains. The 2027 New Year film box office passed 200 million yuan, while the 2026 China film market exceeded 34.1 billion yuan. With oil risk, trade measures and consumer incentives all in play, the coming weeks will test how quickly policy and business can adjust.",
+    "cn": "中东局势再度升温：美国和以色列再次攻击伊朗，伊朗军方称已对该地区美军基地发动无人机打击，以军称伊朗已向以色列发射约30枚导弹。布伦特原油期货暗盘涨超5%，市场波动剧烈。特朗普称伊朗是“以物易物”的国家，经济[制裁|sanction]效果不够快；中国使馆紧急提醒在伊公民注意安全。\n\n能源风险迅速传导至贸易与产业政策。油价剧烈波动之际，[关税|tariff]争论与供应链担忧促使企业[重新分配|reallocate]产能、[外包|outsource]部分业务以控制成本。黑龙江启动2027年汽车以旧换新政策，新能源乘用车、皮卡可享[补贴|subsidy]，意在拉动[消费|consumption]并稳定[劳动力|workforce]就业。中国机电商会表示，必要时将通过法律途径维护车企合法权益。\n\n国内消费亮点形成对照：上海元旦结婚登记2918对，创30年来新高；南京跨年夜吸引17.3万人，增长13.4%；长三角铁路今日预计发送248万人次，计划增开旅客列车137列。2027元旦档票房破2亿，2026年中国电影市场超341亿元。油价风险、贸易措施与消费激励交织，未来数周将检验政策与企业的调整速度。 受地缘冲突与政策预期反复影响，本月大宗商品价格显得格外[波动|volatile]，投资者因此更趋谨慎。"
   },
   "words": [
     {
@@ -27682,272 +27682,272 @@
       "d": "2026-12-16"
     },
     {
-      "w": "tariff",
-      "ph": "/ˈtærɪf/",
-      "m": "(n.)关税；税率表",
-      "c": "econ",
-      "pos": "n.",
-      "en": "a tax charged on imported goods; a schedule of such duties",
-      "defs": [
-        {
-          "cn": "关税",
-          "en": "a tax levied on imported goods",
-          "pos": "n."
-        },
-        {
-          "cn": "税率表",
-          "en": "a published schedule of rates or charges",
-          "pos": "n."
-        },
-        {
-          "cn": "对…征税",
-          "en": "to impose a duty or tax on goods",
-          "pos": "v."
-        }
-      ],
-      "col": "impose a tariff 加征关税 · tariff barrier 关税壁垒 · tariff schedule 税率表 · retaliatory tariff 报复性关税",
-      "ex": "Fresh tariff measures pushed copper miners higher even as US equities ended the year on a four-day losing streak.",
-      "exZh": "新的关税措施推高铜矿股，尽管美股以四连阴告别2026年。",
-      "ex2": "Negotiators spent the week arguing over tariff schedules before the trade round resumed.",
-      "ex2Zh": "谈判代表用了一周争论税率表，随后贸易磋商重启。",
-      "t": "第一财经的年末盘面写得直白：美股四连阴告别2026，半导体与光通信持续低迷，而关税引爆铜矿股，布油涨超7%。关税在这里既是成本，也是资金寻找避险标的的信号。\n职场高频：谈供应商时别只说 price，说 tariff risk 更专业——它把政策不确定性算进了报价单。",
-      "root": "源自古法语 tarif（价目表）与意大利语 tariffa，再溯至阿拉伯语 ta'rīf（通告、定价表，同源 tariffication 关税化）→ 通告的价目 → 关税、税率表",
-      "d": "2027-01-01"
-    },
-    {
       "w": "sanction",
       "ph": "/ˈsæŋkʃn/",
-      "m": "(n.)制裁；批准 v.批准；处罚",
+      "m": "(n.)制裁；批准；(v.)制裁；批准",
       "c": "politics",
       "pos": "n./v.",
-      "en": "an official penalty imposed on a country or firm; formal approval; to penalize officially",
+      "en": "an official penalty that restricts trade or finance; to impose such a penalty; also formal approval",
       "defs": [
         {
-          "cn": "制裁",
-          "en": "an official penalty imposed on a country or entity",
+          "cn": "(n.)制裁；惩罚措施",
+          "en": "an official penalty restricting trade, finance, or travel",
           "pos": "n."
         },
         {
-          "cn": "批准；认可",
-          "en": "formal permission or approval for an action",
-          "pos": "n."
-        },
-        {
-          "cn": "批准；处罚",
-          "en": "to approve officially or to penalize",
-          "pos": "v."
-        }
-      ],
-      "col": "impose sanctions 实施制裁 · lift sanctions 解除制裁 · trade sanction 贸易制裁 · sanction a plan 批准计划",
-      "ex": "Diplomats in Havana said they were willing to resolve differences through dialogue, a shift that markets read as a possible easing of sanction pressure.",
-      "exZh": "哈瓦那外交人士称愿通过对话解决分歧，市场解读为制裁压力或可缓解。",
-      "ex2": "The board refused to sanction the budget until the audit results were published.",
-      "ex2Zh": "董事会拒绝批准预算，直到审计结果公布。",
-      "t": "古巴国家主席表示愿与美方通过“相互尊重的对话”解决分歧，中国使馆同时确认在古巴的中国同胞均安全；中国国防部则呼吁美方立即停止对古巴的军事行动。制裁与对话并行，正是时政新闻里最常见的拉锯。\n记法：sanction 一词两面——既是“制裁”也是“批准”，语境决定褒贬，别在合同里写错。",
-      "root": "词根 sanct-(神圣，拉丁 sanctus，同源 sacred 神圣的、sanctify 使神圣) + 后缀 -ion(名词) → 使神圣不可违 → 批准、法令 → 引申为制裁",
-      "d": "2027-01-01"
-    },
-    {
-      "w": "legislation",
-      "ph": "/ˌledʒɪsˈleɪʃn/",
-      "m": "(n.)立法；法规",
-      "c": "politics",
-      "pos": "n.",
-      "en": "a law or a body of laws enacted by a legislature; the act of making laws",
-      "defs": [
-        {
-          "cn": "立法",
-          "en": "the process of making laws by a legislature",
-          "pos": "n."
-        },
-        {
-          "cn": "法规",
-          "en": "laws considered collectively as a body",
-          "pos": "n."
-        },
-        {
-          "cn": "法案",
-          "en": "a specific proposed or enacted law",
-          "pos": "n."
-        }
-      ],
-      "col": "pass legislation 通过立法 · new legislation 新法规 · draft legislation 法案草案 · legislation on data 数据立法",
-      "ex": "The medical insurance law took effect on New Year's Day, legislation that will reshape how patients pay for hospital care.",
-      "exZh": "医疗保障法元旦正式施行，这部立法将重塑患者就医付费方式。",
-      "ex2": "Compliance teams flagged the new legislation as a top priority for the first quarter.",
-      "ex2Zh": "合规团队把新法规列为一季度首要事项。",
-      "t": "医疗保障法今天正式施行，官方解读称这部新法将直接影响你的就医保障；同一天，全国人大常委会公布修改《中国人民银行法》的决定，金融监管的立法节奏明显加快。\n职场用法：写报告时说 new legislation requires…比说 new rules 更有分量，也更容易被法务采纳。",
-      "root": "词根 legis(=lex 法律，拉丁，同源 legal 合法的) + 词根 lat(带来，拉丁 latus，同源 translate 转化) + 后缀 -ion → 把法律带出来 → 立法、法规",
-      "d": "2027-01-01"
-    },
-    {
-      "w": "surge",
-      "ph": "/sɜːdʒ/",
-      "m": "(v./n.)激增；猛涨；涌动",
-      "c": "econ",
-      "pos": "v./n.",
-      "en": "to rise suddenly and sharply, esp. in prices or demand; a sudden large increase",
-      "defs": [
-        {
-          "cn": "激增；猛涨",
-          "en": "to rise suddenly and by a large amount",
+          "cn": "(v.)对…实施制裁",
+          "en": "to impose an official penalty on a country or entity",
           "pos": "v."
         },
         {
-          "cn": "激增；浪潮",
-          "en": "a sudden large increase or rush",
+          "cn": "(n.)正式批准；认可",
+          "en": "official permission or approval for an action",
           "pos": "n."
-        },
-        {
-          "cn": "涌动；汹涌",
-          "en": "to move forward in a strong wave",
-          "pos": "v."
         }
       ],
-      "col": "oil price surge 油价暴涨 · surge in demand 需求激增 · surge ahead 冲在前面 · a surge of buyers 买家涌入",
-      "ex": "Oil surged more than 7% while gold and silver jumped together, a rare triple rally across energy and precious metals.",
-      "exZh": "油价暴涨超7%，金价银价同步大涨，能源与贵金属罕见齐涨。",
-      "ex2": "Applications surged after the firm opened its graduate scheme to overseas candidates.",
-      "ex2Zh": "公司向海外候选人开放管培生项目后，申请量激增。",
-      "t": "京报网称油价金价银价集体大涨，油价暴涨超7%；第一财经同时提到中东阴云再起、布油涨超7%，避险与供给担忧一起把能源价格推了上去。\n对比记忆：surge 是短时猛涨，soar 更强调持续高飞，climb 则是平稳攀升——写行情别混用。",
-      "root": "前缀 sur-(向上、超过，拉丁 super，同源 surpass 超越) + 词根 g(=reg 引导、升起，拉丁 regere，同源 regal) → 向上涌起 → 激增、涌动",
-      "d": "2027-01-01"
+      "col": "impose sanctions on 对…实施制裁 · lift sanctions 解除制裁 · economic sanction 经济制裁 · sanction a deal 批准协议",
+      "ex": "Trump said economic sanctions on Iran are not working fast enough, hinting that the pressure campaign may need a sharper edge.",
+      "exZh": "特朗普称对伊朗的经济制裁见效不够快，暗示施压手段或需加码。",
+      "ex2": "The board refused to sanction the merger until the compliance review was complete.",
+      "ex2Zh": "在合规审查完成之前，董事会拒绝批准这桩并购。",
+      "t": "特朗普公开表示伊朗是“以物易物”的经济体，单靠经济制裁效果不够快，暗示华盛顿可能调整施压工具；同一时间布伦特原油暗盘涨超5%，市场对制裁与冲突的定价立刻反应。\n职场用法：合规部门常说 sanction a payment（批准一笔付款），与“惩罚”义正好一正一反，记住 sanction 的双面性。",
+      "root": "词根 sanct-(神圣，拉丁 sanctus，同源 sanctuary 圣所、sacred 神圣的) + 后缀 -ion(名词化，拉丁) → 使具有神圣效力 → 正式批准 → 引申为具有法律效力的惩罚措施",
+      "d": "2027-01-02"
     },
     {
-      "w": "oversight",
-      "ph": "/ˈəʊvəsaɪt/",
-      "m": "(n.)监管；监督；疏忽",
+      "w": "tariff",
+      "ph": "/ˈtærɪf/",
+      "m": "(n.)关税；价目表",
       "c": "econ",
       "pos": "n.",
-      "en": "official supervision of an industry or activity; also an unintentional failure to notice something",
+      "en": "a tax charged on imported or exported goods; a published list of prices or rates",
       "defs": [
         {
-          "cn": "监管；监督",
-          "en": "official supervision of markets or institutions",
+          "cn": "(n.)关税",
+          "en": "a tax imposed on goods entering or leaving a country",
           "pos": "n."
         },
         {
-          "cn": "疏忽；遗漏",
-          "en": "an unintentional failure to notice or do something",
+          "cn": "(n.)收费标准；价目表",
+          "en": "a published schedule of prices or charges",
           "pos": "n."
         },
         {
-          "cn": "监管职责",
-          "en": "the responsibility for supervising an activity",
-          "pos": "n."
+          "cn": "(v.)对…征收关税",
+          "en": "to charge a tariff on imported goods",
+          "pos": "v."
         }
       ],
-      "col": "regulatory oversight 监管监督 · market oversight 市场监管 · oversight committee 监督委员会 · by oversight 因疏忽",
-      "ex": "The securities regulator issued guidance on advance compensation in market fraud cases, tightening oversight of listed firms.",
-      "exZh": "证监会发布证券市场先行赔付指导意见，收紧对上市公司的监管。",
-      "ex2": "The missing signature was an oversight, not a deliberate breach of procedure.",
-      "ex2Zh": "漏签是疏忽，并非故意违反流程。",
-      "t": "证监会发布证券市场先行赔付指导意见，让投资者在造假案件中获得更快补偿；同一天央行法修改决定公布，监管框架在年末年初同步更新。\n易错点：oversight 既是“监管”也是“疏忽”，读新闻先看搭配——regulatory oversight 是监管，by oversight 才是疏忽。",
-      "root": "前缀 over-(在上、越过，古英语 ofer，同源 overrule 否决) + 词根 sight(看，古英语 gesiht，同源 sightseeing 观光) → 从上方看 → 监督、监管；看漏了 → 疏忽",
-      "d": "2027-01-01"
+      "col": "impose a tariff 征收关税 · tariff barrier 关税壁垒 · raise tariffs on 提高…的关税 · tariff schedule 税则表",
+      "ex": "Analysts warned that a new tariff on imported components could raise car prices for consumers within months.",
+      "exZh": "分析人士警告，对进口零部件加征新关税可能在数月内推高车价。",
+      "ex2": "The hotel's tariff for the New Year holiday was printed on a single laminated sheet.",
+      "ex2Zh": "酒店元旦假期的价目表印在一张塑封纸上。",
+      "t": "贸易摩擦升温之际，关税再度成为政策工具箱里的主角；中国机电商会表示必要时将通过法律途径维护车企合法权益，背后正是关税与合规成本的双重压力。\n记忆法：tariff 与 customs（海关）常同框，tariff 是“税率”，customs 是“关口”，一税一关，配套出现。",
+      "root": "源自阿拉伯语 ta'rif(通知、说明，同源 意大利语 tariffa) → 经地中海贸易传入欧洲 → 先指“公布的价目表”，后专指“海关税则”",
+      "d": "2027-01-02"
     },
     {
-      "w": "headcount",
-      "ph": "/ˈhedkaʊnt/",
-      "m": "(n.)员工总数；人员编制",
-      "c": "work",
+      "w": "subsidy",
+      "ph": "/ˈsʌbsədi/",
+      "m": "(n.)补贴；补助金",
+      "c": "econ",
       "pos": "n.",
-      "en": "the total number of employees in an organization; the number of people present",
+      "en": "money paid by a government or organization to support an industry, product, or activity",
       "defs": [
         {
-          "cn": "员工总数",
-          "en": "the total number of people employed by a firm",
+          "cn": "(n.)政府补贴",
+          "en": "government money given to lower costs or support an industry",
           "pos": "n."
         },
         {
-          "cn": "人员编制",
-          "en": "an approved staffing level or quota",
+          "cn": "(n.)补助金；津贴",
+          "en": "financial aid granted to a person or group",
           "pos": "n."
         },
         {
-          "cn": "到场人数",
-          "en": "the number of people present at an event",
+          "cn": "(n.)(引申)变相扶持",
+          "en": "indirect support that functions like financial aid",
           "pos": "n."
         }
       ],
-      "col": "headcount freeze 编制冻结 · reduce headcount 裁员 · headcount budget 人员预算 · headcount approval 增员审批",
-      "ex": "Finance asked every department to justify new headcount before the January budget review.",
-      "exZh": "财务部要求各部门在一月预算评审前说明新增编制的理由。",
-      "ex2": "The stadium headcount was capped at capacity for the New Year's Day ceremony.",
-      "ex2Zh": "元旦仪式的到场人数被限制在场馆容量内。",
-      "t": "新年第一天，多家公司在预算会上把 headcount 冻结写进一季度计划：新增岗位要逐级审批，招聘节奏明显放慢，HR 与财务的对话从“招多少人”变成“为什么招”。\n职场用法：说 we have no headcount 比 we cannot hire 更委婉，也更像内部行话；谈编制时别用 staff number，显得外行。",
-      "root": "词根 head(头、首，古英语 heafod，同源 header 标题) + 词根 count(计数，拉丁 computare，同源 countdown 倒计时) → 数人头 → 员工总数、人员编制",
-      "d": "2027-01-01"
+      "col": "government subsidy 政府补贴 · trade-in subsidy 以旧换新补贴 · subsidy programme 补贴计划 · cut subsidies 削减补贴",
+      "ex": "Heilongjiang launched a 2027 trade-in scheme offering subsidies for new-energy passenger cars and pickups.",
+      "exZh": "黑龙江启动2027年以旧换新政策，新能源乘用车与皮卡可享补贴。",
+      "ex2": "Without the subsidy, the rural clinic could not afford to keep its ambulance running.",
+      "ex2Zh": "没有这笔补助金，乡村诊所无力维持救护车运转。",
+      "t": "黑龙江2027年汽车以旧换新政策启动，新能源乘用车与皮卡可享补贴，地方财政正用真金白银托住消费端；这与长三角铁路预计发送248万人次、增开137列的热闹形成呼应。\n对比记忆：subsidy 是“给钱扶持”，tariff 是“收钱设障”，一个推、一个挡，都是贸易政策的左右手。",
+      "root": "前缀 sub-(在下，拉丁 sub，同源 submarine 潜艇) + 词根 sid(=sed 坐，拉丁 sedere，同源 session 会期) + 后缀 -y(名词) → 坐在下面托着 → 暗中支援 → 补贴",
+      "d": "2027-01-02"
     },
     {
-      "w": "upskill",
-      "ph": "/ˈʌpskɪl/",
-      "m": "(v.)提升技能；再培训",
-      "c": "work",
-      "pos": "v.",
-      "en": "to teach an employee additional or higher-level skills, esp. for new technology",
+      "w": "consumption",
+      "ph": "/kənˈsʌmpʃn/",
+      "m": "(n.)消费；消耗量",
+      "c": "econ",
+      "pos": "n.",
+      "en": "the act of buying and using goods or services; the amount used up in a process",
       "defs": [
         {
-          "cn": "提升技能",
-          "en": "to learn or teach higher-level skills",
-          "pos": "v."
+          "cn": "(n.)消费；消费需求",
+          "en": "spending by households on goods and services",
+          "pos": "n."
         },
         {
-          "cn": "再培训",
-          "en": "to retrain staff for new roles or tools",
-          "pos": "v."
+          "cn": "(n.)消耗量；用量",
+          "en": "the amount of energy or resources used up",
+          "pos": "n."
         },
         {
-          "cn": "技能升级",
-          "en": "the act of upgrading workforce capabilities",
+          "cn": "(n.)(旧)肺结核",
+          "en": "a dated term for tuberculosis",
           "pos": "n."
         }
       ],
-      "col": "upskill the workforce 提升员工技能 · upskill in AI 学习AI技能 · reskill and upskill 再培训与技能升级 · upskill programme 技能提升项目",
-      "ex": "With algorithms reshaping newsrooms, editors are urged to upskill rather than resist the tools.",
-      "exZh": "算法正在重塑编辑部，编辑被鼓励提升技能而非抵制工具。",
-      "ex2": "The plant will upskill 200 technicians before the new line starts in March.",
-      "ex2Zh": "工厂将在三月新线投产前为200名技术员做技能升级。",
-      "t": "南方网的新年献词写道：在算法的洪流中，守住碳基的方向——这句话在职场里的落点就是 upskill：与其担心被工具替代，不如先学会用工具。\n对比记忆：upskill 是往深处学，reskill 是换赛道重学，cross-skill 是横向补位，三者常一起出现在培训预算里。",
-      "root": "前缀 up-(向上，古英语 up，同源 upgrade 升级) + 词根 skill(技能，古诺尔斯语 skil，同源 skillful 熟练的) → 把技能往上提 → 提升技能、再培训",
-      "d": "2027-01-01"
+      "col": "domestic consumption 国内消费 · boost consumption 提振消费 · energy consumption 能源消耗 · consumption tax 消费税",
+      "ex": "Nanjing converted 173,000 New Year visitors into consumption, with spending up 13.4% year on year.",
+      "exZh": "南京把17.3万跨年人潮转化为消费，消费额同比增长13.4%。",
+      "ex2": "The factory's electricity consumption fell after the old furnaces were replaced.",
+      "ex2Zh": "旧熔炉更换后，工厂的用电量下降了。",
+      "t": "南京跨年夜17.3万人、增长13.4%，把“人潮”兑成消费；上海元旦结婚登记2918对创30年新高，婚庆、餐饮、旅拍一条链上的 consumption 被同步点燃。\n职场口语：消费升级说 upgrade consumption，消费降级说 downgrade，别把 consumption 只当“吃喝”，它也是宏观数据的顶梁柱。",
+      "root": "前缀 con-(共同、彻底，拉丁 con-，同源 conclude 结束) + 词根 sumpt(=sumere 取用，拉丁，同源 assume 假定) + 后缀 -ion(名词) → 彻底取用掉 → 消耗 → 消费",
+      "d": "2027-01-02"
     },
     {
       "w": "volatile",
       "ph": "/ˈvɒlətaɪl/",
-      "m": "(adj.)波动剧烈的；不稳定的",
+      "m": "(adj.)波动剧烈的；易变的",
       "c": "econ",
       "pos": "adj.",
-      "en": "liable to change rapidly and unpredictably, esp. of prices or markets; easily evaporated",
+      "en": "likely to change rapidly and unpredictably, esp. in prices or markets; easily evaporated",
       "defs": [
         {
-          "cn": "波动剧烈的",
-          "en": "changing rapidly and unpredictably, esp. prices",
+          "cn": "(adj.)(市场)波动剧烈的",
+          "en": "changing sharply and unpredictably, esp. prices",
           "pos": "adj."
         },
         {
-          "cn": "不稳定的",
-          "en": "unstable and prone to sudden shifts",
+          "cn": "(adj.)易变的；反复无常的",
+          "en": "unstable in mood or behaviour; unpredictable",
           "pos": "adj."
         },
         {
-          "cn": "易挥发的",
-          "en": "easily evaporated, in chemistry",
+          "cn": "(adj.)易挥发的",
+          "en": "evaporating easily at normal temperatures",
           "pos": "adj."
         }
       ],
-      "col": "volatile market 波动剧烈的市场 · volatile prices 价格剧烈波动 · highly volatile 高度不稳定 · volatile sentiment 情绪易变",
-      "ex": "Semiconductor and optical-communication shares stayed volatile through the final sessions of 2026.",
-      "exZh": "半导体与光通信板块在2026年最后几个交易日持续剧烈波动。",
-      "ex2": "Her mood turns volatile whenever the quarterly numbers slip.",
-      "ex2Zh": "每当季度数据下滑，她的情绪就变得很不稳定。",
-      "t": "美股四连阴告别2026，半导体光通信持续低迷，而油价单日暴涨超7%——同一张盘面上，volatile 同时描述了板块与商品，说明资金在年末年初极度敏感。\n职场延伸：说 a volatile quarter 比 a bad quarter 更中性，既承认波动，也不预设结论。",
-      "root": "词根 vol(飞，拉丁 volare，同源 volley 齐射、volant 飞行的) + 后缀 -atile(易于…的，拉丁 -atilis) → 容易飞走的 → 易挥发、易波动、不稳定",
-      "d": "2027-01-01"
+      "col": "volatile market 波动剧烈的市场 · volatile prices 价格剧烈波动 · highly volatile 极度不稳定 · volatile situation 局势易变",
+      "ex": "With Brent crude jumping over 5% in after-hours trade, oil looked unusually volatile heading into the New Year.",
+      "exZh": "布伦特原油暗盘涨超5%，新年伊始油价显得异常波动。",
+      "ex2": "Her temper was volatile, but her judgment under pressure was remarkably steady.",
+      "ex2Zh": "她脾气易变，但压力下的判断却异常稳健。",
+      "t": "布伦特原油期货暗盘涨超5%，中东战火重燃让能源价格瞬间 volatile；市场对制裁与冲突的定价变得极不稳定，避险与追涨同时出现。\n搭配记忆：volatile 常与 highly 连用，highly volatile 比 very volatile 更专业，写报告时优先用它。",
+      "root": "词根 vol-(飞，拉丁 volare，同源 velocity 速度) + 后缀 -atile(易于…的，拉丁) → 易于飞走的 → 易挥发 → 引申为价格、情绪易变",
+      "d": "2027-01-02"
+    },
+    {
+      "w": "workforce",
+      "ph": "/ˈwɜːkfɔːs/",
+      "m": "(n.)劳动力；全体员工",
+      "c": "work",
+      "pos": "n.",
+      "en": "all the people who work in a company, industry, or country; the total labour supply",
+      "defs": [
+        {
+          "cn": "(n.)全体员工；员工队伍",
+          "en": "all the people employed by a company or organization",
+          "pos": "n."
+        },
+        {
+          "cn": "(n.)劳动力总量",
+          "en": "the total number of people available to work",
+          "pos": "n."
+        },
+        {
+          "cn": "(n.)(行业)从业人群",
+          "en": "the collective workers of an industry or sector",
+          "pos": "n."
+        }
+      ],
+      "col": "skilled workforce 熟练劳动力 · workforce reduction 裁员 · enter the workforce 进入职场 · workforce planning 人力规划",
+      "ex": "Retailers hired extra staff for the New Year holiday, temporarily expanding the seasonal workforce.",
+      "exZh": "零售商为元旦假期增雇人手，临时扩充了季节性员工队伍。",
+      "ex2": "An ageing workforce is forcing factories to rethink how they train young technicians.",
+      "ex2Zh": "劳动力老龄化正迫使工厂重新思考如何培养年轻技工。",
+      "t": "元旦消费回暖带动零售、餐饮、交通临时用工，长三角铁路增开137列的背后是一支庞大的 seasonal workforce；企业一边扩招，一边盘算节后如何收缩。\n职场提醒：workforce 指“整体人力”，staff 指“具体员工”，说 workforce planning 比 staff planning 更正式。",
+      "root": "复合词 work(工作，古英语 weorc，同源 workshop 车间) + force(力量，拉丁 fortis，同源 enforce 强制执行) → 工作的力量 → 劳动力总体",
+      "d": "2027-01-02"
+    },
+    {
+      "w": "reallocate",
+      "ph": "/ˌriːˈæləkeɪt/",
+      "m": "(v.)重新分配；调配",
+      "c": "work",
+      "pos": "v.",
+      "en": "to move money, staff, or resources from one use or place to another",
+      "defs": [
+        {
+          "cn": "(v.)重新分配(资源)",
+          "en": "to distribute resources again in a different way",
+          "pos": "v."
+        },
+        {
+          "cn": "(v.)调动(人力/资金)",
+          "en": "to move staff or funds to a new purpose",
+          "pos": "v."
+        },
+        {
+          "cn": "(v.)(预算)重新划拨",
+          "en": "to shift budget from one item to another",
+          "pos": "v."
+        }
+      ],
+      "col": "reallocate resources 重新配置资源 · reallocate budget 重新划拨预算 · reallocate staff 调配人手 · reallocate capital 重新配置资本",
+      "ex": "Facing softer demand, the group decided to reallocate marketing budget toward trade-in promotions.",
+      "exZh": "面对需求走软，集团决定把营销预算重新划拨到以旧换新促销上。",
+      "ex2": "Managers had to reallocate three engineers to the urgent client project overnight.",
+      "ex2Zh": "经理们不得不连夜抽调三名工程师去支援紧急客户项目。",
+      "t": "补贴政策落地后，车企与经销商忙着 reallocate 预算与库存，把资源从滞销车型转向新能源乘用车与皮卡；人力同样被重新调配到节庆销售一线。\n近义对比：reallocate 强调“重新分配”，allocate 只是“分配”，加前缀 re- 就有了“推倒重来”的意味。",
+      "root": "前缀 re-(再次，拉丁 re-，同源 return 返回) + 前缀 ad-(向，拉丁 ad-，同源 advance 前进) + 词根 loc(地方，拉丁 locus，同源 location 位置) + 后缀 -ate(动词) → 再次放到某处 → 重新分配",
+      "d": "2027-01-02"
+    },
+    {
+      "w": "outsource",
+      "ph": "/ˈaʊtsɔːs/",
+      "m": "(v.)外包；外购",
+      "c": "work",
+      "pos": "v.",
+      "en": "to have work done by an outside supplier rather than inside the company",
+      "defs": [
+        {
+          "cn": "(v.)把…外包",
+          "en": "to contract work out to an external supplier",
+          "pos": "v."
+        },
+        {
+          "cn": "(v.)外购(服务/部件)",
+          "en": "to buy services or parts instead of producing them",
+          "pos": "v."
+        },
+        {
+          "cn": "(n.)外包(用法)",
+          "en": "the practice of using outside providers",
+          "pos": "n."
+        }
+      ],
+      "col": "outsource production 外包生产 · outsource to a supplier 外包给供应商 · outsourcing contract 外包合同 · outsource IT support 外包IT支持",
+      "ex": "To cut fixed costs, many mid-sized firms outsource logistics while keeping core design in-house.",
+      "exZh": "为削减固定成本，许多中型企业把物流外包，核心设计仍留在内部。",
+      "ex2": "She warned that you cannot outsource accountability, even if you outsource the task.",
+      "ex2Zh": "她提醒说，任务可以外包，责任却无法外包。",
+      "t": "在关税与合规成本上升的环境下，一些制造企业重新评估是否 outsource 零部件生产；中国机电商会强调必要时走法律途径，正是为外包链条上的车企兜底。\n记忆法：out + source = 把“源头”放到外面，与 in-house（内部自产）正好相对。",
+      "root": "前缀 out-(向外，古英语 ūt，同源 outside 外面) + 词根 source(源头，法语 sourse，同源 resource 资源) → 把源头放到外部 → 外包",
+      "d": "2027-01-02"
     }
   ],
   "preview": {
-    "hook": "今天的故事从一张分裂的盘面开始：油价单日 [surge|surge] 超7%，金价银价齐涨，美股却四连阴告别2026，半导体与光通信低迷，而一轮新的 [tariff|tariff] 让铜矿股逆势走强，[volatile|volatile] 成了交易员嘴里最高频的词。政策端同样密集——证监会发布先行赔付指导意见，收紧市场 [oversight|oversight]；央行法修改决定公布；医疗保障法元旦施行，new [legislation|legislation] 直接改写就医付费方式。外交线上，古巴国家主席称愿以相互尊重的对话解决分歧，市场把这当作 [sanction|sanction] 压力或可缓和的信号。回到办公室，一月预算评审前 [headcount|headcount] 被冻结，编辑和工程师都被要求 [upskill|upskill] 而不是抵制工具——先保住现金流，再升级技能，这轮波动里活下来的往往不是最聪明的，而是最先动手的那批人。",
+    "hook": "今天的故事从油价开始：布伦特原油暗盘涨超5%，特朗普说对伊朗的经济 [sanction|sanction] 见效不够快，市场立刻变得 [volatile|volatile]；同一时间，中国机电商会放话必要时走法律途径，[tariff|tariff] 与合规成本仍在爬坡。国内则用政策托底——黑龙江启动以旧换新，新能源车与皮卡拿到 [subsidy|subsidy]，南京17.3万人跨年把“人潮”兑成 [consumption|consumption]，上海元旦结婚登记2918对创30年新高。企业端随之转动：节庆旺季扩大 seasonal [workforce|workforce]，预算与人手不断 [reallocate|reallocate]，部分厂商还在权衡要不要把更多零部件 [outsource|outsource] 出去。需求在回暖，政策风险却让价格依旧敏感，谁能把成本与节奏算清楚，谁就能在这轮分化里站稳。",
     "impact": ""
   }
 }
